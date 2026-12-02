@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Workflow — Dorothy Chou</title>
+<meta name="description" content="How Dorothy Chou organizes AI creative work, from brief and references to review, fixes and delivery.">
+<meta property="og:title" content="AI Workflow — Dorothy Chou">
+<meta property="og:description" content="From brief to final files: tracking, review and product accuracy.">
+<meta property="og:image" content="https://dorothy-chou.github.io/img/workflow/s13-still.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#7a7a7a;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,video{display:block;width:100%;height:100%;object-fit:cover}
+  .reel{position:relative;aspect-ratio:9/16;overflow:hidden;background:#111}
+  .sound{position:absolute;left:12px;bottom:12px;font:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.4);border:0;padding:6px 9px;cursor:pointer}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+  .wide{aspect-ratio:16/9;overflow:hidden;background:#111;position:relative}
+  .vert,.tall{position:relative}
+  .svc-head{display:grid;grid-template-columns:110px 260px 1fr;gap:20px;align-items:baseline;padding:54px 30px 16px;border-top:1px solid var(--line);margin-top:54px}
+  .svc-head span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .svc-head h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .svc-head p{font-size:13px;color:#555;max-width:520px}
+  .vert.web{background:#f4f4f2;padding:5% 9%}
+  .vert.web{display:flex;align-items:center;justify-content:center}
+  .vert.web img{object-fit:contain;width:auto;height:100%;max-width:100%;border:1px solid var(--line)}
+  .ui-tile{margin:0;background:#f4f4f2;padding:26px 26px 18px}
+  .ui-tile img{height:auto;object-fit:contain}
+  .ui-tile figcaption{margin-top:14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .reel-label{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.35);padding:3px 6px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .hero{height:calc(100vh - 58px);min-height:520px;position:relative}
+  .hero figure{overflow:hidden;height:100%}
+  .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:120px 0 34px;text-align:center;color:#fff;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.38),rgba(0,0,0,0))}
+  .hero-caption h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(34px,5vw,64px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .hero-caption p{margin-top:10px;font-size:14px}
+  .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
+
+  .intro{max-width:620px;margin:0 auto;padding:110px 30px;text-align:center;font-size:17px;line-height:1.65}
+  .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .tile{position:relative;background:var(--tile);aspect-ratio:3/4;overflow:hidden}
+  .tile.sq{aspect-ratio:1/1}
+  .tile .tag{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.85);padding:3px 6px}
+  .tile.dark .tag{background:rgba(0,0,0,.35);color:#fff}
+  .tall{aspect-ratio:4/5;overflow:hidden}
+  .vert{aspect-ratio:9/16;overflow:hidden}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:26px 30px 0}
+  .notes h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+  .notes p{color:#555;font-size:13px;line-height:1.6}
+
+  .band{padding:110px 30px;text-align:center}
+  .band blockquote{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(28px,4vw,52px);line-height:1.05;text-transform:uppercase;max-width:980px;margin:0 auto}
+  .band p{margin-top:18px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .service{background:var(--tile);padding:30px 26px 34px;min-height:230px;display:flex;flex-direction:column}
+  .service b{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted)}
+  .service h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase;margin:14px 0 10px}
+  .service p{font-size:13px;color:#555;line-height:1.6}
+  .cta-row{display:flex;justify-content:center;gap:28px;padding:34px 30px 0}
+  .btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+  .btn:hover{background:var(--ink);color:#fff}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:4px}
+  .portrait-panel{background:var(--paper);display:flex;align-items:center;justify-content:center;padding:70px 30px}
+  .portrait{width:min(320px,100%);margin:0}
+  .portrait img{aspect-ratio:4/5;object-position:center 30%;height:auto}
+  .portrait figcaption{margin-top:12px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .portrait-full img{object-position:center 30%}
+  .portrait-cap{position:absolute;left:18px;bottom:16px;font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#fff;mix-blend-mode:difference}
+  .about-text{padding:70px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
+  .about-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1;text-transform:uppercase;margin-bottom:24px}
+  .about-text p{font-size:15px;line-height:1.7;margin-bottom:14px;max-width:520px}
+  .facts{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}
+  .facts li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .facts li span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted)}
+
+  footer{padding:90px 30px 40px;text-align:center}
+  footer .big{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,8vw,110px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
+  footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  .ph{display:flex;align-items:center;justify-content:center;text-align:center;border:1px dashed #bbb;padding:16px}
+  .ph span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#666}
+  @media (max-width:900px){
+    header{gap:16px;padding:12px 16px;flex-wrap:wrap}
+    .logo{font-size:26px}
+    nav{gap:14px;font-size:13px;order:3;width:100%;flex-wrap:wrap;row-gap:4px}
+    nav a{white-space:nowrap}
+    nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+    .hero{height:auto;min-height:0}
+    .hero video{aspect-ratio:9/16;height:auto;max-height:82vh}
+    .ui-row{grid-template-columns:1fr}
+    .svc-head{grid-template-columns:1fr;gap:6px;padding:40px 16px 12px;margin-top:40px}
+    .hero-caption{position:static;grid-column:1/-1;color:var(--ink);padding:28px 16px 0;background:none}
+    .hero-caption a{border-color:var(--ink)}
+    .intro{padding:70px 16px;font-size:16px}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
+    .label span{white-space:normal}
+    .grid4,.services{grid-template-columns:1fr 1fr}
+    .notes{grid-template-columns:1fr 1fr;gap:22px;padding:22px 16px 0}
+    .band{padding:80px 16px}
+    .about{grid-template-columns:1fr}
+    .about-text{padding:44px 16px}
+    .portrait-panel{padding:44px 16px}
+    .portrait{width:min(240px,70%)}
+    footer{padding:70px 16px 30px}
+  }
+  @media (max-width:520px){.notes{grid-template-columns:1fr}.split.two-up{grid-template-columns:1fr}}
+
+  .open{padding:100px 30px 70px;max-width:980px}
+  .open small{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .open h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(44px,8vw,104px);line-height:.95;text-transform:uppercase;margin:16px 0 22px}
+  .open p,.lead{font-size:17px;line-height:1.65;max-width:680px}
+  .lead{padding:0 30px 24px}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin:0 30px}
+  .steps li{padding:22px 24px 24px 0;border-bottom:1px solid var(--line)}
+  .steps b,.flow b{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+  .steps h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase;margin:8px 0}
+  .steps p{font-size:13px;color:#555}
+  .pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0 30px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .pair figure{margin:0}.pair img{aspect-ratio:1/1;height:auto}
+  .pair figcaption{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#666;padding-top:7px}
+  .pairs h3{font-size:13px;font-weight:500;margin-top:10px}
+  .tw{padding:0 30px}
+  table{width:100%;border-collapse:collapse;font-size:13px;letter-spacing:.02em}
+  caption{text-align:left;color:#666;padding-bottom:10px}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line)}
+  th{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:#666}
+  .flow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap);padding:0 30px}
+  .flow li{background:var(--tile);padding:22px 18px;min-height:150px;position:relative}
+  .flow li p{margin-top:12px;font-size:15px;line-height:1.4}
+  .flow li.human{background:var(--ink);color:#fff}.flow li.human b{color:#ddd}
+  .flow li:not(:last-child)::after{content:"→";position:absolute;right:10px;top:18px}
+  .scene{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:34px 30px 12px}
+  .scene h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .scene span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#666}
+  .prog{list-style:none;display:grid;gap:24px var(--gap)}
+  .c6{grid-template-columns:repeat(6,1fr)}.c5{grid-template-columns:repeat(5,1fr)}
+  .prog b,.prog h4,.prog p{display:block;padding:0 14px 0 12px}
+  .prog b{font-size:11px;font-weight:500;letter-spacing:.12em;color:#666;margin-top:12px}
+  .prog h4{font-size:14px;font-weight:500;margin:3px 0}
+  .prog p{font-size:13px;line-height:1.5;color:#555}
+  .label{scroll-margin-top:80px}
+  .three{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:900px){
+    .scene{padding:28px 16px 10px}.c6,.c5{grid-template-columns:1fr 1fr}
+    .open{padding:60px 16px 44px}.lead{padding:0 16px 20px;font-size:16px}
+    .steps{grid-template-columns:1fr 1fr;margin:0 16px}.pairs{grid-template-columns:1fr;padding:0 16px}
+    .tw{padding:0 16px}.flow{grid-template-columns:1fr;padding:0 16px}
+    .flow li{min-height:0}.flow li:not(:last-child)::after{content:"↓"}
+  }
+  @media (max-width:520px){.steps,.three{grid-template-columns:1fr}th,td{padding-right:8px;font-size:12px}th{font-size:10px;letter-spacing:.04em}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="../">Dorothy Chou</a>
+  <nav><a href="#campaign">Workflow</a><a href="#example">Example</a><a href="#tracking">Tracking</a><a href="#system">Preena</a><a href="../grandma/">Grandma</a><a href="../">Portfolio</a></nav>
+  <a class="head-right" href="#contact">Contact</a>
+</header>
+<main>
+  <section class="open">
+    <small>AI creative operations</small>
+    <h1>From brief to final files</h1>
+    <p>AI creative work needs clear inputs, careful review and organized revisions. This holiday campaign shows how the work moved from brief to delivery.</p>
+  </section>
+  <div class="notes three">
+    <div><h3>Project</h3><p>The Grandma Series, a Forme Studio holiday campaign adapted from a short-video reference.</p></div>
+    <div><h3>AI use</h3><p>The scenes and people shown here are AI-generated. Selected earrings were corrected without AI.</p></div>
+    <div><h3>Tools</h3><p>Preena for stills, Veo for video, ElevenLabs for voiceover, Python and ffmpeg for fixes and editing, and Metricool for scheduling.</p></div>
+  </div>
+
+  <div class="label" id="campaign"><h2>Campaign workflow</h2><span>01 · Brief to delivery</span></div>
+  <ol class="steps"><li><b>01</b><h3>Brief</h3><p>Study the reference structure and define the product, story and brand requirements.</p></li><li><b>02</b><h3>Storyboard</h3><p>Plan the story, pacing and product moments before making images.</p></li><li><b>03</b><h3>References</h3><p>Organize product photos, dimensions, character sheets and styling.</p></li><li><b>04</b><h3>AI stills</h3><p>Set up each shot, generate options and select a take.</p></li><li><b>05</b><h3>Review</h3><p>Mark each shot OK or needs changes, with notes and references.</p></li><li><b>06</b><h3>Fix</h3><p>Rework only flagged shots and keep earlier versions.</p></li><li><b>07</b><h3>Video test</h3><p>Check motion and jewelry at 720p before final clips.</p></li><li><b>08</b><h3>Edit</h3><p>Bring together clips, voiceover, captions, music and color.</p></li><li><b>09</b><h3>Delivery</h3><p>Prepare Reels, carousels, captions and scheduling files.</p></li></ol>
+
+  <div class="label" id="example"><h2>Example: the cabinet</h2><span>02 · Feedback to revision</span></div>
+  <p class="lead">One shot from the Grandma campaign, shown in six of its 11 linked steps. Every image was selected for the storyboard at that stage. Feedback is shortened, and some stills also include earring retouching.</p>
+  <ol class="prog c6"><li><div class="vert"><img src="../img/workflow/progress/cabinet-1.jpg" alt="Cabinet scene, stage 1: first choice" loading="lazy"></div><b>01</b><h4>First choice</h4><p>The first version chosen for the storyboard.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-2.jpg" alt="Cabinet scene, stage 2: necklace size" loading="lazy"></div><b>02</b><h4>Necklace size</h4><p>The necklace was still too big. Make it smaller and finer.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-3.jpg" alt="Cabinet scene, stage 3: version restored" loading="lazy"></div><b>03</b><h4>Version restored</h4><p>A later earring fix looked worse, so this version was brought back.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-4.jpg" alt="Cabinet scene, stage 4: new view" loading="lazy"></div><b>04</b><h4>New view</h4><p>Show Grandma from behind, with family photos above the cabinet.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-5.jpg" alt="Cabinet scene, stage 5: door direction" loading="lazy"></div><b>05</b><h4>Door direction</h4><p>Open the doors from the center. Her hands were still at the sides.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-6.jpg" alt="Cabinet scene, stage 6: hands corrected" loading="lazy"></div><b>06</b><h4>Hands corrected</h4><p>Put both hands together in the middle, where the doors meet.</p></li></ol>
+  <div class="cta-row"><a class="btn" href="../grandma/">See how Grandma was made</a></div>
+
+  <div class="label" id="tracking"><h2>Tracking revisions</h2><span>03 · Original to revised</span></div>
+  <div class="tw"><table><caption>Earring retouch record, November 7, 2026. Each revised still links back to its original.</caption>
+    <thead><tr><th scope="col">Shot</th><th scope="col">Original AI still</th><th scope="col">Change</th><th scope="col">Revised still</th></tr></thead>
+    <tbody><tr><td>S1</td><td>SC-261107-021</td><td>Earring replaced</td><td>SC-261107-032</td></tr><tr><td>S2</td><td>SC-261107-029</td><td>Earring replaced</td><td>SC-261107-033</td></tr><tr><td>S3</td><td>SC-261107-023</td><td>Earring replaced</td><td>SC-261107-034</td></tr><tr><td>S4</td><td>SC-261107-024</td><td>Earring replaced</td><td>SC-261107-035</td></tr><tr><td>S8</td><td>SC-261107-025</td><td>Earring replaced</td><td>SC-261107-036</td></tr><tr><td>S9</td><td>SC-261107-013</td><td>Earring replaced</td><td>SC-261107-037</td></tr><tr><td>S11</td><td>SC-261107-030</td><td>Earring replaced</td><td>SC-261107-038</td></tr></tbody></table></div>
+
+  <div class="label" id="system"><h2>How Preena works</h2><span>04 · System overview</span></div>
+  <p class="lead">Preena turns product photos and brand guidance into listing copy and images. A person reviews the images before delivery.</p>
+  <ol class="flow"><li><b>Input</b><p>Product photos + brand guide</p></li><li><b>Analyze</b><p>Gemini creates structured product details</p></li><li><b>Prepare</b><p>Listing copy + image prompts</p></li><li><b>Generate</b><p>Product + on-model images</p></li><li class=human><b>Human review</b><p>Check, select and request fixes</p></li><li><b>Deliver</b><p>Approved files + store export</p></li></ol>
+  <div class="notes three">
+    <div><h3>Technology</h3><p>Python and Flask, Gemini through Vertex AI, and Cloudinary.</p></div>
+    <div><h3>Records and export</h3><p>Google Sheets records and Shopify-ready export files.</p></div>
+    <div><h3>My role</h3><p>Founder. Product vision, workflow design and creative direction.</p></div>
+  </div>
+  <div class="cta-row"><a class="btn" href="../">View the full portfolio</a></div>
+</main>
+<footer id="contact">
+  <div class="big">Let's work together</div>
+  <div class="links"><a class="textlink" href="mailto:doty1021@gmail.com">doty1021@gmail.com</a><a class="textlink" href="mailto:dorothy@preena.works">dorothy@preena.works</a><a class="textlink" href="https://preena.works" target="_blank" rel="noopener">Preena ↗</a><a class="textlink" href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <small>© 2026 Dorothy Chou</small>
+</footer>
+</body></html>

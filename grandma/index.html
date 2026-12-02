@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Making of Grandma — Dorothy Chou</title>
+<meta name="description" content="How the Grandma holiday film was made: characters, film color, 20 storyboard shots, changes and final stills.">
+<meta property="og:title" content="The Making of Grandma — Dorothy Chou">
+<meta property="og:description" content="Characters, film color and 20 storyboard shots. Select any shot to see how it was made.">
+<meta property="og:image" content="https://dorothy-chou.github.io/img/workflow/s13-still.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#7a7a7a;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,video{display:block;width:100%;height:100%;object-fit:cover}
+  .reel{position:relative;aspect-ratio:9/16;overflow:hidden;background:#111}
+  .sound{position:absolute;left:12px;bottom:12px;font:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.4);border:0;padding:6px 9px;cursor:pointer}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+  .wide{aspect-ratio:16/9;overflow:hidden;background:#111;position:relative}
+  .vert,.tall{position:relative}
+  .svc-head{display:grid;grid-template-columns:110px 260px 1fr;gap:20px;align-items:baseline;padding:54px 30px 16px;border-top:1px solid var(--line);margin-top:54px}
+  .svc-head span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .svc-head h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .svc-head p{font-size:13px;color:#555;max-width:520px}
+  .vert.web{background:#f4f4f2;padding:5% 9%}
+  .vert.web{display:flex;align-items:center;justify-content:center}
+  .vert.web img{object-fit:contain;width:auto;height:100%;max-width:100%;border:1px solid var(--line)}
+  .ui-tile{margin:0;background:#f4f4f2;padding:26px 26px 18px}
+  .ui-tile img{height:auto;object-fit:contain}
+  .ui-tile figcaption{margin-top:14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .reel-label{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.35);padding:3px 6px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .hero{height:calc(100vh - 58px);min-height:520px;position:relative}
+  .hero figure{overflow:hidden;height:100%}
+  .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:120px 0 34px;text-align:center;color:#fff;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.38),rgba(0,0,0,0))}
+  .hero-caption h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(34px,5vw,64px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .hero-caption p{margin-top:10px;font-size:14px}
+  .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
+
+  .intro{max-width:620px;margin:0 auto;padding:110px 30px;text-align:center;font-size:17px;line-height:1.65}
+  .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .tile{position:relative;background:var(--tile);aspect-ratio:3/4;overflow:hidden}
+  .tile.sq{aspect-ratio:1/1}
+  .tile .tag{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.85);padding:3px 6px}
+  .tile.dark .tag{background:rgba(0,0,0,.35);color:#fff}
+  .tall{aspect-ratio:4/5;overflow:hidden}
+  .vert{aspect-ratio:9/16;overflow:hidden}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:26px 30px 0}
+  .notes h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+  .notes p{color:#555;font-size:13px;line-height:1.6}
+
+  .band{padding:110px 30px;text-align:center}
+  .band blockquote{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(28px,4vw,52px);line-height:1.05;text-transform:uppercase;max-width:980px;margin:0 auto}
+  .band p{margin-top:18px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .service{background:var(--tile);padding:30px 26px 34px;min-height:230px;display:flex;flex-direction:column}
+  .service b{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted)}
+  .service h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase;margin:14px 0 10px}
+  .service p{font-size:13px;color:#555;line-height:1.6}
+  .cta-row{display:flex;justify-content:center;gap:28px;padding:34px 30px 0}
+  .btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+  .btn:hover{background:var(--ink);color:#fff}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:4px}
+  .portrait-panel{background:var(--paper);display:flex;align-items:center;justify-content:center;padding:70px 30px}
+  .portrait{width:min(320px,100%);margin:0}
+  .portrait img{aspect-ratio:4/5;object-position:center 30%;height:auto}
+  .portrait figcaption{margin-top:12px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .portrait-full img{object-position:center 30%}
+  .portrait-cap{position:absolute;left:18px;bottom:16px;font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#fff;mix-blend-mode:difference}
+  .about-text{padding:70px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
+  .about-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1;text-transform:uppercase;margin-bottom:24px}
+  .about-text p{font-size:15px;line-height:1.7;margin-bottom:14px;max-width:520px}
+  .facts{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}
+  .facts li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .facts li span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted)}
+
+  footer{padding:90px 30px 40px;text-align:center}
+  footer .big{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,8vw,110px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
+  footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  .ph{display:flex;align-items:center;justify-content:center;text-align:center;border:1px dashed #bbb;padding:16px}
+  .ph span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#666}
+  @media (max-width:900px){
+    header{gap:16px;padding:12px 16px;flex-wrap:wrap}
+    .logo{font-size:26px}
+    nav{gap:14px;font-size:13px;order:3;width:100%;flex-wrap:wrap;row-gap:4px}
+    nav a{white-space:nowrap}
+    nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+    .hero{height:auto;min-height:0}
+    .hero video{aspect-ratio:9/16;height:auto;max-height:82vh}
+    .ui-row{grid-template-columns:1fr}
+    .svc-head{grid-template-columns:1fr;gap:6px;padding:40px 16px 12px;margin-top:40px}
+    .hero-caption{position:static;grid-column:1/-1;color:var(--ink);padding:28px 16px 0;background:none}
+    .hero-caption a{border-color:var(--ink)}
+    .intro{padding:70px 16px;font-size:16px}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
+    .label span{white-space:normal}
+    .grid4,.services{grid-template-columns:1fr 1fr}
+    .notes{grid-template-columns:1fr 1fr;gap:22px;padding:22px 16px 0}
+    .band{padding:80px 16px}
+    .about{grid-template-columns:1fr}
+    .about-text{padding:44px 16px}
+    .portrait-panel{padding:44px 16px}
+    .portrait{width:min(240px,70%)}
+    footer{padding:70px 16px 30px}
+  }
+  @media (max-width:520px){.notes{grid-template-columns:1fr}.split.two-up{grid-template-columns:1fr}}
+
+
+  section,.act .thumb{scroll-margin-top:110px}
+  .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,31vw);gap:60px;padding:40px 30px 0;align-items:end}
+  .top small,.cap,figcaption,.act-h span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#666}
+  .top h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(44px,7.4vw,108px);line-height:.95;text-transform:uppercase;margin:16px 0 22px}
+  .top p,.lead{font-size:17px;line-height:1.6;max-width:640px}
+  .lead{padding:0 30px 26px}
+  .film{aspect-ratio:9/16;background:#111}
+  .facts3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+  .facts3 h3,.d-text h4{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+  .facts3 p{font-size:13px;color:#555}
+  .sub{position:sticky;top:58px;z-index:9;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:54px;display:flex;gap:26px;padding:0 30px;overflow-x:auto}
+  .sub a{padding:13px 0;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  .sub a[aria-current]{border-color:var(--ink)}
+  .people{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .sheet{aspect-ratio:1376/768;height:auto}
+  .p-row{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:20px 30px 0}
+  .p-row figure img{aspect-ratio:3/4;height:auto}figcaption{padding-top:7px}
+  .p-row h3,.act-h h3,.hist h3,.changes h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .p-row p{margin:8px 0 14px;font-size:14px;color:#555}
+  summary{cursor:pointer;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .style{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;padding-top:16px}
+  .style dt,.rev span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#666}.style dd{font-size:13px}
+  .color{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,58%);gap:40px;padding-left:30px}
+  .color-l{align-self:center}
+  .gb{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}
+  .gb button{font:inherit;font-size:12px;line-height:1.3;color:inherit;text-align:left;background:none;border:0;border-bottom:2px solid transparent;padding:0 0 8px;cursor:pointer;display:flex;flex-direction:column;gap:8px}
+  .gb button img{aspect-ratio:3/4;height:auto}.gb button[aria-pressed=true]{border-color:var(--ink);font-weight:500}
+  .gimg img{position:absolute;inset:0;opacity:0;transition:opacity .25s}.gimg img.on{opacity:1}
+  .gtext{min-height:3em}
+  .swatches{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:34px 0 22px;font-size:12px;line-height:1.3}
+  .swatches i{display:block;height:56px;margin-bottom:8px}
+  .color-l>p:last-child{font-size:13px;color:#555}
+  .act{display:grid;grid-template-columns:220px 1fr;gap:20px;padding-left:30px;margin-bottom:34px}
+  .act-h b{display:block;font-weight:500;font-size:15px;margin:6px 0 2px}.act-h p{font-size:13px;color:#555;margin-top:10px}
+  .strip{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px var(--gap)}
+  .thumb{display:block;font-size:13px;line-height:1.35;padding-bottom:4px}
+  .thumb img{aspect-ratio:9/16;height:auto;margin-bottom:9px;transition:opacity .2s}
+  .thumb:hover img{opacity:.82}.thumb:hover span{text-decoration:underline;text-underline-offset:3px}
+  .thumb b,.thumb span,.thumb em{display:block;padding-right:8px}
+  .thumb b{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-size:22px;font-weight:600;line-height:1.1}
+  .thumb em{font-style:normal;font-size:12px;color:#666;margin-top:3px}
+  :is(a,button,summary):focus-visible{outline:2px solid var(--ink);outline-offset:3px}h2:focus{outline:0}
+  .changes{display:grid;grid-template-columns:1fr 1fr;gap:40px 24px;padding:0 30px 50px}
+  .changes h3{margin:16px 0 6px}.changes p{font-size:14px;color:#555;margin-bottom:10px;max-width:520px}.changes .textlink{text-decoration:underline;text-underline-offset:3px}
+  .pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0 30px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}.pair img{aspect-ratio:1/1;height:auto}.pairs h3{font-size:13px;font-weight:500;margin-top:10px}
+  .three{grid-template-columns:repeat(3,1fr)}
+  .scene-h{padding:0 30px 12px;font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase}
+  .noscroll{overflow:hidden}
+  dialog{width:min(1120px,calc(100vw - 48px));max-width:none;max-height:calc(100dvh - 48px);margin:auto;border:0;padding:0;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+  dialog::backdrop{background:rgba(30,30,30,.72)}
+  .x{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;height:0}
+  .x button{font:inherit;color:inherit;background:var(--paper);border:0;height:48px;padding:0 20px;cursor:pointer}
+  .d-grid{display:grid;grid-template-columns:minmax(0,46%) 1fr}
+  .d-img{aspect-ratio:9/16;height:auto}
+  .d-text{padding:64px 44px 40px}
+  .d-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:64px;line-height:1;text-transform:uppercase;margin:14px 0 20px}
+  .d-text h2 span{display:block;font-size:30px;margin-top:6px}
+  .d-text>p{font-size:16px}.d-text>.cap{font-size:11px}.d-text h4{margin-top:30px}
+  .prods{list-style:none;display:grid;gap:8px}.prods li{display:flex;gap:14px;align-items:center;font-size:14px}
+  .prods img{width:72px;height:72px;flex:none;border:1px solid var(--line)}
+  .d-text .rev{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-size:15px}.rev span{display:block;margin-bottom:4px}.rev .flag{color:#9b3d24}
+  .hist{padding:36px 0 36px;border-top:1px solid var(--line)}.hist h3,.hist .cap{padding:0 24px}.hist .cap{margin:8px 0 16px;text-transform:none;letter-spacing:.02em;font-size:13px}
+  .prog{list-style:none;display:grid;gap:24px var(--gap)}.c6{grid-template-columns:repeat(6,1fr)}.c5{grid-template-columns:repeat(5,1fr)}
+  .prog b,.prog h4,.prog p{display:block;padding:0 10px}.prog b{font-size:11px;font-weight:500;color:#666;margin-top:10px}.prog h4{font-size:13px;font-weight:500}.prog p{font-size:12px;line-height:1.45;color:#555}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  @media (max-width:900px){
+    header{position:static}.sub{top:0;gap:20px;padding:0 16px;margin-top:40px}section,.act .thumb{scroll-margin-top:60px}
+    .top{grid-template-columns:1fr;gap:32px;padding:34px 0 0}.top>div:first-child{display:contents}.top .intro-t,.facts3{padding:0 16px}.film{order:1}.facts3{order:2;grid-template-columns:1fr;gap:16px;margin-top:0}
+    .lead{padding:0 16px 20px;font-size:16px}.people{grid-template-columns:1fr;gap:40px}.p-row{grid-template-columns:104px 1fr;gap:16px;padding:16px 16px 0}
+    .color{grid-template-columns:1fr;gap:24px;padding:0}.color-l{padding:0 16px;display:contents}.color-l>*{margin-left:16px;margin-right:16px}.color .split{grid-row:3}.gb{order:-2;margin-bottom:0}.gtext{order:-1}.swatches{margin-top:0;margin-bottom:0}
+    .act{grid-template-columns:1fr;padding:0;gap:14px;margin-bottom:40px}.act-h{padding:0 16px}.act-h p{margin-top:4px}
+    .strip{grid-template-columns:repeat(3,minmax(0,1fr))}.strip:has(li:nth-child(4):last-child){grid-template-columns:1fr 1fr}
+    .thumb b,.thumb span,.thumb em{padding-left:8px}.changes,.pairs{grid-template-columns:1fr;padding-left:16px;padding-right:16px}.scene-h{padding:0 16px 12px}
+    dialog{width:100vw;height:100dvh;max-height:none}.d-grid{grid-template-columns:1fr}.d-text{padding:24px 16px 30px}.d-text h2{font-size:48px}.d-text h2 span{font-size:26px}
+    .c6,.c5{grid-template-columns:1fr 1fr}.hist h3,.hist .cap{padding:0 16px}
+  }
+  @media (max-width:520px){.three,.style{grid-template-columns:1fr}}
+</style>
+<noscript><style>.detail{display:block!important}.d-grid{grid-template-columns:1fr}.d-img{display:none}.d-text{padding:8px}.prog{grid-template-columns:1fr 1fr}.gb{pointer-events:none}</style></noscript>
+</head>
+<body>
+<header><a class="logo" href="../">Dorothy Chou</a><nav><a href="../">Portfolio</a><a href="../ai-workflow/">AI Workflow</a></nav><a class="head-right" href="#contact">Contact</a></header>
+<main>
+  <div class="top">
+    <div><div class="intro-t"><small>The Grandma Series · Holiday campaign</small><h1>The making of Grandma</h1><p>Start with the finished film. Then see how the characters, color and shots came together.</p></div>
+      <div class="facts3"><div><h3>Project</h3><p>A Forme Studio holiday campaign, adapted from a short-video reference.</p></div><div><h3>AI use</h3><p>The film scenes and characters are AI-generated. Sophie’s look is based on a Forme model photo. Product photos are used as references, and selected earrings were corrected without AI.</p></div><div><h3>Tools</h3><p>Preena for stills, Veo for video, ElevenLabs for voiceover, and Python and ffmpeg for fixes and editing.</p></div></div></div>
+    <video class="film" controls playsinline preload="none" poster="../video/grandma-reel-nov30.jpg" src="../video/grandma-reel-nov30.mp4" aria-label="The finished Grandma film, 29 seconds"></video>
+  </div>
+  <nav class="sub" aria-label="Making of"><a href="#characters">Characters</a><a href="#color">Color</a><a href="#shots">Shots</a><a href="#changes">Changes</a><a href="#stills">Final stills</a></nav>
+
+  <section id="characters"><div class="label"><h2>Characters</h2><span>01 · References and styling</span></div>
+  <p class="lead">Each character sheet is the main reference in every shot where that character appears.</p>
+  <div class="people"><article class="person"><img class="sheet" src="../img/workflow/board/grandma-sheet.jpg" alt="Grandma: four-view character sheet showing front, three-quarter, side and full-body views"><div class="p-row"><figure><img src="../img/workflow/board/grandma-ref.jpg" alt="Grandma: AI-generated reference portrait"><figcaption>Generated reference</figcaption></figure><div><h3>Grandma</h3><p>An AI-generated portrait, developed into a four-view character sheet.</p><details><summary>Styling details</summary><dl class="style"><div><dt>Hair</dt><dd>Silver-white, neat high bun</dd></div><div><dt>Face</dt><dd>Rosy, natural wrinkles, thin gold wire-rim round glasses</dd></div><div><dt>Top</dt><dd>Pale powder-blue crewneck knit cardigan, buttoned</dd></div><div><dt>Dress</dt><dd>Cream midi with a tiny yellow floral print</dd></div><div><dt>Shoes</dt><dd>Beige flats</dd></div><div><dt>Jewelry</dt><dd>Small oval halo pendant, about 1.5 cm. Bow studs, about 1 cm. Emerald green tennis bracelet</dd></div></dl></details></div></div></article><article class="person"><img class="sheet" src="../img/workflow/board/sophie-sheet.jpg" alt="Sophie: four-view character sheet showing front, three-quarter, side and full-body views"><div class="p-row"><figure><img style="object-position:100% 50%" src="../img/workflow/board/sophie-ref.jpg" alt="Forme model photo used as the reference for Sophie"><figcaption>Forme model photo</figcaption></figure><div><h3>Sophie</h3><p>The granddaughter. Her look is based on a Forme model photo, then developed into a four-view character sheet.</p><details><summary>Styling details</summary><dl class="style"><div><dt>Age &amp; build</dt><dd>Late 20s, slim</dd></div><div><dt>Hair</dt><dd>Dark brown, centre part, sleek low bun</dd></div><div><dt>Face</dt><dd>Fresh luminous skin, natural brows, nude-rose lips</dd></div><div><dt>Outerwear</dt><dd>Long silver-grey faux-fox fur coat, worn open</dd></div><div><dt>Dress</dt><dd>Fitted black scoop-neck, long-sleeve knit midi</dd></div><div><dt>Shoes</dt><dd>Black heeled ankle boots</dd></div><div><dt>Accessories</dt><dd>Black structured top-handle bag, gold hardware, no logos</dd></div><div><dt>Jewelry</dt><dd>CZ lariat necklace from the start. Bow studs after the reveal, about 1 cm</dd></div></dl></details></div></div></article></div></section>
+
+  <section id="color"><div class="label"><h2>Color</h2><span>02 · One look for the film</span></div>
+  <div class="color"><div class="color-l"><div class="gb" role="group" aria-label="Compare color grades"><button type="button" data-g="original" data-t="The stills before any color grade." aria-pressed="false"><img src="../img/workflow/board/grade-s1-original.jpg" alt="">Original</button><button type="button" data-g="warm" data-t="Warmer overall, with much less blue." aria-pressed="false"><img src="../img/workflow/board/grade-s1-warm.jpg" alt="">Warm test</button><button type="button" data-g="a" data-t="A lighter grade, with less contrast and softer blues." aria-pressed="false"><img src="../img/workflow/board/grade-s1-a.jpg" alt="">Test A</button><button type="button" data-g="b" data-t="The chosen grade: lower contrast, lifted blacks, a slight blush and softer blues." aria-pressed="true"><img src="../img/workflow/board/grade-s1-b.jpg" alt="">Test B · chosen</button></div><p class="gtext" aria-live="polite">The chosen grade: lower contrast, lifted blacks, a slight blush and softer blues.</p><ul class="swatches"><li><i style="background:#ddbaa7"></i><span>Blush</span></li><li><i style="background:#caad85"></i><span>Camel</span></li><li><i style="background:#eee8dc"></i><span>Cream</span></li><li><i style="background:#eee6b6"></i><span>Butter yellow</span></li></ul><p>Blush, camel, cream and butter yellow set the direction. Test B was applied to all 20 storyboard stills. Night and dusk scenes could only get partway to this palette; a full match needs daylight stills.</p></div>
+  <div class="split"><div class="vert gimg" role="img" aria-label="House at dusk, shown in the selected color grade"><img data-g="original" class="" src="../img/workflow/board/grade-s1-original.jpg" alt=""><img data-g="warm" class="" src="../img/workflow/board/grade-s1-warm.jpg" alt=""><img data-g="a" class="" src="../img/workflow/board/grade-s1-a.jpg" alt=""><img data-g="b" class="on" src="../img/workflow/board/grade-s1-b.jpg" alt=""></div><div class="vert gimg" role="img" aria-label="Grandma at the armoire, shown in the selected color grade"><img data-g="original" class="" src="../img/workflow/board/grade-s9-original.jpg" alt=""><img data-g="warm" class="" src="../img/workflow/board/grade-s9-warm.jpg" alt=""><img data-g="a" class="" src="../img/workflow/board/grade-s9-a.jpg" alt=""><img data-g="b" class="on" src="../img/workflow/board/grade-s9-b.jpg" alt=""></div></div></div></section>
+
+  <section id="shots"><div class="label"><h2>Shots</h2><span>03 · 20 storyboard stills</span></div>
+  <p class="lead">Select a shot to see its timing, references and review notes. This is the round 4 board, before the video was made. In the finished film, the opening became a hug, the green bracelet was replaced, and the Christmas-morning family shots were left out.</p>
+  <div class="act"><div class="act-h"><h3>Act I</h3><b>The refusal</b><span>0:00–0:08</span><p>Grandma offers cash. Sophie says no, so Grandma gives her cookies.</p></div><ol class="strip"><li><a class="thumb" id="S1" href="#S1" aria-haspopup="dialog"><img src="../img/workflow/board/s1.jpg" alt="" loading="lazy"><b>S1</b><span>Snowy porch at dusk</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s1.jpg" alt="Shot S1: Snowy porch at dusk" loading="lazy"><div class="d-text"><p class="cap">Act I · The refusal · 0:00–0:02</p><h2 tabindex="-1">S1<span> Snowy porch at dusk</span></h2><p>A wide view of the house, with snow glowing in the lantern light.</p><p class="rev"><span>Review</span>The composition and snow work well. Optional: less snow in front, so the house reads faster.</p></div></div></div></li><li><a class="thumb" id="S2" href="#S2" aria-haspopup="dialog"><img src="../img/workflow/board/s2.jpg" alt="" loading="lazy"><b>S2</b><span>Pressing the cash</span><em>+ Versions</em></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s2.jpg" alt="Shot S2: Pressing the cash" loading="lazy"><div class="d-text"><p class="cap">Act I · The refusal · 0:02–0:04</p><h2 tabindex="-1">S2<span> Pressing the cash</span></h2><p>Grandma presses a small roll of cash into Sophie’s hand.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bracelet.jpg" alt="" loading="lazy"><span>Emerald Green Tennis Bracelet</span></li><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li><li><img src="../img/workflow/board/p-lariat.jpg" alt="" loading="lazy"><span>CZ Lariat Necklace</span></li></ul><p class="rev"><span>Review</span>Round 4: smaller pendant on a fine chain.</p></div></div><div class="hist"><h3>How this shot changed</h3><p class="cap">15 linked steps · 5 shown · includes later versions</p><ol class="prog c5"><li><div class="vert"><img src="../img/workflow/progress/cash-1.jpg" alt="Cash scene, stage 1: first choice" loading="lazy"></div><b>01</b><h4>First choice</h4><p>The first version chosen for the storyboard.</p></li><li><div class="vert"><img src="../img/workflow/progress/cash-2.jpg" alt="Cash scene, stage 2: necklace size" loading="lazy"></div><b>02</b><h4>Necklace size</h4><p>Make the pendant smaller, on a finer chain.</p></li><li><div class="vert"><img src="../img/workflow/progress/cash-3.jpg" alt="Cash scene, stage 3: new angle" loading="lazy"></div><b>03</b><h4>New angle</h4><p>Change to an over-the-shoulder view.</p></li><li><div class="vert"><img src="../img/workflow/progress/cash-4.jpg" alt="Cash scene, stage 4: version restored" loading="lazy"></div><b>04</b><h4>Version restored</h4><p>Move the scene to the green doors. A later gesture belonged in the next shot, so this version was brought back.</p></li><li><div class="vert"><img src="../img/workflow/progress/cash-5.jpg" alt="Cash scene, stage 5: more emotion" loading="lazy"></div><b>05</b><h4>More emotion</h4><p>Add more cash and make Grandma look happier.</p></li></ol><p class="cap">Every image was selected for the storyboard at that stage. Feedback is shortened. Some stills also include earring retouching.</p></div></div></li><li><a class="thumb" id="S3" href="#S3" aria-haspopup="dialog"><img src="../img/workflow/board/s3.jpg" alt="" loading="lazy"><b>S3</b><span>Pushing it back</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s3.jpg" alt="Shot S3: Pushing it back" loading="lazy"><div class="d-text"><p class="cap">Act I · The refusal · 0:04–0:06</p><h2 tabindex="-1">S3<span> Pushing it back</span></h2><p>Sophie laughs and pushes the cash back.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li><li><img src="../img/workflow/board/p-lariat.jpg" alt="" loading="lazy"><span>CZ Lariat Necklace</span></li></ul><p class="rev"><span>Review</span>Round 4: smaller pendant. This take keeps Grandma on the right, to match S2.</p></div></div></div></li><li><a class="thumb" id="S4" href="#S4" aria-haspopup="dialog"><img src="../img/workflow/board/s4.jpg" alt="" loading="lazy"><b>S4</b><span>“Fine. Just cookies, then.”</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s4.jpg" alt="Shot S4: “Fine. Just cookies, then.”" loading="lazy"><div class="d-text"><p class="cap">Act I · The refusal · 0:06–0:08</p><h2 tabindex="-1">S4<span> “Fine. Just cookies, then.”</span></h2><p>Grandma offers the rose cookie tin, over Sophie’s shoulder.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li></ul><p class="rev"><span>Review</span>Round 4: smaller pendant, just below the collarbone.</p></div></div></div></li></ol></div>
+  <div class="act"><div class="act-h"><h3>Act II</h3><b>First twist</b><span>0:08–0:16</span><p>In the car, Sophie finds jewelry among the cookies.</p></div><ol class="strip"><li><a class="thumb" id="S5" href="#S5" aria-haspopup="dialog"><img src="../img/workflow/board/s5.jpg" alt="" loading="lazy"><b>S5</b><span>Opening the tin in the car</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s5.jpg" alt="Shot S5: Opening the tin in the car" loading="lazy"><div class="d-text"><p class="cap">Act II · First twist · 0:08–0:09</p><h2 tabindex="-1">S5<span> Opening the tin in the car</span></h2><p>Sophie opens the tin on her lap: cookies.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-lariat.jpg" alt="" loading="lazy"><span>CZ Lariat Necklace</span></li></ul><p class="rev"><span>Review</span>Round 2: the necklace is now visible over the black dress.</p></div></div></div></li><li><a class="thumb" id="S6B" href="#S6B" aria-haspopup="dialog"><img src="../img/workflow/board/s6b.jpg" alt="" loading="lazy"><b>S6B</b><span>The earrings under the parchment</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s6b.jpg" alt="Shot S6B: The earrings under the parchment" loading="lazy"><div class="d-text"><p class="cap">Act II · First twist · 0:09–0:13</p><h2 tabindex="-1">S6B<span> The earrings under the parchment</span></h2><p>A hand lifts the parchment. The jewelry is hidden among the cookies.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li><li><img src="../img/workflow/board/p-bowpendant.jpg" alt="" loading="lazy"><span>Bow Pendant Necklace</span></li></ul><p class="rev"><span>Review</span>Round 3: each cookie should be wrapped. Take 2 was used.</p></div></div></div></li><li><a class="thumb" id="S7" href="#S7" aria-haspopup="dialog"><img src="../img/workflow/board/s7.jpg" alt="" loading="lazy"><b>S7</b><span>Putting them on in the mirror</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s7.jpg" alt="Shot S7: Putting them on in the mirror" loading="lazy"><div class="d-text"><p class="cap">Act II · First twist · 0:13–0:15</p><h2 tabindex="-1">S7<span> Putting them on in the mirror</span></h2><p>Sophie puts the earrings on, seen in the rearview mirror.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li><li><img src="../img/workflow/board/p-lariat.jpg" alt="" loading="lazy"><span>CZ Lariat Necklace</span></li></ul><p class="rev"><span>Review</span>Round 2: smaller earrings. Their size still needs checking against the product.</p></div></div></div></li><li><a class="thumb" id="S8" href="#S8" aria-haspopup="dialog"><img src="../img/workflow/board/s8.jpg" alt="" loading="lazy"><b>S8</b><span>Grandma’s matching pair</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s8.jpg" alt="Shot S8: Grandma’s matching pair" loading="lazy"><div class="d-text"><p class="cap">Act II · First twist · 0:15–0:16</p><h2 tabindex="-1">S8<span> Grandma’s matching pair</span></h2><p>Grandma waves from outside the house and shows her matching earring.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li></ul><p class="rev"><span>Review</span>Round 4: smaller pendant. A closer take was chosen, so Grandma reads better.</p></div></div></div></li></ol></div>
+  <div class="act"><div class="act-h"><h3>Act III</h3><b>Second twist</b><span>0:16–0:22</span><p>There are more tins, each with a name on it.</p></div><ol class="strip"><li><a class="thumb" id="S9" href="#S9" aria-haspopup="dialog"><img src="../img/workflow/board/s9.jpg" alt="" loading="lazy"><b>S9</b><span>The armoire</span><em>+ Versions</em></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s9.jpg" alt="Shot S9: The armoire" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:16–0:18</p><h2 tabindex="-1">S9<span> The armoire</span></h2><p>Grandma opens an armoire stacked with name-tagged tins.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li></ul><p class="rev"><span class="flag">Review</span>Needs fix: make the necklace smaller to match the reference.</p></div></div><div class="hist"><h3>How this shot changed</h3><p class="cap">11 linked steps · 6 shown · includes later versions</p><ol class="prog c6"><li><div class="vert"><img src="../img/workflow/progress/cabinet-1.jpg" alt="Cabinet scene, stage 1: first choice" loading="lazy"></div><b>01</b><h4>First choice</h4><p>The first version chosen for the storyboard.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-2.jpg" alt="Cabinet scene, stage 2: necklace size" loading="lazy"></div><b>02</b><h4>Necklace size</h4><p>The necklace was still too big. Make it smaller and finer.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-3.jpg" alt="Cabinet scene, stage 3: version restored" loading="lazy"></div><b>03</b><h4>Version restored</h4><p>A later earring fix looked worse, so this version was brought back.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-4.jpg" alt="Cabinet scene, stage 4: new view" loading="lazy"></div><b>04</b><h4>New view</h4><p>Show Grandma from behind, with family photos above the cabinet.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-5.jpg" alt="Cabinet scene, stage 5: door direction" loading="lazy"></div><b>05</b><h4>Door direction</h4><p>Open the doors from the center. Her hands were still at the sides.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-6.jpg" alt="Cabinet scene, stage 6: hands corrected" loading="lazy"></div><b>06</b><h4>Hands corrected</h4><p>Put both hands together in the middle, where the doors meet.</p></li></ol><p class="cap">Every image was selected for the storyboard at that stage. Feedback is shortened. Some stills also include earring retouching.</p></div></div></li><li><a class="thumb" id="S10a" href="#S10a" aria-haspopup="dialog"><img src="../img/workflow/board/s10a.jpg" alt="" loading="lazy"><b>S10a</b><span>Tin: Daughter</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s10a.jpg" alt="Shot S10a: Tin: Daughter" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:18–0:19</p><h2 tabindex="-1">S10a<span> Tin: Daughter</span></h2><p>The lid lifts on the DAUGHTER tin.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-starburst.jpg" alt="" loading="lazy"><span>Starburst CZ Studs</span></li></ul><p class="rev"><span>Review</span>Round 3: the tag was changed from MOM to DAUGHTER.</p></div></div></div></li><li><a class="thumb" id="S10b" href="#S10b" aria-haspopup="dialog"><img src="../img/workflow/board/s10b.jpg" alt="" loading="lazy"><b>S10b</b><span>Tin: Mia</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s10b.jpg" alt="Shot S10b: Tin: Mia" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:19–0:20</p><h2 tabindex="-1">S10b<span> Tin: Mia</span></h2><p>The lid lifts on the MIA tin.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-antler.jpg" alt="" loading="lazy"><span>Antler CZ Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: studs placed in a clear pouch.</p></div></div></div></li><li><a class="thumb" id="S10c" href="#S10c" aria-haspopup="dialog"><img src="../img/workflow/board/s10c.jpg" alt="" loading="lazy"><b>S10c</b><span>Tin: Aunt Lily</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s10c.jpg" alt="Shot S10c: Tin: Aunt Lily" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:20–0:20.5</p><h2 tabindex="-1">S10c<span> Tin: Aunt Lily</span></h2><p>The lid lifts on the AUNT LILY tin.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-garnet.jpg" alt="" loading="lazy"><span>Garnet &amp; Aquamarine Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: readable name tag and a clear pouch.</p></div></div></div></li><li><a class="thumb" id="S10d" href="#S10d" aria-haspopup="dialog"><img src="../img/workflow/board/s10d.jpg" alt="" loading="lazy"><b>S10d</b><span>Tin: Emma</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s10d.jpg" alt="Shot S10d: Tin: Emma" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:20.5–0:21</p><h2 tabindex="-1">S10d<span> Tin: Emma</span></h2><p>The lid lifts on the EMMA tin.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-greenblue.jpg" alt="" loading="lazy"><span>Green &amp; Blue Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: readable name tag and a clear pouch.</p></div></div></div></li><li><a class="thumb" id="S11" href="#S11" aria-haspopup="dialog"><img src="../img/workflow/board/s11.jpg" alt="" loading="lazy"><b>S11</b><span>The wink</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s11.jpg" alt="Shot S11: The wink" loading="lazy"><div class="d-text"><p class="cap">Act III · Second twist · 0:21–0:22</p><h2 tabindex="-1">S11<span> The wink</span></h2><p>Grandma closes a tin and winks at the camera.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bracelet.jpg" alt="" loading="lazy"><span>Emerald Green Tennis Bracelet</span></li><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li></ul><p class="rev"><span>Review</span>Round 4: smaller pendant. The bracelet and studs stay visible.</p></div></div></div></li></ol></div>
+  <div class="act"><div class="act-h"><h3>Act IV</h3><b>Christmas morning</b><span>0:22–0:30</span><p>The family wears the gifts on Christmas morning.</p></div><ol class="strip"><li><a class="thumb" id="S12a" href="#S12a" aria-haspopup="dialog"><img src="../img/workflow/board/s12a.jpg" alt="" loading="lazy"><b>S12a</b><span>Mom</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s12a.jpg" alt="Shot S12a: Mom" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:22–0:22.6</p><h2 tabindex="-1">S12a<span> Mom</span></h2><p>Christmas morning, with the label “Mom.”</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-starburst.jpg" alt="" loading="lazy"><span>Starburst CZ Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: same face, much smaller studs.</p></div></div></div></li><li><a class="thumb" id="S12b" href="#S12b" aria-haspopup="dialog"><img src="../img/workflow/board/s12b.jpg" alt="" loading="lazy"><b>S12b</b><span>Cousin Mia</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s12b.jpg" alt="Shot S12b: Cousin Mia" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:22.6–0:23.2</p><h2 tabindex="-1">S12b<span> Cousin Mia</span></h2><p>Christmas morning, with the label “Cousin Mia.”</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-antler.jpg" alt="" loading="lazy"><span>Antler CZ Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: same face, smaller studs. They may be too small to read on a phone.</p></div></div></div></li><li><a class="thumb" id="S12c" href="#S12c" aria-haspopup="dialog"><img src="../img/workflow/board/s12c.jpg" alt="" loading="lazy"><b>S12c</b><span>Aunt Lily</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s12c.jpg" alt="Shot S12c: Aunt Lily" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:23.2–0:23.8</p><h2 tabindex="-1">S12c<span> Aunt Lily</span></h2><p>Christmas morning, with the label “Aunt Lily.”</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-garnet.jpg" alt="" loading="lazy"><span>Garnet &amp; Aquamarine Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: the earrings moved from her fingers to her ears, at a smaller size.</p></div></div></div></li><li><a class="thumb" id="S12d" href="#S12d" aria-haspopup="dialog"><img src="../img/workflow/board/s12d.jpg" alt="" loading="lazy"><b>S12d</b><span>Cousin Emma</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s12d.jpg" alt="Shot S12d: Cousin Emma" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:23.8–0:24.4</p><h2 tabindex="-1">S12d<span> Cousin Emma</span></h2><p>Christmas morning, with the label “Cousin Emma.”</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-greenblue.jpg" alt="" loading="lazy"><span>Green &amp; Blue Studs</span></li></ul><p class="rev"><span>Review</span>Round 2: same face, smaller studs.</p></div></div></div></li><li><a class="thumb" id="S12e" href="#S12e" aria-haspopup="dialog"><img src="../img/workflow/board/s12e.jpg" alt="" loading="lazy"><b>S12e</b><span>Cheek to cheek</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s12e.jpg" alt="Shot S12e: Cheek to cheek" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:24.4–0:26</p><h2 tabindex="-1">S12e<span> Cheek to cheek</span></h2><p>Grandma and Sophie sit by the tree in matching bow earrings.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li><li><img src="../img/workflow/board/p-lariat.jpg" alt="" loading="lazy"><span>CZ Lariat Necklace</span></li><li><img src="../img/workflow/board/p-halo.jpg" alt="" loading="lazy"><span>Oval Halo Pendant Necklace</span></li></ul><p class="rev"><span class="flag">Review</span>Needs fix: Sophie’s necklace is wrong. Remake it.</p></div></div></div></li><li><a class="thumb" id="S13" href="#S13" aria-haspopup="dialog"><img src="../img/workflow/board/s13.jpg" alt="" loading="lazy"><b>S13</b><span>End card</span></a>
+      <div class="detail" hidden><div class="d-grid"><img class="d-img" src="../img/workflow/board/s13.jpg" alt="Shot S13: End card" loading="lazy"><div class="d-text"><p class="cap">Act IV · Christmas morning · 0:26–0:30</p><h2 tabindex="-1">S13<span> End card</span></h2><p>A tin, cookies and Forme cards. The end text is added in the edit.</p><h4>Product references</h4><ul class="prods" aria-label="Product references"><li><img src="../img/workflow/board/p-bow.jpg" alt="" loading="lazy"><span>Cubic Zirconia Bow Studs</span></li><li><img src="../img/workflow/board/p-bowpendant.jpg" alt="" loading="lazy"><span>Bow Pendant Necklace</span></li></ul><p class="rev"><span>Review</span>Round 2: jewelry in clear pouches. The card text is still AI-made and may need replacing.</p></div></div></div></li></ol></div></section>
+
+  <section id="changes"><div class="label"><h2>Changes</h2><span>04 · Feedback and fixes</span></div>
+  <div class="changes"><article><div class="split"><figure><div class="vert"><img src="../img/workflow/progress/cabinet-1.jpg" alt="The cabinet: first choice" loading="lazy"></div><figcaption>First choice</figcaption></figure><figure><div class="vert"><img src="../img/workflow/progress/cabinet-6.jpg" alt="The cabinet: later version" loading="lazy"></div><figcaption>Later version</figcaption></figure></div><h3>The cabinet</h3><p>The necklace became smaller. The view moved behind Grandma, and her hands now meet where the doors open.</p><a class="textlink" href="#S9" data-shot="S9">See 6 versions of S9 →</a></article><article><div class="split"><figure><div class="vert"><img src="../img/workflow/progress/cash-1.jpg" alt="The cash scene: first choice" loading="lazy"></div><figcaption>First choice</figcaption></figure><figure><div class="vert"><img src="../img/workflow/progress/cash-5.jpg" alt="The cash scene: later version" loading="lazy"></div><figcaption>Later version</figcaption></figure></div><h3>The cash scene</h3><p>The pendant became smaller and the scene moved to the green doors. Later feedback asked for more cash and a happier Grandma.</p><a class="textlink" href="#S2" data-shot="S2">See 5 versions of S2 →</a></article></div>
+  <h3 class="scene-h">Earring fixes</h3>
+  <p class="lead">AI kept changing the bow earrings. In this later round, the real earring was taken from a brand photo and placed into the still at the planned size, with matching color and shadow. These fixes did not use AI. The details are enlarged, so they look softer than the full stills.</p>
+  <div class="pairs"><div><div class="pair"><figure><img src="../img/workflow/s1-before.jpg" alt="Shot S1 before: wrong bow shape" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="../img/workflow/s1-after.jpg" alt="Shot S1 after: earring replaced using a product photo" loading="lazy"><figcaption>After</figcaption></figure></div><h3>Shot S1 · Wrong bow shape</h3></div><div><div class="pair"><figure><img src="../img/workflow/s8-before.jpg" alt="Shot S8 before: wrong earring shape" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="../img/workflow/s8-after.jpg" alt="Shot S8 after: earring replaced using a product photo" loading="lazy"><figcaption>After</figcaption></figure></div><h3>Shot S8 · Wrong earring shape</h3></div><div><div class="pair"><figure><img src="../img/workflow/s11-before.jpg" alt="Shot S11 before: wrong bow shape and size" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="../img/workflow/s11-after.jpg" alt="Shot S11 after: earring replaced using a product photo" loading="lazy"><figcaption>After</figcaption></figure></div><h3>Shot S11 · Wrong bow shape and size</h3></div></div></section>
+
+  <section id="stills"><div class="label"><h2>Final stills</h2><span>05 · Selected campaign images</span></div>
+  <div class="grid4">
+    <div class="vert"><img src="../img/workflow/s9-still.jpg" alt="AI campaign still: Grandma opening an antique cabinet"></div>
+    <div class="vert"><img src="../img/workflow/s10a-still.jpg" alt="Campaign still: labeled cookie tin with jewelry gifts"></div>
+    <div class="vert"><img src="../img/workflow/s11-still.jpg" alt="Campaign still: Grandma beside a cookie tin"></div>
+    <div class="vert"><img src="../img/workflow/s13-still.jpg" alt="Campaign still: jewelry gift boxes, cookies and ribbon"></div>
+  </div></section>
+  <div class="cta-row"><a class="btn" href="../ai-workflow/">See the AI workflow</a><a class="btn" href="../">View the portfolio</a></div>
+</main>
+<footer id="contact">
+  <div class="big">Let's work together</div>
+  <div class="links"><a class="textlink" href="mailto:doty1021@gmail.com">doty1021@gmail.com</a><a class="textlink" href="mailto:dorothy@preena.works">dorothy@preena.works</a><a class="textlink" href="https://preena.works" target="_blank" rel="noopener">Preena ↗</a><a class="textlink" href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <small>© 2026 Dorothy Chou</small>
+</footer>
+<dialog id="shot" aria-labelledby="shotTitle"><div class="x"><button id="shotClose" type="button">Close</button></div><div id="shotBody"></div></dialog>
+<script>
+(()=>{
+  const dlg=document.getElementById('shot'),slot=document.getElementById('shotBody'),base=location.pathname+location.search;
+  const find=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).toLowerCase()}catch(e){}return [...document.querySelectorAll('.thumb')].find(t=>t.id.toLowerCase()===h)};
+  let opener=null,closing=false;
+  const sync=()=>{
+    closing=false;
+    const t=find();
+    if(!t){if(dlg.open)dlg.close();return}
+    slot.replaceChildren(...[...t.nextElementSibling.cloneNode(true).childNodes]);
+    const h=slot.querySelector('h2');h.id='shotTitle';
+    if(!dlg.open){if(!opener){opener=t;t.scrollIntoView({block:'center',behavior:'instant'})}dlg.showModal();document.documentElement.classList.add('noscroll')}
+    dlg.scrollTop=0;h.focus({preventScroll:true});
+  };
+  const shut=()=>{if(closing)return;closing=true;if(history.state&&history.state.shot)history.back();else{history.replaceState(null,'',base);sync()}};
+  document.querySelectorAll('.thumb,[data-shot]').forEach(a=>a.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+    e.preventDefault();opener=a;history.pushState({shot:1},'',a.getAttribute('href'));sync();
+  }));
+  dlg.addEventListener('cancel',e=>{e.preventDefault();shut()});
+  dlg.addEventListener('click',e=>{if(e.target===dlg)shut()});
+  document.getElementById('shotClose').addEventListener('click',shut);
+  dlg.addEventListener('close',()=>{if(dlg.open)return;document.documentElement.classList.remove('noscroll');slot.replaceChildren();if(find()){history.replaceState(null,'',base)}if(opener)opener.focus({preventScroll:true});opener=null});
+  addEventListener('popstate',sync);addEventListener('hashchange',sync);sync();
+
+  const gb=[...document.querySelectorAll('.gb button')],gt=document.querySelector('.gtext');
+  gb.forEach(b=>b.addEventListener('click',()=>{
+    gb.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    document.querySelectorAll('.gimg img').forEach(i=>i.classList.toggle('on',i.dataset.g===b.dataset.g));
+    gt.textContent=b.dataset.t;
+  }));
+
+  const links=[...document.querySelectorAll('.sub a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const mark=()=>{let c=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<170)c=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)c=secs.length-1;
+    links.forEach((a,i)=>i===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+  addEventListener('scroll',mark,{passive:true});mark();
+})();
+</script>
+</body></html>

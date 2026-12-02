@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dorothy Chou — Creative Direction · Preena</title>
+<meta name="description" content="Dorothy Chou — creative director and founder of Preena, a jewelry creative studio and AI platform. Creative direction, campaigns and AI-powered production for jewelry brands.">
+<meta property="og:title" content="Dorothy Chou — Creative Direction">
+<meta property="og:description" content="Brand worlds, campaigns and AI-powered production for jewelry brands.">
+<meta property="og:image" content="https://dorothy-chou.github.io/img/s01-01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#7a7a7a;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,video{display:block;width:100%;height:100%;object-fit:cover}
+  .reel{position:relative;aspect-ratio:9/16;overflow:hidden;background:#111}
+  .sound{position:absolute;left:12px;bottom:12px;font:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.4);border:0;padding:6px 9px;cursor:pointer}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+  .wide{aspect-ratio:16/9;overflow:hidden;background:#111;position:relative}
+  .vert,.tall{position:relative}
+  .svc-head{display:grid;grid-template-columns:110px 260px 1fr;gap:20px;align-items:baseline;padding:54px 30px 16px;border-top:1px solid var(--line);margin-top:54px}
+  .svc-head span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .svc-head h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .svc-head p{font-size:13px;color:#555;max-width:520px}
+  .vert.web{background:#f4f4f2;padding:5% 9%}
+  .vert.web{display:flex;align-items:center;justify-content:center}
+  .vert.web img{object-fit:contain;width:auto;height:100%;max-width:100%;border:1px solid var(--line)}
+  .ui-tile{margin:0;background:#f4f4f2;padding:26px 26px 18px}
+  .ui-tile img{height:auto;object-fit:contain}
+  .ui-tile figcaption{margin-top:14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .reel-label{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.35);padding:3px 6px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .hero{height:calc(100vh - 58px);min-height:520px;position:relative}
+  .hero figure{overflow:hidden;height:100%}
+  .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:120px 30px 34px;text-align:left;color:#fff;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.38),rgba(0,0,0,0))}
+  .hero-caption h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(34px,5vw,64px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .hero-caption p{margin-top:10px;font-size:14px}
+  .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
+
+  .intro{max-width:620px;margin:0 auto;padding:110px 30px;text-align:center;font-size:17px;line-height:1.65}
+  .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .tile{position:relative;background:var(--tile);aspect-ratio:3/4;overflow:hidden}
+  .tile.sq{aspect-ratio:1/1}
+  .tile .tag{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.85);padding:3px 6px}
+  .tile.dark .tag{background:rgba(0,0,0,.35);color:#fff}
+  .tall{aspect-ratio:4/5;overflow:hidden}
+  .vert{aspect-ratio:9/16;overflow:hidden}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:26px 30px 0}
+  .notes h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+  .notes p{color:#555;font-size:13px;line-height:1.6}
+
+  .band{padding:110px 30px;text-align:center}
+  .band blockquote{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(28px,4vw,52px);line-height:1.05;text-transform:uppercase;max-width:980px;margin:0 auto}
+  .band p{margin-top:18px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .service{background:var(--tile);padding:30px 26px 34px;min-height:230px;display:flex;flex-direction:column}
+  .service b{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted)}
+  .service h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase;margin:14px 0 10px}
+  .service p{font-size:13px;color:#555;line-height:1.6}
+  .cta-row{display:flex;justify-content:center;gap:28px;padding:34px 30px 0}
+  .btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+  .btn:hover{background:var(--ink);color:#fff}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:4px}
+  .portrait-panel{background:var(--paper);display:flex;align-items:center;justify-content:center;padding:70px 30px}
+  .portrait{width:min(320px,100%);margin:0}
+  .portrait img{aspect-ratio:4/5;object-position:center 30%;height:auto}
+  .portrait figcaption{margin-top:12px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .portrait-full img{object-position:center 30%}
+  .portrait-cap{position:absolute;left:18px;bottom:16px;font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#fff;mix-blend-mode:difference}
+  .about-text{padding:70px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
+  .about-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1;text-transform:uppercase;margin-bottom:24px}
+  .about-text p{font-size:15px;line-height:1.7;margin-bottom:14px;max-width:520px}
+  .facts{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}
+  .facts li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .facts li span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted)}
+
+  footer{padding:90px 30px 40px;text-align:center}
+  footer .big{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,8vw,110px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
+  footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  .doty-lead{aspect-ratio:1794/1344;overflow:hidden;background:#f6f2eb}
+  @media (max-width:900px){
+    header{gap:16px;padding:12px 16px;flex-wrap:wrap}
+    .logo{font-size:26px}
+    nav{gap:14px;font-size:13px;order:3;width:100%;flex-wrap:wrap;row-gap:4px}
+    nav a{white-space:nowrap}
+    nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+    .hero{height:auto;min-height:0}
+    .hero video{aspect-ratio:9/16;height:auto;max-height:82vh}
+    .ui-row{grid-template-columns:1fr}
+    .svc-head{grid-template-columns:1fr;gap:6px;padding:40px 16px 12px;margin-top:40px}
+    .hero-caption{position:static;grid-column:1/-1;color:var(--ink);padding:28px 16px 0;text-align:center;background:none}
+    .hero-caption a{border-color:var(--ink)}
+    .intro{padding:70px 16px;font-size:16px}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
+    .label span{white-space:normal}
+    .grid4,.services{grid-template-columns:1fr 1fr}
+    .notes{grid-template-columns:1fr 1fr;gap:22px;padding:22px 16px 0}
+    .band{padding:80px 16px}
+    .about{grid-template-columns:1fr}
+    .about-text{padding:44px 16px}
+    .portrait-panel{padding:44px 16px}
+    .portrait{width:min(240px,70%)}
+    footer{padding:70px 16px 30px}
+  }
+  @media (max-width:520px){.notes{grid-template-columns:1fr}.split.two-up{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">Dorothy Chou</a>
+  <nav>
+    <a href="#forme">Forme Studio</a>
+    <a href="#grandma">Campaigns</a>
+    <a href="#preena">Preena</a>
+    <a href="#production">AI Production</a>
+    <a href="#doty">Doty Chou Objects</a>
+    <a href="./ai-workflow/">AI Workflow</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="head-right" href="#contact">Contact</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="video/hero-jewelry.jpg" aria-label="Forme Studio film: gold sculptural earrings"></video>
+    <div class="hero-caption">
+      <h1>Creative direction</h1>
+      <p>Preena · Creative direction and AI production for jewelry brands</p>
+      <a href="#forme">See the work</a>
+    </div>
+  </section>
+
+  <section class="intro">
+    <small>Queens, New York</small>
+    I'm a creative director and the founder of Preena, a jewelry creative studio and AI platform that turns product photos into campaign-ready images, films and listings, with human review against the real product. I also founded two separate brands: Doty Chou Objects, handcrafted concrete jewelry and home décor, and Forme Studio, sculptural jewelry.
+  </section>
+
+  <!-- Forme Studio -->
+  <div class="label" id="forme"><h2>Forme Studio</h2><span>01 · Brand creation</span></div>
+  <div class="grid4">
+    <div class="tile sq dark"><img src="img/forme-1.jpg" alt="Pebbled leaf stud earrings"><span class="tag">Pebbled Leaf</span></div>
+    <div class="tile sq"><img src="img/forme-2.jpg" alt="Sculptural ribbon earrings"><span class="tag">Sculptural Ribbon</span></div>
+    <div class="tile sq"><img src="img/forme-3.jpg" alt="Sculptural molten earring on ear"><span class="tag">Molten</span></div>
+    <div class="tile sq"><img src="img/forme-4.jpg" alt="Sculptural fluid abstract studs"><span class="tag">Fluid Abstract</span></div>
+  </div>
+  <div class="split two-up" style="margin-top:var(--gap)">
+    <div class="tall"><img src="img/s04-02.jpg" alt="Sculptural Flow campaign frame: Some feelings don't fit into words"></div>
+    <div class="tall"><img src="img/s01-01.jpg" alt="Model wrapped in green fabric wearing a gold sculptural Forme Studio earring" loading="lazy"></div>
+  </div>
+  <div class="notes">
+    <div><h3>Role</h3><p>Founder and creative director, from positioning to the live storefront.</p></div>
+    <div><h3>Brand idea</h3><p>Sculptural jewelry for everyday elegance: refined form, soft structure, quiet expression.</p></div>
+    <div><h3>What I built</h3><p>Collection curation, visual language, campaigns and the Shopify store.</p></div>
+  </div>
+
+  <!-- Grandma Series -->
+  <div class="label" id="grandma"><h2>The Grandma Series</h2><span>02 · Holiday campaign</span></div>
+  <div class="grid4">
+    <div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/grandma-reel-nov30.jpg" src="video/grandma-reel-nov30.mp4" aria-label="Grandma Series Reel"></video><button class="sound" type="button">Sound on</button></div>
+    <div class="vert"><img src="img/workflow/s11-still.jpg" alt="Grandma adjusting her glasses beside a cookie tin"></div>
+    <div class="vert"><img src="img/workflow/s10a-still.jpg" alt="Labeled cookie tin opened to show jewelry gifts"></div>
+    <div class="vert"><img src="img/s08-01.jpg" alt="Cookie tin opened to reveal Forme Studio gift boxes"></div>
+  </div>
+  <div class="grid4" style="margin-top:var(--gap)">
+    <div class="tile"><img src="img/s10-02.jpg" alt="Grandma beside her cupboard of cookie tins"></div>
+    <div class="tile"><img src="img/s09-01.jpg" alt="Mother trying on her earrings by the tree"></div>
+    <div class="tile"><img src="img/s09-02.jpg" alt="Teenager smiling, wearing her studs"></div>
+    <div class="tile"><img src="img/s09-03.jpg" alt="Woman laughing, wearing her studs"></div>
+  </div>
+  <div class="notes">
+    <div><h3>The idea</h3><p>A holiday story adapted from a short-video reference. Jewelry gifts are hidden in a cookie tin.</p></div>
+    <div><h3>The story</h3><p>Vertical Reels and carousels: the reveal, then Christmas morning with every family member wearing their gift.</p></div>
+    <div><h3>The standard</h3><p>Jewelry is reviewed against product references and corrected where needed.</p></div>
+    <div><h3>Role</h3><p>Brand adaptation, art direction and AI video production. <a class="textlink" href="./grandma/">See how it was made →</a></p></div>
+  </div>
+
+  <section class="band">
+    <blockquote>Your product, not a lookalike</blockquote>
+    <p>Human review against the real piece</p>
+  </section>
+
+  <!-- Botanical -->
+  <div class="label"><h2>Botanical</h2><span>03 · Product campaign</span></div>
+  <div class="wide"><video autoplay muted loop playsinline preload="metadata" poster="video/botanical.jpg" src="video/botanical.mp4" aria-label="Organic Petal stud film: Everyday jewelry, refined in form"></video></div>
+  <div class="grid4" style="margin-top:var(--gap)">
+    <div class="tile"><img src="img/s06-01.jpg" alt="White enamel petal stud on ear"></div>
+    <div class="tile"><img src="img/s06-02.jpg" alt="Petal stud in dappled garden light"></div>
+    <div class="tile"><img src="img/botanical-pearl-flower-closeup.jpg" alt="Close-up of a gold flower and pearl stud worn on the ear"></div>
+    <div class="tile"><img src="img/botanical-pearl-flower.jpg" alt="Model among green leaves wearing a gold flower and pearl stud"></div>
+  </div>
+
+  <!-- Preena -->
+  <div class="label" id="preena"><h2>Preena</h2><span>04 · AI creative platform and studio</span></div>
+
+  <div class="svc-head"><span>Service 01</span><h3>Creative direction</h3><p>We talk, research and recommend a visual direction for a new collection: palette, type, photo style and voice.</p></div>
+  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-creative.jpg" src="video/svc-creative.mp4" aria-label="Preena creative direction service film"></video></div><div class="vert"><img src="img/s05-03.jpg" alt="Direction: profile portrait wearing a gold fern stud" loading="lazy"></div><div class="vert"><img src="img/s06-02.jpg" alt="Direction: petal stud in dappled garden light" loading="lazy"></div><div class="vert"><img src="img/s05-04.jpg" alt="Direction: fern leaf studs with fern shadow" loading="lazy"></div></div>
+
+  <div class="svc-head"><span>Service 02</span><h3>Listing photos</h3><p>Three product and two on-model photos per piece, each checked and retouched by hand, then uploaded to the store.</p></div>
+  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-service-why.jpg" src="video/svc-service-why.mp4" aria-label="Preena listing photo service film"></video></div><div class="vert"><img src="img/preena-rhodium-model.jpg" alt="Listing photo: model wearing rhodium sculptural earrings" loading="lazy"></div><div class="vert"><img src="img/preena-gemstone-earrings.jpg" alt="Listing photo: gold earrings with green and blue gemstones" loading="lazy"></div><div class="vert"><img src="img/s05-05.jpg" alt="Listing photo: emerald tennis bracelets on wrist" loading="lazy"></div></div>
+
+  <div class="svc-head"><span>Service 03</span><h3>Website</h3><p>A custom Shopify storefront, designed with the brand and launched on its own domain, mobile first.</p></div>
+  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-website.jpg" src="video/svc-website.mp4" aria-label="Preena website service film"></video></div><div class="vert web"><img src="img/web-home.jpg" alt="Forme Studio storefront home page on a phone" loading="lazy"></div><div class="vert web"><img src="img/web-collection.jpg" alt="Forme Studio Sculptural collection page on a phone" loading="lazy"></div><div class="vert web"><img src="img/web-product.jpg" alt="Forme Studio product page for the Organic Petal studs on a phone" loading="lazy"></div></div>
+  <div class="notes">
+    <div><h3>The problem</h3><p>AI images can change important jewelry details. Stores need images that match the real piece.</p></div>
+    <div><h3>The product</h3><p>Two phone photos in. On-brand product and on-model images, title, description, SEO and AEO out: a full listing, live on Shopify.</p></div>
+    <div><h3>The standard</h3><p>A person reviews every image for size, metal, stones and fit before delivery.</p></div>
+    <div><h3>Role</h3><p>Founder. Product vision, workflow design and creative direction. <a class="textlink" href="https://preena.works" target="_blank" rel="noopener">preena.works ↗</a></p></div>
+  </div>
+
+  <!-- AI production -->
+  <div class="label" id="production"><h2>AI Production</h2><span>05 · For brands</span></div>
+  <div class="services">
+    <div class="service"><b>01</b><h3>On-model imagery</h3><p>On-ear, on-wrist and full-look shots built from your packshot, with scale and fit held true to the piece.</p></div>
+    <div class="service"><b>02</b><h3>Catalog and storefront</h3><p>White-background cleanup and consistent front, side and angled views across a full collection.</p></div>
+    <div class="service"><b>03</b><h3>Campaign stills</h3><p>Seasonal and editorial visuals with a defined palette, light and styling direction.</p></div>
+    <div class="service"><b>04</b><h3>Reels and video</h3><p>Short vertical films for Instagram and TikTok, with story, voiceover or on-screen copy.</p></div>
+  </div>
+  <div class="cta-row">
+    <a class="btn" href="./ai-workflow/">See the AI workflow</a>
+  </div>
+
+  <!-- Doty Chou Objects -->
+  <div class="label" id="doty"><h2>Doty Chou Objects</h2><span>06 · Founder &amp; Designer · 2022–Present</span></div>
+  <div class="doty-lead"><img src="img/doty/hero.jpg" width="1794" height="1344" alt="Doty Chou Objects Glass Sphere jewelry with concrete and gold foil" loading="lazy"></div>
+  <div class="grid4 doty" style="margin-top:var(--gap)">
+    <div class="tall"><img src="img/doty/model-sphere-earring.jpg" alt="Grey glass sphere drop earring worn on the ear" loading="lazy"></div>
+    <div class="tall"><img src="img/doty/model-cube-choker.jpg" alt="Grey concrete cube necklace with gold chain worn on the neck" loading="lazy"></div>
+    <div class="tall"><img src="img/doty/model-circle-black.jpg" alt="Model wearing black and gold circle concrete earrings" loading="lazy"></div>
+    <div class="tall"><img src="img/doty/model-artisan-grey.jpg" alt="Model in a cream blazer wearing grey concrete and gold drop earrings" loading="lazy"></div>
+  </div>
+  <div class="split two-up doty" style="margin-top:var(--gap)">
+    <div class="tall"><img src="img/doty/model-semi-circle-black.jpg" alt="Model against a concrete wall wearing black and gold semi-circle concrete earrings" loading="lazy"></div>
+    <div class="tall"><img src="img/doty/model-sphere-portrait.jpg" alt="Model in a gray blazer wearing a glass sphere necklace and earrings" loading="lazy"></div>
+  </div>
+  <div class="notes">
+    <div><h3>Collections</h3><p>Glass Sphere and Classic Black &amp; Grey: concrete jewelry with gold details.</p></div>
+    <div><h3>Role</h3><p>Founder and designer, from prototyping and material sourcing to production.</p></div>
+    <div><h3>Brand content</h3><p>Web, social and print, including launch shot lists, image selection and retouching.</p></div>
+    <div><h3>Retail</h3><p>Partnerships with concept stores, museum shops and curated markets.</p></div>
+  </div>
+
+  <!-- About -->
+  <section class="about" id="about" style="margin-top:90px">
+    <div class="portrait-panel"><figure class="portrait"><img src="img/dorothy-c-bw.jpg" alt="Black and white portrait of Dorothy Chou" width="1600" height="2000"><figcaption>Dorothy Chou · Creative director</figcaption></figure></div>
+    <div class="about-text">
+      <h2>About</h2>
+      <p>I'm a New York–based creative founder working across jewelry, e-commerce content and AI production. I have 5+ years of experience in retail project management and coordination, including retail store projects for Balenciaga, Celine and Mecca Cosmetics Australia.</p>
+      <p>I founded Preena to solve the production problem I kept meeting while building my own jewelry brands. I'm a self-taught AI builder and hackathon winner, and I use AI where it raises the standard, not at the expense of product accuracy.</p>
+      <ul class="facts">
+        <li><span>Based in</span><span>Queens, New York</span></li>
+        <li><span>Languages</span><span>English · Mandarin Chinese</span></li>
+        <li><span>Focus</span><span>Jewelry · Beauty · Fashion</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="big">Let's work together</div>
+  <div class="links">
+    <a class="textlink" href="mailto:doty1021@gmail.com">doty1021@gmail.com</a><a class="textlink" href="mailto:dorothy@preena.works">dorothy@preena.works</a>
+    <a class="textlink" href="https://preena.works" target="_blank" rel="noopener">Preena ↗</a>
+    <a class="textlink" href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+  <small>© 2026 Dorothy Chou</small>
+</footer>
+
+<script>
+  const hv=document.getElementById('heroVideo');
+  const narrow=window.matchMedia('(max-width:900px)').matches;
+  hv.poster=narrow?'video/hero-vertical-jewelry.jpg':'video/hero-jewelry.jpg';
+  hv.src=narrow?'video/hero-vertical-jewelry.mp4':'video/hero-jewelry.mp4';
+  hv.play().catch(()=>{});
+  document.querySelectorAll('.sound').forEach(b=>b.addEventListener('click',()=>{
+    const v=b.parentElement.querySelector('video');
+        v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}
+    b.textContent=v.muted?'Sound on':'Sound off';
+  }));
+</script>
+</body>
+</html>
