@@ -172,12 +172,27 @@
     .flow li{min-height:0}.flow li:not(:last-child)::after{content:"↓"}
   }
   @media (max-width:520px){.steps,.three{grid-template-columns:1fr}th,td{padding-right:8px;font-size:12px}th{font-size:10px;letter-spacing:.04em}}
+
+  .sheets{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .sheets figure{margin:0}.sheets img{aspect-ratio:1376/768;height:auto}
+  .sheets figcaption,.sb span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#666;padding:7px 12px 0}
+  .grade{grid-template-columns:repeat(4,1fr);max-width:900px}
+  .note{padding-top:14px;font-size:14px;color:#555}
+  .sb-act{padding:0 0 18px}
+  .sb-h{display:flex;gap:14px;align-items:baseline;padding:10px 30px 10px}
+  .sb-h h3{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+  .sb-h span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#666}
+  .sb{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap)}
+  .sb a{display:block}.sb a:hover img{opacity:.85}
+  .sb b{display:block;font-size:11px;font-weight:500;letter-spacing:.12em;padding:8px 12px 0}
+  .sb span{display:block;padding:2px 12px 0;text-transform:none;letter-spacing:.02em;font-size:12px}
+  @media (max-width:900px){.sheets{grid-template-columns:1fr}.grade{grid-template-columns:1fr 1fr}.sb{grid-template-columns:repeat(3,1fr)}.sb-h{padding:10px 16px}}
 </style>
 </head>
 <body>
 <header>
   <a class="logo" href="../">Dorothy Chou</a>
-  <nav><a href="#campaign">Workflow</a><a href="#example">Example</a><a href="#tracking">Tracking</a><a href="#system">Preena</a><a href="../grandma/">Grandma</a><a href="../">Portfolio</a></nav>
+  <nav><a href="#campaign">Workflow</a><a href="#storyboard">Storyboard</a><a href="#example">Example</a><a href="#tracking">Tracking</a><a href="#system">Preena</a><a href="../grandma/">Grandma</a><a href="../">Portfolio</a></nav>
   <a class="head-right" href="#contact">Contact</a>
 </header>
 <main>
@@ -195,17 +210,38 @@
   <div class="label" id="campaign"><h2>Campaign workflow</h2><span>01 · Brief to delivery</span></div>
   <ol class="steps"><li><b>01</b><h3>Brief</h3><p>Study the reference structure and define the product, story and brand requirements.</p></li><li><b>02</b><h3>Storyboard</h3><p>Plan the story, pacing and product moments before making images.</p></li><li><b>03</b><h3>References</h3><p>Organize product photos, dimensions, character sheets and styling.</p></li><li><b>04</b><h3>AI stills</h3><p>Set up each shot, generate options and select a take.</p></li><li><b>05</b><h3>Review</h3><p>Mark each shot OK or needs changes, with notes and references.</p></li><li><b>06</b><h3>Fix</h3><p>Rework only flagged shots and keep earlier versions.</p></li><li><b>07</b><h3>Video test</h3><p>Check motion and jewelry at 720p before final clips.</p></li><li><b>08</b><h3>Edit</h3><p>Bring together clips, voiceover, captions, music and color.</p></li><li><b>09</b><h3>Delivery</h3><p>Prepare Reels, carousels, captions and scheduling files.</p></li></ol>
 
-  <div class="label" id="example"><h2>Example: the cabinet</h2><span>02 · Feedback to revision</span></div>
+  <div class="label" id="storyboard"><h2>Storyboard and stills</h2><span>02 · The Grandma campaign</span></div>
+  <p class="lead">The full board for the Grandma campaign: two character sheets, one color grade and 20 AI stills across four acts. Select any shot to see its timing, product references and review notes.</p>
+
+  <div class="scene"><h3>Character sheets</h3><span>Main reference in every shot</span></div>
+  <div class="sheets"><figure><img src="../img/workflow/board/grandma-sheet.jpg" alt="Grandma character sheet, four views" loading="lazy"><figcaption>Grandma · AI-generated, four views</figcaption></figure><figure><img src="../img/workflow/board/sophie-sheet.jpg" alt="Sophie character sheet, four views" loading="lazy"><figcaption>Sophie · Based on a Forme model photo</figcaption></figure></div>
+
+  <div class="scene"><h3>Color grade</h3><span>Original to chosen</span></div>
+  <ol class="prog grade">
+    <li><div class="vert"><img src="../img/workflow/board/grade-s1-original.jpg" alt="Shot S1 before grading" loading="lazy"></div><b>S1</b><h4>Original</h4></li>
+    <li><div class="vert"><img src="../img/workflow/board/grade-s1-b.jpg" alt="Shot S1 with the chosen grade" loading="lazy"></div><b>S1</b><h4>Test B · chosen</h4></li>
+    <li><div class="vert"><img src="../img/workflow/board/grade-s9-original.jpg" alt="Shot S9 before grading" loading="lazy"></div><b>S9</b><h4>Original</h4></li>
+    <li><div class="vert"><img src="../img/workflow/board/grade-s9-b.jpg" alt="Shot S9 with the chosen grade" loading="lazy"></div><b>S9</b><h4>Test B · chosen</h4></li>
+  </ol>
+  <p class="lead note">Lower contrast, lifted blacks, a slight blush and softer blues. Test B was applied to all 20 storyboard stills.</p>
+
+  <div class="scene"><h3>Storyboard</h3><span>Round 4 · 20 stills</span></div>
+  <div class="sb-act"><div class="sb-h"><h3>Act I</h3><span>The refusal · 0:00–0:08</span></div><ol class="sb"><li><a href="../grandma/#S1"><div class="vert"><img src="../img/workflow/board/s1.jpg" alt="Storyboard shot S1: Snowy porch at dusk" loading="lazy"></div><b>S1</b><span>Snowy porch at dusk</span></a></li><li><a href="../grandma/#S2"><div class="vert"><img src="../img/workflow/board/s2.jpg" alt="Storyboard shot S2: Pressing the cash" loading="lazy"></div><b>S2</b><span>Pressing the cash</span></a></li><li><a href="../grandma/#S3"><div class="vert"><img src="../img/workflow/board/s3.jpg" alt="Storyboard shot S3: Pushing it back" loading="lazy"></div><b>S3</b><span>Pushing it back</span></a></li><li><a href="../grandma/#S4"><div class="vert"><img src="../img/workflow/board/s4.jpg" alt="Storyboard shot S4: “Fine. Just cookies, then.”" loading="lazy"></div><b>S4</b><span>“Fine. Just cookies, then.”</span></a></li></ol></div><div class="sb-act"><div class="sb-h"><h3>Act II</h3><span>First twist · 0:08–0:16</span></div><ol class="sb"><li><a href="../grandma/#S5"><div class="vert"><img src="../img/workflow/board/s5.jpg" alt="Storyboard shot S5: Opening the tin in the car" loading="lazy"></div><b>S5</b><span>Opening the tin in the car</span></a></li><li><a href="../grandma/#S6B"><div class="vert"><img src="../img/workflow/board/s6b.jpg" alt="Storyboard shot S6B: The earrings under the parchment" loading="lazy"></div><b>S6B</b><span>The earrings under the parchment</span></a></li><li><a href="../grandma/#S7"><div class="vert"><img src="../img/workflow/board/s7.jpg" alt="Storyboard shot S7: Putting them on in the mirror" loading="lazy"></div><b>S7</b><span>Putting them on in the mirror</span></a></li><li><a href="../grandma/#S8"><div class="vert"><img src="../img/workflow/board/s8.jpg" alt="Storyboard shot S8: Grandma’s matching pair" loading="lazy"></div><b>S8</b><span>Grandma’s matching pair</span></a></li></ol></div><div class="sb-act"><div class="sb-h"><h3>Act III</h3><span>Second twist · 0:16–0:22</span></div><ol class="sb"><li><a href="../grandma/#S9"><div class="vert"><img src="../img/workflow/board/s9.jpg" alt="Storyboard shot S9: The armoire" loading="lazy"></div><b>S9</b><span>The armoire</span></a></li><li><a href="../grandma/#S10a"><div class="vert"><img src="../img/workflow/board/s10a.jpg" alt="Storyboard shot S10a: Tin: Daughter" loading="lazy"></div><b>S10a</b><span>Tin: Daughter</span></a></li><li><a href="../grandma/#S10b"><div class="vert"><img src="../img/workflow/board/s10b.jpg" alt="Storyboard shot S10b: Tin: Mia" loading="lazy"></div><b>S10b</b><span>Tin: Mia</span></a></li><li><a href="../grandma/#S10c"><div class="vert"><img src="../img/workflow/board/s10c.jpg" alt="Storyboard shot S10c: Tin: Aunt Lily" loading="lazy"></div><b>S10c</b><span>Tin: Aunt Lily</span></a></li><li><a href="../grandma/#S10d"><div class="vert"><img src="../img/workflow/board/s10d.jpg" alt="Storyboard shot S10d: Tin: Emma" loading="lazy"></div><b>S10d</b><span>Tin: Emma</span></a></li><li><a href="../grandma/#S11"><div class="vert"><img src="../img/workflow/board/s11.jpg" alt="Storyboard shot S11: The wink" loading="lazy"></div><b>S11</b><span>The wink</span></a></li></ol></div><div class="sb-act"><div class="sb-h"><h3>Act IV</h3><span>Christmas morning · 0:22–0:30</span></div><ol class="sb"><li><a href="../grandma/#S12a"><div class="vert"><img src="../img/workflow/board/s12a.jpg" alt="Storyboard shot S12a: Mom" loading="lazy"></div><b>S12a</b><span>Mom</span></a></li><li><a href="../grandma/#S12b"><div class="vert"><img src="../img/workflow/board/s12b.jpg" alt="Storyboard shot S12b: Cousin Mia" loading="lazy"></div><b>S12b</b><span>Cousin Mia</span></a></li><li><a href="../grandma/#S12c"><div class="vert"><img src="../img/workflow/board/s12c.jpg" alt="Storyboard shot S12c: Aunt Lily" loading="lazy"></div><b>S12c</b><span>Aunt Lily</span></a></li><li><a href="../grandma/#S12d"><div class="vert"><img src="../img/workflow/board/s12d.jpg" alt="Storyboard shot S12d: Cousin Emma" loading="lazy"></div><b>S12d</b><span>Cousin Emma</span></a></li><li><a href="../grandma/#S12e"><div class="vert"><img src="../img/workflow/board/s12e.jpg" alt="Storyboard shot S12e: Cheek to cheek" loading="lazy"></div><b>S12e</b><span>Cheek to cheek</span></a></li><li><a href="../grandma/#S13"><div class="vert"><img src="../img/workflow/board/s13.jpg" alt="Storyboard shot S13: End card" loading="lazy"></div><b>S13</b><span>End card</span></a></li></ol></div>
+
+  <div class="scene"><h3>Final stills</h3><span>Selected campaign images</span></div>
+  <div class="grid4 fs"><div class="vert"><img src="../img/workflow/s9-still.jpg" alt="Campaign still: Grandma opening an antique cabinet" loading="lazy"></div><div class="vert"><img src="../img/workflow/s10a-still.jpg" alt="Campaign still: labeled cookie tin with jewelry gifts" loading="lazy"></div><div class="vert"><img src="../img/workflow/s11-still.jpg" alt="Campaign still: Grandma beside a cookie tin" loading="lazy"></div><div class="vert"><img src="../img/workflow/s13-still.jpg" alt="Campaign still: jewelry gift boxes, cookies and ribbon" loading="lazy"></div></div>
+
+  <div class="label" id="example"><h2>Example: the cabinet</h2><span>03 · Feedback to revision</span></div>
   <p class="lead">One shot from the Grandma campaign, shown in six of its 11 linked steps. Every image was selected for the storyboard at that stage. Feedback is shortened, and some stills also include earring retouching.</p>
   <ol class="prog c6"><li><div class="vert"><img src="../img/workflow/progress/cabinet-1.jpg" alt="Cabinet scene, stage 1: first choice" loading="lazy"></div><b>01</b><h4>First choice</h4><p>The first version chosen for the storyboard.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-2.jpg" alt="Cabinet scene, stage 2: necklace size" loading="lazy"></div><b>02</b><h4>Necklace size</h4><p>The necklace was still too big. Make it smaller and finer.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-3.jpg" alt="Cabinet scene, stage 3: version restored" loading="lazy"></div><b>03</b><h4>Version restored</h4><p>A later earring fix looked worse, so this version was brought back.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-4.jpg" alt="Cabinet scene, stage 4: new view" loading="lazy"></div><b>04</b><h4>New view</h4><p>Show Grandma from behind, with family photos above the cabinet.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-5.jpg" alt="Cabinet scene, stage 5: door direction" loading="lazy"></div><b>05</b><h4>Door direction</h4><p>Open the doors from the center. Her hands were still at the sides.</p></li><li><div class="vert"><img src="../img/workflow/progress/cabinet-6.jpg" alt="Cabinet scene, stage 6: hands corrected" loading="lazy"></div><b>06</b><h4>Hands corrected</h4><p>Put both hands together in the middle, where the doors meet.</p></li></ol>
   <div class="cta-row"><a class="btn" href="../grandma/">See how Grandma was made</a></div>
 
-  <div class="label" id="tracking"><h2>Tracking revisions</h2><span>03 · Original to revised</span></div>
+  <div class="label" id="tracking"><h2>Tracking revisions</h2><span>04 · Original to revised</span></div>
   <div class="tw"><table><caption>Earring retouch record, November 7, 2026. Each revised still links back to its original.</caption>
     <thead><tr><th scope="col">Shot</th><th scope="col">Original AI still</th><th scope="col">Change</th><th scope="col">Revised still</th></tr></thead>
     <tbody><tr><td>S1</td><td>SC-261107-021</td><td>Earring replaced</td><td>SC-261107-032</td></tr><tr><td>S2</td><td>SC-261107-029</td><td>Earring replaced</td><td>SC-261107-033</td></tr><tr><td>S3</td><td>SC-261107-023</td><td>Earring replaced</td><td>SC-261107-034</td></tr><tr><td>S4</td><td>SC-261107-024</td><td>Earring replaced</td><td>SC-261107-035</td></tr><tr><td>S8</td><td>SC-261107-025</td><td>Earring replaced</td><td>SC-261107-036</td></tr><tr><td>S9</td><td>SC-261107-013</td><td>Earring replaced</td><td>SC-261107-037</td></tr><tr><td>S11</td><td>SC-261107-030</td><td>Earring replaced</td><td>SC-261107-038</td></tr></tbody></table></div>
 
-  <div class="label" id="system"><h2>How Preena works</h2><span>04 · System overview</span></div>
+  <div class="label" id="system"><h2>How Preena works</h2><span>05 · System overview</span></div>
   <p class="lead">Preena turns product photos and brand guidance into listing copy and images. A person reviews the images before delivery.</p>
   <ol class="flow"><li><b>Input</b><p>Product photos + brand guide</p></li><li><b>Analyze</b><p>Gemini creates structured product details</p></li><li><b>Prepare</b><p>Listing copy + image prompts</p></li><li><b>Generate</b><p>Product + on-model images</p></li><li class=human><b>Human review</b><p>Check, select and request fixes</p></li><li><b>Deliver</b><p>Approved files + store export</p></li></ol>
   <div class="notes three">
