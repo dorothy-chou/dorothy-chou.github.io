@@ -113,7 +113,7 @@
   .preena-tool figure.home{padding:24px 9% 14px}
   .preena-tool figcaption{margin-top:10px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
   .tool-row{display:grid;grid-template-columns:0.55fr 0.93fr 1.07fr;gap:var(--gap)}
-  .tool-row figure.fit{justify-content:flex-start}.tool-row figure.fit .scrollshot{flex:1 1 0;min-height:0;height:0;overflow-y:auto;border:1px solid var(--line);background:#fff;scrollbar-width:thin}.tool-row figure.fit .scrollshot img{border:0;height:auto;width:100%}
+  .tool-row figure.fit{justify-content:flex-start}.tool-row figure.fit .scrollwrap{position:relative;flex:1 1 0;min-height:0;display:flex}.tool-row figure.fit .scrollshot{flex:1 1 0;min-height:0;height:auto;overflow-y:auto;border:1px solid var(--line);background:#fff;scrollbar-width:thin}.tool-row figure.fit .scrollshot img{border:0;height:auto;width:100%}.scroll-cue{position:absolute;left:1px;right:1px;bottom:1px;height:110px;pointer-events:none;display:flex;align-items:flex-end;justify-content:center;padding-bottom:16px;background:linear-gradient(to bottom,rgba(255,255,255,0),rgba(255,255,255,.92) 75%);transition:opacity .4s}.scroll-cue span{display:inline-flex;align-items:center;gap:8px;background:rgba(17,17,17,.82);color:#fff;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:999px}.scroll-cue svg{width:10px;height:10px;animation:cueBob 1.6s ease-in-out infinite}@keyframes cueBob{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}.scrollwrap.scrolled .scroll-cue{opacity:0}@media (prefers-reduced-motion:reduce){.scroll-cue svg{animation:none}}
   .preena-out{margin-top:var(--gap)}.preena-out .vert{aspect-ratio:4/5}
   .preena-film{background:#f4f4f2;display:flex;align-items:center;justify-content:center;padding:24px}
   .preena-film .vert{width:100%;max-width:190px;aspect-ratio:9/16}
@@ -249,7 +249,7 @@
     <figure class="home"><img src="img/preena-site-home-v2.jpg" alt="Preena website home page: your phone photo, turned into shop-ready product photos" loading="lazy"><figcaption>preena.works &middot; Home page</figcaption></figure>
     <div class="tool-row">
       <div class="preena-film"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/why-preena.jpg" src="video/why-preena.mp4" aria-label="Preena product film: from a phone photo to a listing ready to sell"></video></div></div>
-      <figure class="fit"><div class="scrollshot" tabindex="0" aria-label="preena.works landing page, scrollable"><img src="img/preena-site-page.jpg" alt="preena.works landing page: app, how it works, the work, platform, why Preena, studio and pricing sections" loading="lazy"></div><figcaption>preena.works &middot; Landing page, scroll to see more</figcaption></figure>
+      <figure class="fit"><div class="scrollwrap"><div class="scrollshot" tabindex="0" aria-label="preena.works landing page, scrollable"><img src="img/preena-site-page.jpg" alt="preena.works landing page: app, how it works, the work, platform, why Preena, studio and pricing sections" loading="lazy"></div><div class="scroll-cue" aria-hidden="true"><span>Scroll <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 3.5l3 3 3-3"/></svg></span></div></div><figcaption>preena.works &middot; Landing page, scroll to see more</figcaption></figure>
       <figure><img src="img/preena-tool-result-v7.jpg" alt="Preena tool: generated product photo with title, price and draft listing" loading="lazy"><figcaption>Tool &middot; Result, ready to review</figcaption></figure>
     </div>
   </div>
@@ -352,6 +352,15 @@
         v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}
     b.textContent=v.muted?'Sound on':'Sound off';
   }));
+</script>
+<script>
+(function(){var w=document.querySelector('.scrollwrap');if(!w)return;var b=w.querySelector('.scrollshot');var peeking=false,peeked=false;
+b.addEventListener('scroll',function(){if(peeking)return;w.classList.toggle('scrolled',b.scrollTop>40);},{passive:true});
+['wheel','touchstart','pointerdown','keydown'].forEach(function(t){b.addEventListener(t,function(){peeking=false;},{passive:true});});
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+function anim(from,to,d,cb){var t0=null;function step(t){if(!peeking)return;if(t0===null)t0=t;var k=Math.min(1,(t-t0)/d);var e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;b.scrollTop=from+(to-from)*e;if(k<1)requestAnimationFrame(step);else if(cb)cb();}requestAnimationFrame(step);}
+new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!peeked){peeked=true;o.disconnect();setTimeout(function(){if(b.scrollTop>0)return;peeking=true;anim(0,160,700,function(){setTimeout(function(){anim(160,0,700,function(){peeking=false;});},350);});},500);}});},{threshold:.6}).observe(b);
+})();
 </script>
 </body>
 </html>
