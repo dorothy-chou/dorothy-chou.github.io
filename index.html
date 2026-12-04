@@ -112,7 +112,8 @@
   .preena-tool figure img{height:auto;object-fit:contain;border:1px solid var(--line);background:#fff}
   .preena-tool figure.home{padding:24px 9% 14px}
   .preena-tool figcaption{margin-top:10px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
-  .tool-row{display:grid;grid-template-columns:0.55fr 1fr 1.25fr;gap:var(--gap)}
+  .tool-row{display:grid;grid-template-columns:0.55fr 0.96fr 1.04fr;gap:var(--gap)}
+  .tool-row figure.fit{justify-content:flex-start}.tool-row figure.fit img{flex:1 1 0;min-height:0;height:0;object-fit:cover;object-position:top}
   .preena-out{margin-top:var(--gap)}.preena-out .vert{aspect-ratio:4/5}
   .preena-film{background:#f4f4f2;display:flex;align-items:center;justify-content:center;padding:24px}
   .preena-film .vert{width:100%;max-width:190px;aspect-ratio:9/16}
@@ -248,7 +249,7 @@
     <figure class="home"><img src="img/preena-site-home.jpg" alt="Preena website home page: your phone photo, turned into shop-ready product photos" loading="lazy"><figcaption>preena.works &middot; Home page</figcaption></figure>
     <div class="tool-row">
       <div class="preena-film"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/why-preena.jpg" src="video/why-preena.mp4" aria-label="Preena product film: from a phone photo to a listing ready to sell"></video></div></div>
-      <figure><img src="img/preena-tool-listing-v2.jpg" alt="Preena tool: Product Listing page with product type and brand look" loading="lazy"><figcaption>Tool &middot; New listing</figcaption></figure>
+      <figure class="fit"><img src="img/preena-tool-listing-v3.jpg" alt="Preena tool: Product Listing page with product type and brand look" loading="lazy"><figcaption>Tool &middot; New listing</figcaption></figure>
       <figure><img src="img/preena-tool-result-v7.jpg" alt="Preena tool: generated product photo with title, price and draft listing" loading="lazy"><figcaption>Tool &middot; Result, ready to review</figcaption></figure>
     </div>
   </div>
