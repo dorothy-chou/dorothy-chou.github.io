@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spaces — Dorothy Chou</title>
+<meta name="description" content="Retail environments, fixtures and installations by Dorothy Chou: Mecca, Balenciaga, Bonobos and Illusory Space.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#7a7a7a;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,video{display:block;width:100%;height:100%;object-fit:cover}
+  .reel{position:relative;aspect-ratio:9/16;overflow:hidden;background:#111}
+  .sound{position:absolute;left:12px;bottom:12px;font:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.4);border:0;padding:6px 9px;cursor:pointer}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+  .wide{aspect-ratio:16/9;overflow:hidden;background:#111;position:relative}
+  .vert,.tall{position:relative}
+  .svc-head{display:grid;grid-template-columns:110px 260px 1fr;gap:20px;align-items:baseline;padding:54px 30px 16px;border-top:1px solid var(--line);margin-top:54px}
+  .svc-head span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .svc-head h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:26px;text-transform:uppercase;line-height:1}
+  .svc-head p{font-size:13px;color:#555;max-width:520px}
+  .vert.web{background:#f4f4f2;padding:5% 9%}
+  .vert.web{display:flex;align-items:center;justify-content:center}
+  .vert.web img{object-fit:contain;width:auto;height:100%;max-width:100%;border:1px solid var(--line)}
+  .ui-tile{margin:0;background:#f4f4f2;padding:26px 26px 18px}
+  .ui-tile img{height:auto;object-fit:contain}
+  .ui-tile figcaption{margin-top:14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .reel-label{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.35);padding:3px 6px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+  .hero{height:calc(100vh - 58px);min-height:520px;position:relative}
+  .hero figure{overflow:hidden;height:100%}
+  .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:120px 30px 34px;text-align:left;color:#fff;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.38),rgba(0,0,0,0))}
+  .hero-caption h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(34px,5vw,64px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .hero-caption p{margin-top:10px;font-size:14px}
+  .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
+
+  .intro{max-width:620px;margin:0 auto;padding:110px 30px;text-align:center;font-size:17px;line-height:1.65}
+  .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .tile{position:relative;background:var(--tile);aspect-ratio:3/4;overflow:hidden}
+  .tile.sq{aspect-ratio:1/1}
+  .tile .tag{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.85);padding:3px 6px}
+  .tile.dark .tag{background:rgba(0,0,0,.35);color:#fff}
+  .tall{aspect-ratio:4/5;overflow:hidden}
+  .vert{aspect-ratio:9/16;overflow:hidden}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:26px 30px 0}
+  .notes h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+  .notes p{color:#555;font-size:13px;line-height:1.6}
+  .notes.shoots{margin:30px 30px 0;padding:26px 0 0;border-top:1px solid #e5e5e5}
+
+  .band{padding:110px 30px;text-align:center}
+  .band blockquote{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(28px,4vw,52px);line-height:1.05;text-transform:uppercase;max-width:980px;margin:0 auto}
+  .band p{margin-top:18px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+  .service{background:var(--tile);padding:30px 26px 34px;min-height:230px;display:flex;flex-direction:column}
+  .service b{font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted)}
+  .service h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase;margin:14px 0 10px}
+  .service p{font-size:13px;color:#555;line-height:1.6}
+  .cta-row{display:flex;justify-content:center;gap:28px;padding:34px 30px 0}
+  .btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+  .btn:hover{background:var(--ink);color:#fff}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:4px}
+  .portrait-panel{background:var(--paper);display:flex;align-items:center;justify-content:center;padding:70px 30px}
+  .portrait{width:min(320px,100%);margin:0}
+  .portrait img{aspect-ratio:4/5;object-position:center 30%;height:auto}
+  .portrait figcaption{margin-top:12px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .portrait-full img{object-position:center 30%}
+  .portrait-cap{position:absolute;left:18px;bottom:16px;font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#fff;mix-blend-mode:difference}
+  .about-text{padding:70px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
+  .about-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1;text-transform:uppercase;margin-bottom:24px}
+  .about-text p{font-size:15px;line-height:1.7;margin-bottom:14px;max-width:520px}
+  .facts{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}
+  .facts li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .facts li span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted)}
+
+  footer{padding:90px 30px 40px;text-align:center}
+  footer .big{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,8vw,110px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
+  footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  .doty-lead{aspect-ratio:1794/1344;overflow:hidden;background:#f6f2eb}
+  @media (max-width:900px){
+    header{gap:16px;padding:12px 16px;flex-wrap:wrap}
+    .logo{font-size:26px}
+    nav{gap:14px;font-size:13px;order:3;width:100%;flex-wrap:wrap;row-gap:4px}
+    nav a{white-space:nowrap}
+    nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+    .hero{height:auto;min-height:0}
+    .hero video{aspect-ratio:9/16;height:auto;max-height:82vh}
+    .ui-row{grid-template-columns:1fr}
+    .svc-head{grid-template-columns:1fr;gap:6px;padding:40px 16px 12px;margin-top:40px}
+    .hero-caption{position:static;grid-column:1/-1;color:var(--ink);padding:28px 16px 0;text-align:center;background:none}
+    .hero-caption a{border-color:var(--ink)}
+    .intro{padding:70px 16px;font-size:16px}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
+    .label span{white-space:normal}
+    .grid4,.services{grid-template-columns:1fr 1fr}
+    .notes{grid-template-columns:1fr 1fr;gap:22px;padding:22px 16px 0}
+    .notes.shoots{margin:24px 16px 0;padding:22px 0 0}
+    .band{padding:80px 16px}
+    .about{grid-template-columns:1fr}
+    .about-text{padding:44px 16px}
+    .portrait-panel{padding:44px 16px}
+    .portrait{width:min(240px,70%)}
+    footer{padding:70px 16px 30px}
+  }
+  @media (max-width:520px){.notes{grid-template-columns:1fr}.split.two-up{grid-template-columns:1fr}}
+
+  .pg-intro{max-width:720px;padding:70px 30px 10px}
+  .pg-intro h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,6vw,76px);line-height:.95;text-transform:uppercase}
+  .pg-intro p{margin-top:18px;font-size:15px;line-height:1.7;color:#444}
+  .pg-intro .back{display:inline-block;margin-bottom:28px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .sp{display:grid;gap:var(--gap)}
+  .sp.c2{grid-template-columns:1fr 1fr}.sp.c3{grid-template-columns:repeat(3,1fr)}.sp.c4{grid-template-columns:repeat(4,1fr)}
+  .sp figure{margin:0;background:var(--tile);overflow:hidden;aspect-ratio:3/2;position:relative}
+  .sp figure.port{aspect-ratio:3/4}
+  .sp figure.dwg{background:#fff;border:1px solid var(--line)}
+  .sp figure.dwg img{object-fit:contain}
+  .sp figure figcaption{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.88);padding:3px 6px}
+  .sp + .sp{margin-top:var(--gap)}
+  @media (max-width:900px){.pg-intro{padding:44px 16px 0}.sp.c3,.sp.c4{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.sp.c2,.sp.c3,.sp.c4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">Dorothy Chou</a>
+  <nav>
+    <a href="#mecca-maxima">Mecca</a>
+    <a href="#balenciaga">Balenciaga</a>
+    <a href="#fixtures">Fixtures</a>
+    <a href="#bonobos">Bonobos</a>
+    <a href="#illusory-space">Installation</a>
+  </nav>
+  <a class="head-right" href="/#contact">Contact</a>
+</header>
+<div class="pg-intro">
+  <a class="back" href="/">&larr; Full portfolio</a>
+  <h1>Spaces</h1>
+  <p>Before founding my own brands, I spent five years at O&rsquo;Neil Langan Architects in New York on retail environments for Mecca Cosmetica, Balenciaga and Bonobos: from construction drawings and design reviews with brand teams to fabrication, construction and opening day. This page also includes Illusory Space, a spatial installation from my graduate work at Cranbrook Academy of Art.</p>
+</div>
+<section id="mecca-maxima">
+<div class="label"><h2>Mecca Maxima</h2><span>Retail · O&rsquo;Neil Langan Architects</span></div>
+<div class="sp c2"><figure><img src="img/mx_06.jpg" alt="Entrance" loading="lazy"><figcaption>Entrance</figcaption></figure><figure><img src="img/mx_07.jpg" alt="Storefront" loading="lazy"><figcaption>Storefront</figcaption></figure></div>
+<div class="sp c2"><figure><img src="img/mx_02.jpg" alt="Beauty bar" loading="lazy"><figcaption>Beauty bar</figcaption></figure><figure><img src="img/mx_09.jpg" alt="Sales floor" loading="lazy"><figcaption>Sales floor</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Mecca Cosmetica, an Australian beauty retailer.</p></div><div><h3>My role</h3><p>Project manager.</p></div><div><h3>Scope</h3><p>A beauty store: storefront, light-box signage, service stations and fixtures.</p></div><div><h3>Firm</h3><p>O&rsquo;Neil Langan Architects, New York.</p></div></div>
+</section>
+<section id="mecca-castle-hill">
+<div class="label"><h2>Mecca &mdash; Design Style II</h2><span>Retail · 2019</span></div>
+<div class="sp c2"><figure><img src="img/m2_00.jpg" alt="Opening day, Castle Hill, Nov 2019" loading="lazy"><figcaption>Opening day, Castle Hill, Nov 2019</figcaption></figure><figure><img src="img/m2_01.jpg" alt="Service bar" loading="lazy"><figcaption>Service bar</figcaption></figure></div>
+<div class="sp c2"><figure><img src="img/m2_03.jpg" alt="Fragrance" loading="lazy"><figcaption>Fragrance</figcaption></figure><figure><img src="img/m2_06.jpg" alt="Makeup services" loading="lazy"><figcaption>Makeup services</figcaption></figure></div>
+<div class="sp c2"><figure class="dwg"><img src="img/m2_13.jpg" alt="Fixture plan · Newmarket" loading="lazy"><figcaption>Fixture plan · Newmarket</figcaption></figure><figure class="dwg"><img src="img/m2_14.jpg" alt="Interior elevations · Newmarket" loading="lazy"><figcaption>Interior elevations · Newmarket</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Mecca Cosmetica.</p></div><div><h3>My role</h3><p>Project manager.</p></div><div><h3>Scope</h3><p>Stores in Mecca&rsquo;s second design style, from construction documents through opening day.</p></div><div><h3>Shown</h3><p>Castle Hill on opening day; construction set for Newmarket (Aug 2019).</p></div></div>
+</section>
+<section id="mecca-style-one">
+<div class="label"><h2>Mecca &mdash; Design Style I</h2><span>Retail</span></div>
+<div class="sp c2"><figure><img src="img/m1_00.jpg" alt="Street store" loading="lazy"><figcaption>Street store</figcaption></figure><figure><img src="img/m1_03.jpg" alt="Storefront" loading="lazy"><figcaption>Storefront</figcaption></figure></div>
+<div class="sp c2"><figure><img src="img/m1_02.jpg" alt="Mecca Beauty Lab" loading="lazy"><figcaption>Mecca Beauty Lab</figcaption></figure><figure><img src="img/m1_07.jpg" alt="Skin bar" loading="lazy"><figcaption>Skin bar</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Mecca Cosmetica.</p></div><div><h3>My role</h3><p>Project manager.</p></div><div><h3>Scope</h3><p>Stores in Mecca&rsquo;s earlier design style.</p></div><div><h3>Why both</h3><p>The brand&rsquo;s store design changed over time; I worked across both generations.</p></div></div>
+</section>
+<section id="balenciaga">
+<div class="label"><h2>Balenciaga</h2><span>Retail · O&rsquo;Neil Langan Architects</span></div>
+<div class="sp c3"><figure><img src="img/b_00.jpg" alt="Valley Fair" loading="lazy"><figcaption>Valley Fair</figcaption></figure><figure><img src="img/b_01.jpg" alt="Valley Fair" loading="lazy"><figcaption>Valley Fair</figcaption></figure><figure><img src="img/b_05.jpg" alt="Saks San Francisco" loading="lazy"><figcaption>Saks San Francisco</figcaption></figure></div>
+<div class="sp c3"><figure><img src="img/b_02.jpg" alt="Interior" loading="lazy"><figcaption>Interior</figcaption></figure><figure><img src="img/b_04.jpg" alt="Interior" loading="lazy"><figcaption>Interior</figcaption></figure><figure><img src="img/b_06.jpg" alt="Saks American Dream" loading="lazy"><figcaption>Saks American Dream</figcaption></figure></div>
+<div class="sp c2"><figure class="dwg"><img src="img/b_07.jpg" alt="Construction drawings" loading="lazy"><figcaption>Construction drawings</figcaption></figure><figure class="dwg"><img src="img/b_09.jpg" alt="Construction details" loading="lazy"><figcaption>Construction details</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Balenciaga.</p></div><div><h3>My role</h3><p>I drew the construction drawings.</p></div><div><h3>Stores</h3><p>Valley Fair, Copley, Saks San Francisco and Saks American Dream.</p></div><div><h3>Shown</h3><p>Design renderings and construction drawing sheets.</p></div></div>
+</section>
+<section id="fixtures">
+<div class="label"><h2>Fixture Design &mdash; Mecca To Go</h2><span>Fixtures · 2018</span></div>
+<div class="sp c2"><figure><img src="img/f_00.jpg" alt="Mecca To Go" loading="lazy"><figcaption>Mecca To Go</figcaption></figure><figure><img src="img/f_01.jpg" alt="Fixture family" loading="lazy"><figcaption>Fixture family</figcaption></figure></div>
+<div class="sp c2"><figure><img src="img/f_04.jpg" alt="Unit detail" loading="lazy"><figcaption>Unit detail</figcaption></figure><figure><img src="img/f_05.jpg" alt="In store" loading="lazy"><figcaption>In store</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Mecca Cosmetica.</p></div><div><h3>Scope</h3><p>A family of modular fixtures for a smaller Mecca To Go format.</p></div><div><h3>Shown</h3><p>3D renderings and dimensioned unit drawings.</p></div><div><h3>Firm</h3><p>O&rsquo;Neil Langan Architects.</p></div></div>
+</section>
+<section id="bonobos">
+<div class="label"><h2>Bonobos</h2><span>Retail · O&rsquo;Neil Langan Architects</span></div>
+<div class="sp c4"><figure class="port"><img src="img/bo_01.jpg" alt="Storefront" loading="lazy"><figcaption>Storefront</figcaption></figure><figure class="port"><img src="img/bo_00.jpg" alt="Facade" loading="lazy"><figcaption>Facade</figcaption></figure><figure class="port"><img src="img/bo_02.jpg" alt="Sales floor" loading="lazy"><figcaption>Sales floor</figcaption></figure><figure class="port"><img src="img/bo_06.jpg" alt="Sales floor" loading="lazy"><figcaption>Sales floor</figcaption></figure></div>
+<div class="notes"><div><h3>Brand</h3><p>Bonobos menswear.</p></div><div><h3>My role</h3><p>Project management.</p></div><div><h3>Scope</h3><p>Retail store environment through delivery.</p></div><div><h3>Firm</h3><p>O&rsquo;Neil Langan Architects.</p></div></div>
+</section>
+<section id="illusory-space">
+<div class="label"><h2>Illusory Space</h2><span>Installation · Cranbrook</span></div>
+<div class="sp c4"><figure class="port"><img src="img/i_01.jpg" alt="i_01" loading="lazy"></figure><figure class="port"><img src="img/i_00.jpg" alt="i_00" loading="lazy"></figure><figure class="port"><img src="img/i_02.jpg" alt="i_02" loading="lazy"></figure><figure class="port"><img src="img/i_03.jpg" alt="Exhibition" loading="lazy"><figcaption>Exhibition</figcaption></figure></div>
+<div class="notes"><div><h3>Type</h3><p>Spatial installation.</p></div><div><h3>My role</h3><p>Personal work.</p></div><div><h3>Context</h3><p>Graduate thesis work, Cranbrook Academy of Art.</p></div></div>
+</section>
+
+<footer id="contact">
+  <div class="big">Let's work together</div>
+  <div class="links">
+    <a class="textlink" href="mailto:doty1021@gmail.com">doty1021@gmail.com</a>
+    <a class="textlink" href="/">See my brand and AI work</a>
+    <a class="textlink" href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+  <small>© 2026 Dorothy Chou</small>
+</footer>
+</body>
+</html>
