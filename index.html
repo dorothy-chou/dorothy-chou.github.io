@@ -102,6 +102,20 @@
   footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 
   .spaces-teaser .tile img{transition:opacity .2s}.spaces-teaser .tag{top:auto;bottom:12px}.spaces-teaser .tile:hover img{opacity:.88}
+  .preena-dek{max-width:680px;padding:0 30px 26px;font-size:15px;line-height:1.7;color:#444}
+  .pipe-row{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap);margin-bottom:var(--gap)}
+  .pipe-row div{background:var(--tile);padding:18px 16px 20px;font-size:12px;line-height:1.5;color:#555}
+  .pipe-row small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:6px}
+  .pipe-row .qc{background:#e9ece4}
+  .preena-tool{display:grid;gap:var(--gap)}
+  .preena-tool figure{margin:0;background:#f4f4f2;padding:18px 18px 12px;display:flex;flex-direction:column;justify-content:center}
+  .preena-tool figure img{height:auto;object-fit:contain;border:1px solid var(--line);background:#fff}
+  .preena-tool figure.home{padding:24px 9% 14px}
+  .preena-tool figcaption{margin-top:10px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .tool-row{display:grid;grid-template-columns:0.55fr 1fr 1.25fr;gap:var(--gap)}
+  .preena-out{margin-top:var(--gap)}.preena-out .vert{aspect-ratio:4/5}
+  .preena-film{background:#f4f4f2;display:flex;align-items:center;justify-content:center;padding:24px}
+  .preena-film .vert{width:100%;max-width:190px;aspect-ratio:9/16}
   .doty-lead{aspect-ratio:1794/1344;overflow:hidden;background:#f6f2eb}
   @media (max-width:900px){
     header{gap:16px;padding:12px 16px;flex-wrap:wrap}
@@ -120,6 +134,7 @@
     .label span{white-space:normal}
     .grid4,.services{grid-template-columns:1fr 1fr}
     .notes{grid-template-columns:1fr 1fr;gap:22px;padding:22px 16px 0}
+    .preena-dek{padding:0 16px 20px}.pipe-row{grid-template-columns:1fr 1fr}.tool-row{grid-template-columns:1fr}.preena-tool figure.home{padding:14px}.preena-film .vert{max-width:180px}
     .notes.shoots{margin:24px 16px 0;padding:22px 0 0}
     .band{padding:80px 16px}
     .about{grid-template-columns:1fr}
@@ -218,21 +233,31 @@
   </div>
 
   <!-- Preena -->
-  <div class="label" id="preena"><h2>Preena</h2><span>04 · AI creative platform and studio</span></div>
+  <div class="label" id="preena"><h2>Preena</h2><span>04 · AI production tool I built</span></div>
 
-  <div class="svc-head"><span>Service 01</span><h3>Creative direction</h3><p>We talk, research and recommend a visual direction for a new collection: palette, type, photo style and voice.</p></div>
-  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-creative.jpg" src="video/svc-creative.mp4" aria-label="Preena creative direction service film"></video></div><div class="vert"><img src="img/s05-03.jpg" alt="Direction: profile portrait wearing a gold fern stud" loading="lazy"></div><div class="vert"><img src="img/s06-02.jpg" alt="Direction: petal stud in dappled garden light" loading="lazy"></div><div class="vert"><img src="img/s05-04.jpg" alt="Direction: fern leaf studs with fern shadow" loading="lazy"></div></div>
-
-  <div class="svc-head"><span>Service 02</span><h3>Listing photos</h3><p>Three product and two on-model photos per piece, each checked and retouched by hand, then uploaded to the store.</p></div>
-  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-service-why.jpg" src="video/svc-service-why.mp4" aria-label="Preena listing photo service film"></video></div><div class="vert"><img src="img/preena-rhodium-model.jpg" alt="Listing photo: model wearing rhodium sculptural earrings" loading="lazy"></div><div class="vert"><img src="img/preena-gemstone-earrings.jpg" alt="Listing photo: gold earrings with green and blue gemstones" loading="lazy"></div><div class="vert"><img src="img/s05-05.jpg" alt="Listing photo: emerald tennis bracelets on wrist" loading="lazy"></div></div>
-
-  <div class="svc-head"><span>Service 03</span><h3>Website</h3><p>A custom Shopify storefront, designed with the brand and launched on its own domain, mobile first.</p></div>
-  <div class="grid4"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/svc-website.jpg" src="video/svc-website.mp4" aria-label="Preena website service film"></video></div><div class="vert web"><img src="img/web-home.jpg" alt="Forme Studio storefront home page on a phone" loading="lazy"></div><div class="vert web"><img src="img/web-collection.jpg" alt="Forme Studio Sculptural collection page on a phone" loading="lazy"></div><div class="vert web"><img src="img/web-product.jpg" alt="Forme Studio product page for the Organic Petal studs on a phone" loading="lazy"></div></div>
+  <p class="preena-dek">An AI production tool I built for jewelry brands: one phone photo in, a complete store listing out, with every image checked against the real piece.</p>
+  <div class="pipe-row">
+    <div><small>01 Input</small>Phone photos, specs and the brand guide</div>
+    <div><small>02 Structure</small>Gemini reads the piece into product details</div>
+    <div><small>03 Generate</small>Studio, on-model and lifestyle images in the brand&rsquo;s look</div>
+    <div><small>04 Copy</small>Title, description, SEO/AEO tags and specs</div>
+    <div class="qc"><small>05 Human QC</small>Size, metal, stones and fit checked by hand</div>
+    <div><small>06 Deliver</small>Published straight to Shopify</div>
+  </div>
+  <div class="preena-tool">
+    <figure class="home"><img src="img/preena-site-home.jpg" alt="Preena website home page: your phone photo, turned into shop-ready product photos" loading="lazy"><figcaption>preena.works &middot; Home page</figcaption></figure>
+    <div class="tool-row">
+      <div class="preena-film"><div class="vert"><video autoplay muted loop playsinline preload="metadata" poster="video/why-preena.jpg" src="video/why-preena.mp4" aria-label="Preena product film: from a phone photo to a listing ready to sell"></video></div></div>
+      <figure><img src="img/preena-tool-listing.jpg" alt="Preena tool: Product Listing page with product type and brand look" loading="lazy"><figcaption>Tool &middot; New listing</figcaption></figure>
+      <figure><img src="img/preena-tool-result.jpg" alt="Preena tool: generated product photo with title, price and draft listing" loading="lazy"><figcaption>Tool &middot; Result, ready to review</figcaption></figure>
+    </div>
+  </div>
+  <div class="grid3 preena-out"><div class="vert"><img src="img/preena-rhodium-model.jpg" alt="Listing photo: model wearing rhodium sculptural earrings" loading="lazy"></div><div class="vert"><img src="img/preena-gemstone-earrings.jpg" alt="Listing photo: gold earrings with green and blue gemstones" loading="lazy"></div><div class="vert"><img src="img/s05-05.jpg" alt="Listing photo: emerald tennis bracelets on wrist" loading="lazy"></div></div>
   <div class="notes">
     <div><h3>The problem</h3><p>AI images can change important jewelry details. Stores need images that match the real piece.</p></div>
-    <div><h3>The product</h3><p>Two phone photos in. On-brand product and on-model images, title, description, SEO and AEO out: a full listing, live on Shopify.</p></div>
+    <div><h3>Built with</h3><p>Python and Flask, Gemini and Veo, Cloudinary, Cloudflare R2 and FFmpeg, built with Claude Code.</p></div>
     <div><h3>The standard</h3><p>A person reviews every image for size, metal, stones and fit before delivery.</p></div>
-    <div><h3>Role</h3><p>Founder. Product vision, workflow design and creative direction. <a class="textlink" href="https://preena.works" target="_blank" rel="noopener">preena.works ↗</a></p></div>
+    <div><h3>Role</h3><p>Founder and designer: product vision, workflow design, interface and creative direction. <a class="textlink" href="https://preena.works" target="_blank" rel="noopener">preena.works ↗</a></p></div>
   </div>
 
   <!-- AI production -->
