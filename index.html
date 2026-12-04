@@ -101,7 +101,7 @@
   footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
   footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 
-  .spaces-teaser .tile img{transition:opacity .2s}.spaces-teaser .tag{top:auto;bottom:12px}.spaces-teaser .tile:hover img{opacity:.88}
+  .spaces-teaser{--cap:clamp(16px,1.6vw,24px);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}.spaces-teaser .tile{aspect-ratio:4/5}.spaces-teaser .tile>img{transform:scale(1);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.spaces-teaser .tile::after{content:'';position:absolute;inset:0;background:rgba(24,24,24,.52);pointer-events:none;transition:opacity .8s cubic-bezier(.2,.7,.2,1)}.spaces-teaser .mark{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;pointer-events:none;transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.spaces-teaser .mark .logo{height:var(--cap);width:auto;max-width:80%;object-fit:contain;border:0}.spaces-teaser .mark .word{color:#fff;font-size:calc(var(--cap) * 1.42);line-height:1;font-weight:500;letter-spacing:.1em;padding-left:.1em;text-transform:uppercase;white-space:nowrap}.spaces-teaser .tag{top:auto;bottom:12px;z-index:2;opacity:0;transition:opacity .6s}.spaces-teaser .tile:hover>img,.spaces-teaser .tile:focus-visible>img{transform:scale(1.035)}.spaces-teaser .tile:hover::after,.spaces-teaser .tile:focus-visible::after,.spaces-teaser .tile:hover .mark,.spaces-teaser .tile:focus-visible .mark{opacity:0}.spaces-teaser .tile:hover .mark,.spaces-teaser .tile:focus-visible .mark{transform:scale(.97)}.spaces-teaser .tile:hover .tag,.spaces-teaser .tile:focus-visible .tag{opacity:1}@media (hover:none){.spaces-teaser .tile::after{background:rgba(24,24,24,.38)}.spaces-teaser .tag{opacity:1}}@media (max-width:700px){.spaces-teaser{grid-template-columns:1fr}.spaces-teaser .tile{aspect-ratio:4/3}}
   .preena-dek{max-width:680px;padding:0 30px 26px;font-size:15px;line-height:1.7;color:#444}
   .pipe-row{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap);margin-bottom:var(--gap)}
   .pipe-row div{background:var(--tile);padding:18px 16px 20px;font-size:12px;line-height:1.5;color:#555}
@@ -301,11 +301,10 @@
 
   <!-- Spaces -->
   <div class="label" id="spaces"><h2>Brand Environments</h2><span>07 · Retail stores &amp; installation</span></div>
-  <div class="grid4 spaces-teaser">
-    <a class="tile" href="/spaces/#mecca-castle-hill"><img src="spaces/img/m2_01.jpg" alt="Mecca store interior with the round service bar" loading="lazy" style="object-position:45% center"><span class="tag">Mecca · Service bar</span></a>
-    <a class="tile" href="/spaces/#mecca-style-one"><img src="spaces/img/m1_00.jpg" alt="Mecca flagship street store with the MECCA sign" loading="lazy" style="object-position:45% center"><span class="tag">Mecca · Flagship</span></a>
-    <a class="tile" href="/spaces/#balenciaga"><img src="spaces/img/b_06.jpg" alt="Balenciaga storefront rendering with the Balenciaga logo" loading="lazy" style="object-position:39% center"><span class="tag">Balenciaga</span></a>
-    <a class="tile" href="/spaces/#illusory-space"><img src="spaces/img/i_03.jpg" alt="Visitors at Illusory Space, a black and white band installation" loading="lazy" style="object-position:58% center"><span class="tag">Illusory Space</span></a>
+  <div class="spaces-teaser">
+    <a class="tile" href="/spaces/#mecca-maxima"><img src="spaces/img/mx_02.jpg" alt="Mecca Maxima store interior with the Mecca Beauty Bar" loading="lazy" style="object-position:40% center"><span class="mark"><img class="logo" src="spaces/img/logo-mecca-maxima.svg" alt="Mecca Maxima"></span><span class="tag">Retail &middot; Beauty</span></a>
+    <a class="tile" href="/spaces/#balenciaga"><img src="spaces/img/b_06.jpg" alt="Balenciaga storefront rendering" loading="lazy" style="object-position:39% center"><span class="mark"><img class="logo" src="spaces/img/logo-balenciaga.svg" alt="Balenciaga"></span><span class="tag">Retail &middot; Fashion</span></a>
+    <a class="tile" href="/spaces/#illusory-space"><img src="spaces/img/i_03.jpg" alt="Visitors at Illusory Space, a black and white band installation" loading="lazy" style="object-position:58% center"><span class="mark"><span class="word">Illusory Space</span></span><span class="tag">Installation</span></a>
   </div>
   <div class="notes">
     <div><h3>Brands</h3><p>Mecca and Balenciaga, at O&rsquo;Neil Langan Architects in New York.</p></div>
