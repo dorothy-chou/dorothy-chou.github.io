@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fidelity — Dorothy Chou</title>
+<meta name="description" content="A written spec, a generated colourway set, and the reject log that comes with it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#7a7a7a;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .pg-intro{max-width:720px;padding:70px 30px 10px}
+  .pg-intro h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,6vw,76px);line-height:.95;text-transform:uppercase}
+  .pg-intro p{margin-top:18px;font-size:15px;line-height:1.7;color:#444}
+  .pg-intro .back{display:inline-block;margin-bottom:28px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+
+  .body-col{max-width:720px;padding:0 30px}
+  .body-col p{font-size:15px;line-height:1.7;color:#444;margin-bottom:14px}
+  .body-col p.lead{color:var(--ink)}
+
+  .rights{max-width:720px;margin:34px 30px 0;padding:22px 24px;background:var(--tile);border-left:2px solid var(--ink)}
+  .rights h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+  .rights p{font-size:13px;line-height:1.65;color:#555}
+
+  .quote-spec{max-width:720px;margin:0 30px;padding:20px 0 4px}
+  .quote-spec blockquote{font-size:16px;line-height:1.65;color:var(--ink);padding-left:20px;border-left:1px solid var(--line)}
+  .quote-spec cite{display:block;margin-top:12px;font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+
+  .spec{width:100%;max-width:720px;margin:26px 30px 0;border-collapse:collapse}
+  .spec th{text-align:left;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);padding:0 14px 10px 0;border-bottom:1px solid var(--line)}
+  .spec td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px;line-height:1.6;color:#444}
+  .spec td:first-child{white-space:nowrap;font-size:11px;letter-spacing:.1em;color:var(--ink)}
+
+  .sp{display:grid;gap:var(--gap)}
+  .sp.c2{grid-template-columns:1fr 1fr}.sp.c3{grid-template-columns:repeat(3,1fr)}
+  .sp figure{margin:0;background:var(--tile);overflow:hidden;aspect-ratio:1/1;position:relative}
+  .sp figure.wide{aspect-ratio:16/9}
+  .sp figure.contain{background:#f4f4f2}
+  .sp figure.contain img{object-fit:contain}
+  .sp figure figcaption{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);background:rgba(255,255,255,.88);padding:3px 6px}
+  .sp figure figcaption.rej{background:var(--ink);color:#fff}
+  .sp + .sp{margin-top:var(--gap)}
+
+  .rl{width:100%;border-collapse:collapse;margin-top:8px}
+  .rl th{text-align:left;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);padding:0 18px 10px 0;border-bottom:1px solid var(--line)}
+  .rl td{padding:17px 18px 17px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px;line-height:1.65;color:#444}
+  .rl td:first-child{white-space:nowrap;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+  .rl td:last-child{padding-right:0;white-space:nowrap;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+  .rl .ship{color:var(--muted)}
+  .rl .rej{color:var(--ink);font-weight:500}
+  .rl-wrap{padding:0 30px}
+
+  .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:26px 30px 0}
+  .notes h3{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+  .notes p{color:#555;font-size:13px;line-height:1.6}
+
+  footer{padding:90px 30px 40px;text-align:center}
+  footer .big{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(40px,8vw,110px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:30px 0 60px;font-size:14px}
+  footer small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+
+  @media (max-width:900px){
+    header{gap:16px;padding:12px 16px;flex-wrap:wrap}
+    .logo{font-size:26px}
+    nav{gap:14px;font-size:13px;order:3;width:100%;flex-wrap:wrap;row-gap:4px}
+    .pg-intro{padding:44px 16px 0}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
+    .label span{white-space:normal}
+    .body-col,.quote-spec{padding:0 16px;margin-left:0;margin-right:0}
+    .rights{margin:28px 16px 0}
+    .spec{margin:22px 16px 0}
+    .rl-wrap{padding:0 16px}
+    .rl td:last-child{white-space:normal}
+    .notes{grid-template-columns:1fr;gap:22px;padding:22px 16px 0}
+    footer{padding:70px 16px 30px}
+  }
+  @media (max-width:520px){.sp.c2,.sp.c3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">Dorothy Chou</a>
+  <nav>
+    <a href="#brief">The brief</a>
+    <a href="#source">Source</a>
+    <a href="#set">The set</a>
+    <a href="#log">Reject log</a>
+    <a href="#production">In production</a>
+  </nav>
+  <a class="head-right" href="/#contact">Contact</a>
+</header>
+
+<div class="pg-intro">
+  <a class="back" href="/">&larr; Full portfolio</a>
+  <h1>Fidelity</h1>
+  <p>Generating an image is the easy half. The half that decides whether it ships is the check that comes after &mdash; and a check is only worth something if it is written down before the images exist, and if it is allowed to fail them. This is one run of that process, start to finish, including the two frames it rejected and the call I got wrong.</p>
+</div>
+
+<div class="rights">
+  <h3>Source material and rights</h3>
+  <p>Source product photography &copy; Express / PHOENIX Retail, LLC, shown here as the input to an unsolicited exercise. This page is not affiliated with, authorised by, or endorsed by Express. The generated images are my own and are not Express product imagery.</p>
+</div>
+
+<section id="brief">
+<div class="label"><h2>The brief</h2><span>Spec written first</span></div>
+<div class="body-col">
+  <p class="lead">A colourway set: take one real garment and produce the same photograph in three other colours, so the colour is the only thing that changes.</p>
+  <p>I did not write the spec myself. I used the brand&rsquo;s own published product description, word for word, because a reject log built on my taste is an argument and a reject log built on the brand&rsquo;s own copy is a fact.</p>
+</div>
+<div class="quote-spec">
+  <blockquote>&ldquo;Crafted from a breathable cotton corduroy, this classic shirt jacket is complete with a point collar, long sleeves, a full button front and double buttoned chest pockets.&rdquo;<br><br>100% Cotton &middot; Machine Wash &middot; Imported</blockquote>
+  <cite>Express, product page for style 01761045</cite>
+</div>
+<table class="spec">
+  <tr><th>Item</th><th>Pass condition</th><th>From</th></tr>
+  <tr><td>S1</td><td>Wale present, running vertically, parallel, even width across every panel</td><td>Description</td></tr>
+  <tr><td>S2</td><td>Pointed collar leaves &mdash; not button-down, not banded, not spread</td><td>Description</td></tr>
+  <tr><td>S3</td><td>Buttons run the full length of the placket, evenly spaced</td><td>Description</td></tr>
+  <tr><td>S4</td><td>Exactly two chest pockets, each with a flap closed by one button</td><td>Description</td></tr>
+  <tr><td>S5</td><td>Full-length sleeves</td><td>Description</td></tr>
+  <tr><td>S6</td><td>Reads as cotton &mdash; no synthetic sheen, no knit surface</td><td>Description</td></tr>
+  <tr><td>P1</td><td>Same button count and the same hardware as the reference frame</td><td>Reference photo</td></tr>
+  <tr><td>P2</td><td>Pocket flap outline and topstitching unchanged</td><td>Reference photo</td></tr>
+  <tr><td>C1</td><td>Target colour reached with every item above still true, and with the crop, pose, lighting and background held</td><td>Colourway brief</td></tr>
+</table>
+<div class="body-col" style="margin-top:26px">
+  <p>Corduroy was chosen deliberately. A flat woven cotton can be re-tinted and still look plausible, so a colourway sheet built on one proves very little. Wale is directional, repeating and measurable: if a model smooths it, bends it, or loses it in the shadows, the failure is visible and can be named.</p>
+</div>
+</section>
+
+<section id="source">
+<div class="label"><h2>Source</h2><span>Express style 01761045</span></div>
+<div class="sp c2">
+  <figure class="wide contain"><img src="img/source-express-page.jpg" alt="The Express product page for style 01761045" loading="lazy"><figcaption>Product page, express.com</figcaption></figure>
+  <figure class="wide contain"><img src="img/source-garment-ref.jpg" alt="Garment reference crop" loading="lazy"><figcaption>Reference crop &mdash; the input</figcaption></figure>
+</div>
+<div class="notes">
+  <div><h3>Garment</h3><p>Corduroy Double Button Pocket Shirt Jacket, colour Chocolate 6600.</p></div>
+  <div><h3>Input</h3><p>One crop of the brand&rsquo;s own product photograph. No other reference was supplied.</p></div>
+  <div><h3>Asked for</h3><p>Colour changed. Everything else held: wale, collar, placket, pockets, crop, pose, model, lighting, background.</p></div>
+</div>
+</section>
+
+<section id="set">
+<div class="label"><h2>The set</h2><span>Three colourways</span></div>
+<div class="sp c3">
+  <figure><img src="img/cw-olive.jpg" alt="Olive colourway" loading="lazy"><figcaption>CW-01 Olive &mdash; ship</figcaption></figure>
+  <figure><img src="img/cw-navy.jpg" alt="Navy colourway" loading="lazy"><figcaption class="rej">CW-02 Navy &mdash; reject</figcaption></figure>
+  <figure><img src="img/cw-ecru.jpg" alt="Ecru colourway" loading="lazy"><figcaption class="rej">CW-03 Ecru &mdash; reject</figcaption></figure>
+</div>
+<div class="body-col" style="padding-top:34px">
+  <p class="lead">Two of three rejected, for two unrelated reasons.</p>
+  <p>At the size the set is browsed, all three look like a usable colourway sheet. That is the problem the check exists to solve.</p>
+</div>
+<div class="sp c2" style="margin-top:34px">
+  <figure class="wide contain"><img src="img/detail-navy-collar.jpg" alt="Detail crop of the navy collar showing a mismatched button" loading="lazy"><figcaption>CW-02, collar at full resolution</figcaption></figure>
+  <figure class="wide contain"><img src="img/source-garment-ref.jpg" alt="The reference frame" loading="lazy"><figcaption>The reference &mdash; Chocolate 6600</figcaption></figure>
+</div>
+<div class="body-col" style="padding-top:26px">
+  <p>Every button on the navy garment is a dark four-hole sew-through, except the topmost one, which came back as a gold metal ring button. There is no such button on the reference. One component, wrong, on an otherwise correct frame &mdash; the kind of defect that passes a glance and fails a buyer.</p>
+  <p>It is not resolvable at browse size. It was found by cropping the collar at full resolution and looking at that crop on its own.</p>
+</div>
+</section>
+
+<section id="log">
+<div class="label"><h2>Reject log</h2><span>Checked at full resolution</span></div>
+<div class="rl-wrap">
+<table class="rl">
+  <tr><th>ID</th><th>Spec item</th><th>What came back</th><th>Ship?</th></tr>
+  <tr>
+    <td>CW-01<br>Olive</td>
+    <td>All</td>
+    <td>Wale present, even and vertical. Point collar. Full button front. Two flap pockets, one button each. Crop, pose, model and background held.</td>
+    <td class="ship">Ship</td>
+  </tr>
+  <tr>
+    <td>CW-02<br>Navy</td>
+    <td>P1 &mdash; button count and hardware</td>
+    <td>Topmost button returned as gold metal ring hardware; every other button on the garment is a dark four-hole sew-through. The reference has no such button.</td>
+    <td class="rej">Reject</td>
+  </tr>
+  <tr>
+    <td>CW-03<br>Ecru</td>
+    <td>C1 &mdash; colour only</td>
+    <td>The frame was re-staged rather than recoloured: the chest-up crop became a full-length shot, the pose changed, and cream corduroy trousers and white sneakers were invented. The jacket&rsquo;s own construction passes.</td>
+    <td class="rej">Reject</td>
+  </tr>
+</table>
+</div>
+<div class="body-col" style="padding-top:38px">
+  <p class="lead">CW-03 is the more useful failure, because nothing is wrong with the garment.</p>
+  <p>The model did not recolour the photograph. It generated a new photograph of a similar garment. For a colourway sheet that is disqualifying by definition &mdash; the sheet exists so that colour can be held against colour with everything else still. Change the crop, the pose and the styling and it no longer answers the question it was made to answer. The invented trousers are the second-order problem: head-to-toe cream corduroy is a styling decision nobody asked for, on a garment that is not in the range.</p>
+</div>
+</section>
+
+<section id="correction">
+<div class="label"><h2>The call I got wrong</h2><span>Why the rule exists</span></div>
+<div class="body-col">
+  <p>At thumbnail size I recorded that CW-03 had lost its corduroy wale, and I had it marked as the likely reject on that basis. At full resolution the wale is intact and the reason to reject it is an entirely different one.</p>
+  <p class="lead">The thumbnail call was wrong. Acting on it would have sent back the right frame for the wrong reason, and left the re-staging unrecorded &mdash; so the same failure would have come back on the next run.</p>
+  <p>This is the argument for the rule rather than a departure from it: construction and finish are checked on full-resolution crops, or they are not checked. I would rather show the process catching me than show three frames that all passed.</p>
+</div>
+</section>
+
+<section id="production">
+<div class="label"><h2>In production</h2><span>What changes at volume</span></div>
+<div class="notes">
+  <div><h3>Rights</h3><p>Source images cleared before they enter the pipeline, not after. Output tagged with its source and never released as product imagery without sign-off.</p></div>
+  <div><h3>Resolution</h3><p>Construction checks run on full-resolution detail crops, never on the full-length frame. Button count, hardware and cuff construction are not resolvable at browse size.</p></div>
+  <div><h3>Traceability</h3><p>Every rejected frame keeps its ID and its reason, so the same failure is not quietly re-approved on the next run.</p></div>
+</div>
+</section>
+
+<footer>
+  <div class="big">Dorothy Chou</div>
+  <div class="links">
+    <a href="/">Full portfolio</a>
+    <a href="/ai-workflow/">AI workflow</a>
+    <a href="/grandma/">Grandma series</a>
+    <a href="/#contact">Contact</a>
+  </div>
+  <small>New York</small>
+</footer>
+</body>
+</html>
