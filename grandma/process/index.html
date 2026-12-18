@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grandma Production Process — Dorothy Chou</title>
+<meta name="description" content="How the Grandma holiday film was produced: pipeline, characters and jewelry, lighting, every shot from still to clip, and the problems fixed along the way.">
+<meta property="og:title" content="Grandma Production Process — Dorothy Chou">
+<meta property="og:description" content="Pipeline, characters, lighting, 15 shots from still to clip, and the fixes from v1 to v16.">
+<meta property="og:image" content="https://dorothy-chou.github.io/img/workflow/s13-still.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2e2e2e;--muted:#6f6f6f;--line:#e6e6e6;--paper:#fff;--tile:#f3f3f3;--gap:4px;--cond:"Barlow Condensed","Arial Narrow",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Jost,"Futura PT","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img,video{display:block;width:100%;height:auto}
+  :is(a,button):focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .cap,small,figcaption{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .textlink{text-decoration:underline;text-underline-offset:3px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
+  .logo{font-family:var(--cond);font-weight:600;font-size:30px;line-height:1;text-transform:uppercase}
+  nav{display:flex;gap:22px;flex-wrap:wrap}
+  nav a:hover{text-decoration:underline;text-underline-offset:3px}
+  .head-right{margin-left:auto}
+
+  .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,28vw);gap:60px;padding:40px 30px 0;align-items:end}
+  .top h1{font-family:var(--cond);font-weight:600;font-size:clamp(44px,7.4vw,108px);line-height:.95;text-transform:uppercase;margin:16px 0 22px}
+  .top p{font-size:17px;line-height:1.6;max-width:640px}
+  .film{position:relative;aspect-ratio:9/16;background:#111;overflow:hidden}
+  .film video{width:100%;height:100%;object-fit:cover}
+  .sound{position:absolute;left:12px;bottom:12px;font:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.45);border:0;padding:6px 9px;cursor:pointer}
+  .facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;border-top:1px solid var(--line);padding-top:18px}
+  .facts b{display:block;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+  .facts span{font-size:13px;color:#555}
+
+  .sub{flex-wrap:nowrap!important;position:sticky;top:58px;z-index:9;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:54px;display:flex;gap:26px;padding:0 30px;overflow-x:auto;scrollbar-width:none}
+  .sub::-webkit-scrollbar{display:none}
+  .sub a{padding:13px 0;white-space:nowrap}
+  .sub a:hover{text-decoration:underline;text-underline-offset:3px}
+  section{scroll-margin-top:110px}
+
+  .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
+  .label h2{font-family:var(--cond);font-weight:600;font-size:clamp(26px,3vw,38px);line-height:1;text-transform:uppercase}
+  .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+  .lead{padding:0 30px 26px;font-size:16px;line-height:1.6;max-width:760px;color:#444}
+  h3{font-family:var(--cond);font-weight:600;font-size:24px;line-height:1.05;text-transform:uppercase}
+
+  /* pipeline */
+  .pipe{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:0 30px;counter-reset:p}
+  .pipe li{background:var(--tile);padding:24px 22px 26px;min-height:190px;counter-increment:p}
+  .pipe li::before{content:counter(p,decimal-leading-zero);display:block;font-size:11px;letter-spacing:.12em;color:var(--muted);margin-bottom:12px}
+  .pipe h3{margin-bottom:8px}
+  .pipe p{font-size:13px;color:#555;line-height:1.55}
+  .pipe em{display:block;font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:12px}
+
+  /* characters */
+  .char{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;padding:0 30px;margin-bottom:56px;align-items:start}
+  .char figure img{aspect-ratio:1376/768;object-fit:cover}
+  .char figure figcaption{margin-top:8px}
+  .char > div > p{font-size:14px;color:#555;margin:10px 0 20px;max-width:520px}
+  .wear{display:grid;gap:10px}
+  .wt{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .wt img{width:64px;height:64px;object-fit:cover;background:var(--tile)}
+  .wt b{display:block;font-weight:500;font-size:14px}
+  .wt span{display:block;font-size:12px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+  .chips a{font-size:11px;letter-spacing:.06em;padding:1px 7px;border:1px solid var(--line)}
+  .chips a.hero{border-color:var(--ink);font-weight:500}
+  .chips a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .tins{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0 30px}
+  .tins .wt{grid-template-columns:56px 1fr}.tins .wt img{width:56px;height:56px}
+
+  /* light */
+  .lights{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:0 30px}
+  .light{background:var(--tile);padding-bottom:22px}
+  .sw{display:grid;grid-template-columns:repeat(4,1fr);height:64px}
+  .light h3{font-size:20px;padding:18px 20px 4px}
+  .light .cap{padding:0 20px 10px;text-transform:none;letter-spacing:.04em;font-size:12px}
+  .light ul{padding:0 20px 0 36px;font-size:13px;color:#555;line-height:1.55}
+  .grade{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;padding:40px 30px 0;align-items:center}
+  .grade p{font-size:14px;color:#555;margin-top:10px;max-width:440px}
+
+  /* shots: one section per storyboard shot */
+  .shots{list-style:none;padding:0 30px}
+  .shot{display:grid;grid-template-columns:minmax(0,200px) minmax(0,200px) minmax(0,1fr);gap:var(--gap) var(--gap);padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:110px}
+  .shot:last-child{border-bottom:1px solid var(--line)}
+  .shot figure{margin:0}
+  .shot .m{position:relative;aspect-ratio:9/16;background:#111;overflow:hidden}
+  .shot .m img,.shot .m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .shot .m .tag{position:absolute;top:8px;left:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.88);padding:3px 6px}
+  .shot .tx{padding-left:32px}
+  .shot .tx b.id{display:block;font-family:var(--cond);font-size:44px;font-weight:600;line-height:1}
+  .shot .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .shot .pic{font-size:15px;line-height:1.55;max-width:620px}
+  .shot q{display:block;margin-top:10px;font-size:14px;color:#555;quotes:"“" "”"}
+  .shot q::before{content:"Voice · ";font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .jb{margin-top:22px}
+  .jb>span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:10px}
+  .jbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,170px));gap:var(--gap)}
+  .jt{display:flex;flex-direction:column;background:var(--tile);padding:10px 10px 12px;font-size:12.5px;line-height:1.4}
+  .jt img{aspect-ratio:1;object-fit:cover;margin-bottom:8px;background:#fff}
+  .jt .jn{font-weight:500;font-size:13px}
+  .jt .jw{color:var(--muted)}
+  .jt .jl{font-size:10px;text-transform:uppercase;letter-spacing:.1em;margin-top:6px;color:var(--muted)}
+  .jt.lv2{outline:1px solid var(--ink);outline-offset:-1px}.jt.lv2 .jl{color:var(--ink);font-weight:500}
+  .jt .jx{color:#555;margin-top:4px}
+  .jt .go{margin-top:auto;padding-top:8px;text-decoration:underline;text-underline-offset:3px}
+  .jt:hover .go{text-decoration-thickness:2px}
+
+  /* fixes */
+  .fixes{display:grid;grid-template-columns:1fr 1fr;gap:64px 40px;padding:0 30px}
+  .fix .imgs{display:grid;gap:var(--gap)}
+  .fix .two{grid-template-columns:1fr 1fr}.fix .three{grid-template-columns:repeat(3,1fr)}
+  .fix figure{margin:0}
+  .fix .v img{aspect-ratio:9/16;object-fit:cover}
+  .fix .sq img{aspect-ratio:2/3;object-fit:cover}
+  .fix h3{margin:16px 0 6px}
+  .fix .cap{display:block;margin-bottom:6px}
+  .fix p{font-size:14px;color:#555;max-width:560px}
+  .fix p + p{margin-top:8px}
+  .fix.wide{grid-column:1/-1}
+  .beat{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;background:var(--tile);padding:26px}
+  .beat .bar{display:flex;height:30px;margin-top:10px;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+  .beat .bar i{display:flex;align-items:center;justify-content:center;font-style:normal;color:#fff;background:#8a8a8a;border-right:2px solid var(--tile)}
+  .beat .bar i.vo{background:var(--ink)}.beat .bar i.dead{background:#b5523b}
+
+  /* versions */
+  .vers{list-style:none;padding:0 30px;max-width:980px}
+  .vers li{display:grid;grid-template-columns:120px 150px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .vers li:first-child{border-top:1px solid var(--line)}
+  .vers time,.vers b{font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+  .vers time{color:var(--muted)}.vers b{font-weight:500}
+  .vers p{font-size:14px;color:#555}
+
+  footer{padding:110px 30px 40px;text-align:center}
+  footer .big{font-family:var(--cond);font-weight:600;font-size:clamp(34px,6vw,80px);line-height:.95;text-transform:uppercase}
+  footer .links{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:28px 0 50px}
+  .btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+  .btn:hover{background:var(--ink);color:#fff}
+
+  @media (max-width:1100px){.shot{grid-template-columns:minmax(0,170px) minmax(0,170px) minmax(0,1fr)}.lights,.pipe{grid-template-columns:1fr 1fr}.tins{grid-template-columns:1fr 1fr}}
+  @media (max-width:900px){
+    header{position:static;gap:16px;padding:12px 16px;flex-wrap:wrap}.logo{font-size:26px}nav{gap:14px;font-size:13px}
+    .sub{top:0;gap:20px;padding:0 16px;margin-top:40px}section{scroll-margin-top:60px}
+    .top{grid-template-columns:1fr;gap:28px;padding:30px 16px 0}.film{max-width:360px}
+    .facts{grid-template-columns:1fr 1fr;margin-top:28px}
+    .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}.label span{white-space:normal}
+    .lead{padding:0 16px 20px}
+    .pipe,.lights,.tins,.shots,.fixes,.vers{padding-left:16px;padding-right:16px}
+    .char{grid-template-columns:1fr;gap:20px;padding:0 16px}
+    .grade{grid-template-columns:1fr;gap:16px;padding:30px 16px 0}
+    .shot{grid-template-columns:1fr 1fr;padding:26px 0}.shot .tx{grid-column:1/-1;padding:16px 0 0}.shot .tx b.id{font-size:36px}
+    .fixes{grid-template-columns:1fr;gap:48px}
+    .vers li{grid-template-columns:1fr;gap:4px}
+    footer{padding:80px 16px 30px}
+  }
+  @media (max-width:560px){.pipe,.lights,.tins{grid-template-columns:1fr}.jbg{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr}.beat{grid-template-columns:1fr}.pipe li{min-height:0}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="../../">Dorothy Chou</a><nav><a href="../../">Portfolio</a><a href="../">The Making of Grandma</a></nav><a class="head-right" href="../../#contact">Contact</a></header>
+<main>
+  <div class="top">
+    <div>
+      <small>The Grandma Series · Holiday campaign</small>
+      <h1>Production process</h1>
+      <p>Every Christmas, Grandma tries to give Sophie money, and every year Sophie says no. So Grandma hands her a cookie tin with Forme jewelry inside. This page follows the 27-second film from script to final cut: the pipeline, the characters and their jewelry, the light, every shot from still to clip, and the problems fixed between version 1 and version 16.</p>
+      <ul class="facts">
+        <li><b>Role</b><span>Concept adaptation, art direction, AI production and edit</span></li>
+        <li><b>Film</b><span>27.65 s · 9:16 · 15 shots · 4 lighting setups</span></li>
+        <li><b>Tools</b><span>Preena Scenes (my tool), Veo 3.1, Seedance 2.5, ElevenLabs, ffmpeg</span></li>
+        <li><b>Cost</b><span>About $32 of generation for the first cut: 262 stills, 44 clips</span></li>
+      </ul>
+    </div>
+    <div class="film"><video autoplay muted loop playsinline preload="metadata" poster="media/st/15_S13.jpg" src="media/reel.mp4" aria-label="Final film, version 16"></video><button class="sound" type="button">Sound on</button></div>
+  </div>
+
+  <nav class="sub" aria-label="Sections">
+    <a href="#pipeline">Pipeline</a><a href="#characters">Characters &amp; jewelry</a><a href="#light">Light &amp; color</a><a href="#shots">Shot by shot</a><a href="#fixes">Problems &amp; fixes</a><a href="#versions">Versions</a>
+  </nav>
+
+  <section id="pipeline">
+    <div class="label"><h2>The pipeline</h2><span>01 · From reference to final cut</span></div>
+    <p class="lead">Each step has a check before the next one starts, so money is only spent on video once the still, the jewelry and the look are approved.</p>
+    <ol class="pipe">
+      <li><h3>Reference &amp; script</h3><p>A short-video reference, rewritten as a Forme story with a narrator and one line in Grandma's own voice.</p><em>Script · timing</em></li>
+      <li><h3>Characters</h3><p>Grandma and Sophie built as character sheets, then reused as face references in every shot.</p><em>Preena Scenes</em></li>
+      <li><h3>Key stills</h3><p>One approved still per shot, lit to one of four setups. Cheap to redo, so the story is fixed here.</p><em>Preena Scenes · image models</em></li>
+      <li><h3>Jewelry check</h3><p>Every piece compared with the product photo. Wrong earrings are replaced with the real cut-out, not regenerated.</p><em>Retouch scripts</em></li>
+      <li><h3>Video</h3><p>Each approved still becomes the first frame of a clip, so faces and jewelry carry into motion.</p><em>Veo 3.1 · Seedance 2.5</em></li>
+      <li><h3>Fixes in motion</h3><p>Earrings tracked frame by frame, a new-model shot matched to the rest, bad frames trimmed.</p><em>Tracking · histogram match</em></li>
+      <li><h3>Voice &amp; sound</h3><p>Storyteller narration and Grandma's line, then a music bed. The picture is cut to the voice.</p><em>ElevenLabs · −14 LUFS</em></li>
+      <li><h3>Grade &amp; edit</h3><p>One soft, hazy grade over all shots, 1080p upscale, subtitles and the end card.</p><em>ffmpeg</em></li>
+    </ol>
+  </section>
+
+  <section id="characters">
+    <div class="label"><h2>Characters &amp; jewelry</h2><span>02 · Who wears what, in which shot</span></div>
+    <p class="lead">Two women carry the film. Their sheets fix face, hair and outfit; their jewelry is real Forme product and has to match in every shot. The tags below show the shots each piece appears in; a dark tag is a close-up where it must be exact.</p>
+    <div id="chars"></div>
+    <div class="label" style="padding-top:20px"><h2 style="font-size:24px">The family, as tins</h2><span>One piece per tin</span></div>
+    <p class="lead">Sister Diana, Cousin Mia, Aunt Lily and Cousin Emma appear only as handwritten tags on Grandma's cookie tins, each holding one Forme piece.</p>
+    <div class="tins" id="tins"></div>
+  </section>
+
+  <section id="light">
+    <div class="label"><h2>Light &amp; color</h2><span>03 · Four setups, one grade</span></div>
+    <p class="lead">The light moves from a cold porch to a warm living room. Over all of it sits one grade: lifted shadows, slightly pink skin, muted blues and a soft haze.</p>
+    <div class="lights" id="lights"></div>
+    <div class="grade">
+      <figure><img loading="lazy" src="media/ref/colour_grade_options_compare.jpg" alt="Grade options compared side by side on the same frames"><figcaption>Grade options compared on the same frames</figcaption></figure>
+      <div><h3>Choosing the grade</h3><p>Several grades were tested on the same frames before any final render. The chosen one keeps skin warm and the jewelry bright while the blues stay muted, so the gold reads first.</p></div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <div class="label"><h2>Shot by shot</h2><span>04 · Storyboard, 15 shots</span></div>
+    <p class="lead">Every shot on the storyboard, in order. Each starts as an approved still (left), which becomes the first frame of its video clip (right, as used in the final cut). Under each shot is its jewelry board: every piece on screen, who wears it, and how exact it has to be.</p>
+    <ol class="shots" id="shotlist"></ol>
+  </section>
+
+  <section id="fixes">
+    <div class="label"><h2>Problems &amp; fixes</h2><span>05 · What went wrong and how it was solved</span></div>
+    <p class="lead">AI video gets close, then breaks in small ways that matter for a jewelry brand. These are the main problems from the production and what fixed each one.</p>
+    <div class="fixes">
+      <article class="fix wide">
+        <div class="imgs" style="grid-template-columns:1fr;max-width:900px"><figure><img loading="lazy" src="media/fix/earring_s7c.jpg" alt="AI earring, real earring pasted, and product photo side by side" style="aspect-ratio:auto"></figure></div>
+        <h3>The AI drew the wrong earring</h3>
+        <span class="cap">S7c · Jewelry accuracy</span>
+        <p>The model drew a bow with long, open tails and blue stones: close, but not the product. Instead of regenerating until it looked right, the real earring was cut from the product photo and placed on the still, so the clip starts from the true shape. Left: AI earring. Middle: real earring placed. Right: product photo.</p>
+      </article>
+      <article class="fix">
+        <div class="imgs two v"><figure><img loading="lazy" src="media/fix/s7_before_crop.jpg" alt="Car shot before: hollow earring outline"><figcaption>Before</figcaption></figure><figure><img loading="lazy" src="media/fix/s7_after_crop.jpg" alt="Car shot after: real earring tracked in"><figcaption>After</figcaption></figure></div>
+        <h3>A hollow earring in motion</h3>
+        <span class="cap">S7 · Tracking</span>
+        <p>In the car shot the video model turned the earring into a hollow outline, both on her ear and in the mirror. The drawn earring was tracked frame by frame, painted out and replaced with the real one.</p>
+      </article>
+      <article class="fix">
+        <div class="imgs" style="grid-template-columns:1fr"><figure><img loading="lazy" src="media/fix/earring_s11.jpg" alt="Grandma's earring before and after: oversized bow replaced by the small pavé bow"></figure></div>
+        <h3>Grandma's earring was too big</h3>
+        <span class="cap">S11 · Scale</span>
+        <p>Grandma wears a small pavé bow, but the model gave her a large bow with tails. The real stud was placed at true scale, measured against the height of her ear, and tinted to the room's lamp light.</p>
+      </article>
+      <article class="fix">
+        <div class="imgs two v"><figure><img loading="lazy" src="media/fix/s1_before.jpg" alt="Opening shot before: Sophie appears to have three hands during the hug"><figcaption>Before · three hands</figcaption></figure><figure><img loading="lazy" src="media/fix/s1_after.jpg" alt="Opening shot after: the cut starts after the hug"><figcaption>After</figcaption></figure></div>
+        <h3>Three hands in the opening</h3>
+        <span class="cap">S1 · Anatomy</span>
+        <p>During the hug in the first shot, Sophie has three hands. It lasts under a second and was easy to miss. The cut now starts 1.5 seconds into the clip, after the hug, so the film opens on Grandma laughing.</p>
+      </article>
+      <article class="fix">
+        <div class="imgs three v"><figure><img loading="lazy" src="media/fix/s7c_veo.jpg" alt="Veo version of the close-up"><figcaption>Veo · too AI</figcaption></figure><figure><img loading="lazy" src="media/fix/s7c_seed_raw.jpg" alt="Seedance version before matching"><figcaption>Seedance · too sharp</figcaption></figure><figure><img loading="lazy" src="media/fix/s7c_seed_matched.jpg" alt="Seedance version after matching the film look"><figcaption>Matched</figcaption></figure></div>
+        <h3>One shot, a different model</h3>
+        <span class="cap">S7c · Look matching</span>
+        <p>The smile close-up from Veo looked artificial, so it was remade with Seedance 2.5, which held the earring and the expression better. That clip was too sharp, too smooth and too blue next to its neighbours.</p>
+        <p>It was softened and given the film's haze, then each color channel was matched to the shot next to it (histogram matching). Its colors now sit within one or two points of the surrounding shots.</p>
+      </article>
+      <article class="fix wide">
+        <div class="beat">
+          <div><span class="cap">Before · v9</span><div class="bar"><i class="vo" style="flex:6">Voice</i><i class="dead" style="flex:1.7">No voice · 1.7 s</i><i class="vo" style="flex:6">Voice</i></div></div>
+          <div><span class="cap">After · v10</span><div class="bar"><i class="vo" style="flex:6">Voice</i><i style="flex:.4">·</i><i class="vo" style="flex:6">Voice</i></div></div>
+        </div>
+        <h3>Viewers left at 0:13</h3>
+        <span class="cap">Pacing · Instagram retention</span>
+        <p>Instagram showed a spike of viewers leaving at 0:13. At that point there were 1.7 seconds with no narration, over a still earring close-up and a silent wave. The close-up was shortened, the wave cut, and everything after moved up by 1.35 seconds, so the next line follows straight on. The film went from 29 to 27.65 seconds.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="versions">
+    <div class="label"><h2>Versions</h2><span>06 · v1 to v16</span></div>
+    <ol class="vers">
+      <li><time>Nov 7</time><b>First cut</b><p>Characters and every still made in Preena Scenes; real earrings placed on the stills; all shots animated from their stills.</p></li>
+      <li><time>Nov 7</time><b>Voice &amp; finish</b><p>Narrator chosen from many storyteller voices; picture recut to the voice; approved 720p takes upscaled to 1080p.</p></li>
+      <li><time>Nov 8</time><b>Jewelry in motion</b><p>Hollow earring in the car shot tracked and replaced; Grandma's earring re-lit; opening tightened to two seconds.</p></li>
+      <li><time>Nov 27</time><b>Published</b><p>Released on Instagram as the first post of the holiday series.</p></li>
+      <li><time>Dec 2</time><b>v10 · Pacing</b><p>Cut the 1.7-second gap at 0:13 where viewers were leaving.</p></li>
+      <li><time>Dec 2</time><b>v11–v12 · Close-up</b><p>Earring close-up remade, first with Veo, then with Seedance 2.5.</p></li>
+      <li><time>Dec 2</time><b>v13–v15 · Look match</b><p>Seedance shot softened, warmed and finally histogram-matched to its neighbours. v15 posted on Dec 7.</p></li>
+      <li><time>Dec 7</time><b>v16 · Opening</b><p>Opening trimmed past the hug where Sophie had three hands.</p></li>
+    </ol>
+  </section>
+</main>
+<footer>
+  <div class="big">Your product,<br>not a lookalike</div>
+  <div class="links"><a class="btn" href="../">The Making of Grandma</a><a class="btn" href="../../#grandma">Back to the portfolio</a></div>
+  <small>Dorothy Chou · Film for Forme Studio · forme-studio.shop</small>
+</footer>
+<script>
+const J={
+ bow:{n:'Bow Stud Earrings',d:'Sophie’s earrings, the hero product. Petite pavé bow with two tails, sits flat on the lobe. Exact size on the product page.',u:'14k-gold-filled-bow-stud-earrings-with-cubic-zirconia'},
+ halo:{n:'Oval CZ Halo Pendant',d:'Grandma. On a very fine chain, below the collarbone. Exact size on the product page.',u:'14k-gold-filled-oval-cz-halo-pendant-necklace'},
+ lariat:{n:'CZ Lariat Necklace',d:'Sophie. A fine Y of small stones with two short strands.',u:'14k-gold-filled-cubic-zirconia-lariat-necklace'},
+ tennis:{n:'CZ Tennis Bracelet',d:'Both women. Slim gold with clear round stones. Never green.',u:'14k-gold-filled-cubic-zirconia-tennis-bracelet'},
+ pbow:{n:'Pavé Bow Stud Earrings',d:'Grandma’s earrings. Small rounded bow fully set with pavé stones, no tails. Not the same as Sophie’s bow studs.',u:'14k-gold-filled-pave-bow-stud-earrings'},
+ gift:{n:'CZ Bow Pendant Necklace',d:'In Sophie’s tin and on the end card. Baguette bow top with a round drop.',u:'14k-gold-filled-cubic-zirconia-bow-pendant-necklace'},
+ star:{n:'Starburst CZ Studs',d:'Sister Diana’s tin.',u:'14k-gold-filled-starburst-cubic-zirconia-stud-earrings'},
+ antler:{n:'Antler & CZ Studs',d:'Cousin Mia’s tin.',u:'14k-gold-filled-antler-and-cubic-zirconia-stud-earrings'},
+ garnet:{n:'Garnet & Aquamarine Studs',d:'Aunt Lily’s tin.',u:'garnet-aquamarine-delicate-14k-gold-filled-studs'},
+ emerald:{n:'Emerald-Cut Green & Blue Studs',d:'Cousin Emma’s tin. Green rectangle with a small blue top stone.',u:'14k-gold-filled-emerald-cut-green-and-blue-stud-earrings'}
+};
+const L={
+ A:{n:'A · Porch at dusk',sw:['#1c2f3a','#33505c','#c98a3e','#f0c27a'],pts:['Key: warm brass porch lanterns (about 2700 K) beside the green door','Fill: cool blue dusk sky bouncing off snow','Light snowfall; halation around the lanterns, like 500T film stock','Skin stays warm against the blue']},
+ B:{n:'B · Car at blue hour',sw:['#12232c','#2b4a57','#9a6b3f','#e2b77c'],pts:['Key: warm dome light from above, on hands, tin and face','Cool blue window light from the snowy street as rim','Warm house-light bokeh outside the rear window','Close-ups: soft warm key front-left so the earring sparkles']},
+ C:{n:'C · Grandma’s living room',sw:['#2a1510','#5b2e1c','#b4692f','#f2b867'],pts:['Practicals only: table lamps and the fireplace (about 2400–2700 K)','Low-key, pools of light on floral wallpaper','Macro tin shots: lamp from the side so each CZ throws a glint','Fireplace bokeh always behind the tins']},
+ D:{n:'D · End card flat-lay',sw:['#3b0d17','#6b1f2d','#a8823e','#efe0c4'],pts:['Overhead on deep burgundy velvet','Warm side light raking across cards, cookies and pine','Slow rotating descent; drifting snow particles','Text band soft and dark so the cream title reads']}
+};
+const S=[
+ {id:'S1',st:'01_S1_v16',clip:'01_S1_used',t:'0:00.00–0:02.00',src:'1.5 s',lt:'A',pic:'At the green front door on a winter evening, Grandma laughs and takes out a roll of cash.',vo:'Every Christmas, / Grandma tries to give Sophie money.',j:[['halo','Grandma','neck',1],['pbow','Grandma','ears',1],['tennis','Grandma','right wrist',1]]},
+ {id:'S2b',st:'02_S2b',clip:'02_S2b_S2bnoglint',t:'0:02.00–0:03.25',src:'0 s',lt:'A',pic:'Close-up: Grandma holds out a folded stack of $100 bills; her CZ tennis bracelet in frame.',vo:'Grandma tries to give Sophie money.',j:[['tennis','Grandma','wrist, holding the cash',2,'Fills the frame: every stone clear, round and evenly set']]},
+ {id:'S3',st:'03_S3',clip:'03_S3_S3',t:'0:03.25–0:05.94',src:'0 s',lt:'A',pic:'Sophie shakes her head and gently pushes Grandma’s hand back. The cash stays with Grandma.',vo:'And every year, Sophie says no.',j:[['halo','Grandma','neck',1],['pbow','Grandma','ears',1],['tennis','Grandma','wrist',1],['lariat','Sophie','neck',1]]},
+ {id:'S4',st:'04_S4',clip:'04_S4_S4',t:'0:05.94–0:08.88',src:'0 s',lt:'A',pic:'Grandma picks up the cookie tin from the bench and offers it instead.',vo:'“Fine,” she says. / “Just cookies.”',j:[['halo','Grandma','neck',1],['pbow','Grandma','ears',1]]},
+ {id:'S5',st:'05_S5',clip:'05_S5_S5',t:'0:08.88–0:10.21',src:'2.0 s',lt:'B',pic:'In the car Sophie opens the tin. White paper on top reads “Forme Studio”.',vo:'“Just cookies.” / Just cookies…',j:[['lariat','Sophie','neck',1,'Partly in frame above the tin']]},
+ {id:'S6B',st:'06_S6B',clip:'06_S6B_S6B',t:'0:10.21–0:11.85',src:'0 s',lt:'B',pic:'The paper lifts: two Forme gift boxes, bow studs and a pendant, among wrapped cookies.',vo:'Just cookies… / or so she thought.',j:[['bow','In Sophie’s tin','Forme gift box',2,'Her gift: the first look at the product'],['gift','In Sophie’s tin','Forme gift box',2]]},
+ {id:'S7',st:'07_S7',clip:'07_S7_S7fix',t:'0:11.85–0:12.55',src:'0 s',lt:'B',pic:'Back seat, rear-view mirror: Sophie laughs and puts on the bow studs.',vo:'or so she thought. / Bow studs, in the cookie tin.',j:[['bow','Sophie','ears',2,'Real earring tracked in frame by frame'],['lariat','Sophie','neck',1],['tennis','Sophie','wrist',1]]},
+ {id:'S7c',st:'08_S7c',clip:'08_S7c_S7seedh',t:'0:12.55–0:13.85',src:'0.2 s',lt:'B',pic:'Close-up: Sophie turns, smiles and touches the bow stud.',vo:'Bow studs, in the cookie tin.',j:[['bow','Sophie','left ear',2,'Close-up: shape and size must match the product exactly']]},
+ {id:'S9',st:'09_S9',clip:'09_S9_S9toc',t:'0:13.85–0:16.44',src:'1.16 s',lt:'C',pic:'From behind, Grandma walks to the armoire and opens it: shelves full of cookie tins.',vo:'And Sophie wasn’t the only one.',j:[['halo','Grandma','neck',0,'Not visible from behind; keep it on if she turns']]},
+ {id:'S10a',st:'10_S10a',clip:'10_S10a_S10a',t:'0:16.44–0:17.66',src:'0 s',lt:'C',pic:'Tin tag: SISTER DIANA.',vo:'Sister Diana.',j:[['star','Sister Diana’s tin','Forme card in a clear pouch',2]]},
+ {id:'S10b',st:'11_S10b',clip:'11_S10b_S10b',t:'0:17.66–0:18.70',src:'0 s',lt:'C',pic:'Tin tag: COUSIN MIA.',vo:'Cousin Mia.',j:[['antler','Cousin Mia’s tin','Forme card in a clear pouch',2]]},
+ {id:'S10c',st:'12_S10c',clip:'12_S10c_S10c',t:'0:18.70–0:19.57',src:'0 s',lt:'C',pic:'Tin tag: AUNT LILY.',vo:'Aunt Lily.',j:[['garnet','Aunt Lily’s tin','Forme card in a clear pouch',2]]},
+ {id:'S10d',st:'13_S10d',clip:'13_S10d_S10d',t:'0:19.57–0:20.65',src:'0 s',lt:'C',pic:'Tin tag: COUSIN EMMA.',vo:'Cousin Emma.',j:[['emerald','Cousin Emma’s tin','Forme card in a clear pouch',2]]},
+ {id:'S11',st:'14_S11',clip:'14_S11_S11orig',t:'0:20.65–0:22.35',src:'0 s',lt:'C',pic:'Grandma closes the tin, turns to camera and winks.',vo:'Nobody says no to Grandma. (Grandma’s own voice)',j:[['pbow','Grandma','ears',1],['halo','Grandma','neck',1],['tennis','Grandma','wrist',1]]},
+ {id:'S13',st:'15_S13',clip:'15_S13_S13',t:'0:22.35–0:27.65',src:'0 s',lt:'D',pic:'End card over product: “Some gifts, you just can’t say no to.” / Forme Studio.',vo:'Some gifts, / you just can’t say no to.',j:[['bow','End card','Forme card',2],['gift','End card','Forme card',2]]}
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PU=k=>'https://forme-studio.shop/products/'+J[k].u;
+const who=w=>w==='Grandma'||w==='Sophie'?w:'tin';
+const wearFor=c=>{const m=new Map();S.forEach(s=>s.j.forEach(([k,w,where,lv])=>{if(c==='tin'?who(w)!=='tin':w!==c)return;if(!m.has(k))m.set(k,{where:new Set(),sc:[]});const e=m.get(k);e.where.add(where);e.sc.push([s,lv,w])}));return m};
+const chip=(s,lv)=>`<a class="${lv===2?'hero':''}" href="#shot-${s.id}">${s.id}</a>`;
+const tiles=c=>[...wearFor(c)].map(([k,e])=>`<div class="wt"><a href="${PU(k)}" target="_blank" rel="noopener"><img loading="lazy" src="media/ref/p_${k}.jpg" alt="${esc(J[k].n)}"></a><div><b>${esc(J[k].n)}</b><span>${c==='tin'?esc([...new Set(e.sc.map(x=>x[2]))].join(', ')):esc([...e.where].join(', '))}</span><div class="chips">${e.sc.map(([s,lv])=>chip(s,lv)).join('')}</div></div></div>`).join('');
+const CH=[['Grandma','Late 70s. Silver-white hair in a neat high bun, thin gold wire-rim round glasses, rosy warm face. Pale powder-blue cardigan over a cream midi dress with a tiny yellow floral print.'],['Sophie','Late 20s, the granddaughter. Dark hair slicked into a sleek low bun, ears fully visible so the earrings read. Long silver-grey faux-fox coat over a fitted black knit dress.']];
+document.getElementById('chars').innerHTML=CH.map(([n,d])=>`<article class="char"><figure><img loading="lazy" src="media/ref/${n}_character_sheet.jpg" alt="${n} character sheet: front, three-quarter, profile and full length"><figcaption>${n} · character sheet</figcaption></figure><div><h3>${n}</h3><p>${d}</p><div class="wear">${tiles(n)}</div></div></article>`).join('');
+document.getElementById('tins').innerHTML=tiles('tin');
+document.getElementById('lights').innerHTML=Object.entries(L).map(([k,l])=>`<div class="light"><div class="sw">${l.sw.map(c=>`<i style="background:${c}"></i>`).join('')}</div><h3>${esc(l.n)}</h3><p class="cap">${S.filter(s=>s.lt===k).map(s=>s.id).join(', ')}</p><ul>${l.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`).join('');
+const LV=['Worn, off camera','Visible · kept consistent','Hero · must be exact'];
+const ob=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});
+document.getElementById('shotlist').innerHTML=S.map(s=>`<li class="shot" id="shot-${s.id}">
+<figure><div class="m"><img loading="lazy" src="media/st/${s.st}.jpg" alt="${esc(s.id)} still: ${esc(s.pic)}"><span class="tag">Still</span></div></figure>
+<figure><div class="m"><video muted loop playsinline preload="none" poster="media/st/${s.st}.jpg" data-src="media/clips/${s.clip}.mp4" aria-label="${esc(s.id)} clip"></video><span class="tag">Clip</span></div></figure>
+<div class="tx"><b class="id">${s.id}</b><div class="meta"><span>${s.t}</span><span>Light ${esc(L[s.lt].n)}</span></div><p class="pic">${esc(s.pic)}</p>${s.vo?`<q>${esc(s.vo)}</q>`:''}
+<div class="jb"><span>Jewelry board · ${s.id}</span><div class="jbg">${s.j.map(([k,w,where,lv,note])=>`<a class="jt lv${lv}" href="${PU(k)}" target="_blank" rel="noopener"><img loading="lazy" src="media/ref/p_${k}.jpg" alt="${esc(J[k].n)}"><span class="jn">${esc(J[k].n)}</span><span class="jw">${esc(w)} · ${esc(where)}</span><span class="jl">${LV[lv]}</span>${note?`<span class="jx">${esc(note)}</span>`:''}<span class="go">View product ↗</span></a>`).join('')}</div></div></div></li>`).join('');
+document.querySelectorAll('.shot video').forEach(v=>ob.observe(v));
+document.querySelectorAll('.sound').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');v.muted=!v.muted;b.textContent=v.muted?'Sound on':'Sound off';if(!v.muted)v.play()}));
+</script>
+</body>
+</html>
