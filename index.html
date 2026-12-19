@@ -47,7 +47,8 @@
   .hero-caption{position:absolute;left:0;right:0;bottom:0;padding:120px 30px 34px;text-align:left;color:#fff;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.38),rgba(0,0,0,0))}
   .hero-caption h1{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(34px,5vw,64px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
   .hero-caption p{margin-top:10px;font-size:14px}
-  .hero-caption p.lede{font-size:17px;max-width:620px;line-height:1.45}
+  .hero-caption p.lede{font-size:20px;max-width:640px;line-height:1.4;font-weight:500}
+  .hero-caption p.lede-2{font-size:15px;max-width:620px;line-height:1.5}
   .hero-caption p.lede+p{margin-top:6px;opacity:.85}
   .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
 
@@ -95,7 +96,6 @@
   .about-text{padding:70px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--paper)}
   .about-text h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1;text-transform:uppercase;margin-bottom:24px}
   .about-text p{font-size:15px;line-height:1.7;margin-bottom:14px;max-width:520px}
-  .about-text p.tagline{font-size:19px;line-height:1.45;margin:-6px 0 24px;padding-bottom:22px;border-bottom:1px solid #dcdcdc}
   .facts{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}
   .facts li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
   .facts li span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted)}
@@ -178,7 +178,7 @@
     .svc-head{grid-template-columns:1fr;gap:6px;padding:40px 16px 12px;margin-top:40px}
     .hero-caption{position:static;grid-column:1/-1;color:var(--ink);padding:28px 16px 0;text-align:center;background:none}
     .hero-caption a{border-color:var(--ink)}
-    .hero-caption p.lede{margin-left:auto;margin-right:auto}
+    .hero-caption p.lede,.hero-caption p.lede-2{margin-left:auto;margin-right:auto}
     .intro{padding:70px 16px;font-size:16px}
     .label{padding:54px 16px 14px;flex-direction:column;align-items:flex-start;gap:8px}
     .label span{white-space:normal}
@@ -218,7 +218,8 @@
     <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="video/hero-jewelry.jpg" aria-label="Forme Studio film: gold sculptural earrings"></video>
     <div class="hero-caption">
       <h1>Creative direction</h1>
-      <p class="lede">I connect creative vision, AI technology, and business strategy to build the next generation of creative systems.</p>
+      <p class="lede">Using creative intelligence and emerging technology to solve business problems.</p>
+      <p class="lede-2">I connect creative vision, AI technology, and business strategy to build the next generation of creative systems.</p>
       <p>Brand and product campaigns · stills, film and social · AI as the primary medium</p>
       <a href="#forme">See the work</a>
     </div>
@@ -377,7 +378,6 @@
     <div class="portrait-panel"><figure class="portrait"><img src="img/dorothy-c-bw.jpg" alt="Black and white portrait of Dorothy Chou" width="1600" height="2000"><figcaption>Dorothy Chou · Creative director</figcaption></figure></div>
     <div class="about-text">
       <h2>About</h2>
-      <p class="tagline">Using creative intelligence and emerging technology to solve business problems.</p>
       <p>I work at the intersection of creative direction, AI innovation, and business strategy.</p>
       <p>My work explores how human taste, commercial objectives, and emerging technologies can come together to build more intelligent, scalable creative systems.</p>
       <p>As the founder of Preena AI, I design AI-powered creative production workflows, establish visual quality standards, and develop systems that translate brand strategy into commercially relevant content.</p>
