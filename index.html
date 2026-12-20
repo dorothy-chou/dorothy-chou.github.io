@@ -35,9 +35,10 @@
   .ui-tile figcaption{margin-top:14px;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
   .reel-label{position:absolute;top:12px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#fff;background:rgba(0,0,0,.35);padding:3px 6px}
 
-  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:40px;padding:14px 30px}
-  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
-  nav{display:flex;gap:22px;flex-wrap:wrap}
+  header{position:sticky;top:0;z-index:10;background:var(--paper);display:flex;align-items:center;gap:clamp(20px,2.6vw,40px);padding:14px clamp(20px,2.2vw,30px)}
+  .logo{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1;text-transform:uppercase;white-space:nowrap;flex-shrink:0}
+  nav{display:flex;gap:clamp(12px,1.55vw,22px);flex-wrap:wrap}
+  nav a,.head-right{white-space:nowrap}
   nav a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:3px}
   .head-right{margin-left:auto}
 
@@ -166,6 +167,7 @@
   .preena-film{background:#f4f4f2;display:flex;align-items:center;justify-content:center;padding:24px}
   .preena-film .vert{width:100%;max-width:190px;aspect-ratio:9/16}
   .doty-lead{aspect-ratio:1794/1344;overflow:hidden;background:#f6f2eb}
+  @media (max-width:1000px){header{flex-wrap:wrap;row-gap:8px}nav{order:3;width:100%}}
   @media (max-width:900px){
     header{gap:16px;padding:12px 16px;flex-wrap:wrap}
     .logo{font-size:26px}
