@@ -56,9 +56,16 @@
   .intro{max-width:620px;margin:0 auto;padding:110px 30px;text-align:center;font-size:17px;line-height:1.65}
   .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
 
-  .sec-head{display:flow-root;transition:background-color .45s ease}
+  .sec-head{display:flow-root}
   .sec-head .label h2 i{font-style:normal;color:#b7b7b0;font-weight:500}
-  @media (hover:hover){.sec-head:hover{background-color:#eef1e8}.sec-head:hover .notes.top{border-color:#cfd6c5}}
+  .project{display:flow-root;margin:28px 14px 0;padding-bottom:44px;border-radius:18px;overflow:hidden;background:transparent;box-shadow:0 0 0 1px transparent;transition:background-color .7s ease,box-shadow .7s ease}
+  .project .label{padding-top:46px}
+  .project.is-active{background:#f2f4ee;box-shadow:0 0 0 1px #d3dbc8,0 0 0 6px rgba(85,100,75,.07),0 24px 60px rgba(47,58,43,.10)}
+  .project.is-active .notes.top{border-color:#cfd6c5}
+  nav a{transition:color .3s}
+  nav a.is-current{color:#55644b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  @media (max-width:900px){.project{margin:18px 8px 0;border-radius:12px;padding-bottom:30px}.project .label{padding-top:34px}}
+  @media (prefers-reduced-motion:reduce){.project,nav a{transition:none}}
   .label{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:70px 30px 18px}
   .label h2{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;font-size:clamp(26px,3vw,38px);letter-spacing:.01em;line-height:1;text-transform:uppercase}
   .label span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
@@ -235,6 +242,7 @@
     I design AI creative systems for brands &mdash; the workflows, quality standards and tools that turn brand direction into stills, film and social content at scale. I founded Preena AI, where I rebuilt a jewelry brand's campaign pipeline around AI and wrote the standard that decides which images are good enough to ship. Before that, I built two product brands, Forme Studio and Doty Chou Objects, where I set the direction, ran the shoots and made the work myself.
   </section>
 
+  <section class="project">
   <!-- Preena AI -->
   <div class="sec-head">
   <div class="label" id="preena"><h2>AI Tool <i>&mdash;</i> Preena AI</h2><span>01 · AI production tool I built</span></div>
@@ -296,12 +304,14 @@
     </div>
     <div class="cta-row"><a class="btn" href="./preena-brand-guide/">View the brand guide</a></div>
   </div>
+  </section>
 
   <section class="band">
     <blockquote>Your product, not a lookalike</blockquote>
     <p>Human review against the real piece</p>
   </section>
 
+  <section class="project">
   <!-- Forme Studio -->
   <div class="sec-head">
   <div class="label" id="forme"><h2>AI-Native Brand <i>&mdash;</i> Forme Studio</h2><span>02 · Jewelry brand born with the AI workflow</span></div>
@@ -324,7 +334,9 @@
   </div>
 
   <div class="cta-row"><a class="btn" href="/ai-production/#sculptural-flow">See the AI workflow</a></div>
+  </section>
 
+  <section class="project">
   <!-- Grandma Series -->
   <div class="sec-head">
   <div class="label" id="grandma"><h2>AI Campaign <i>&mdash;</i> The Grandma Series</h2><span>03 · Holiday campaign for Forme Studio</span></div>
@@ -348,7 +360,9 @@
     <div class="tile"><img src="img/s09-03.jpg" alt="Woman laughing, wearing her studs"></div>
   </div>
   <div class="cta-row"><a class="btn" href="/ai-production/#grandma">See the AI workflow</a><a class="btn" href="./grandma/process/">Production process</a></div>
+  </section>
 
+  <section class="project">
   <!-- Doty Chou Objects -->
   <div class="sec-head">
   <div class="label" id="doty"><h2>Concrete Jewelry <i>&mdash;</i> Doty Chou Objects</h2><span>04 · Founder &amp; designer · 2022–Present</span></div>
@@ -376,7 +390,9 @@
     <div><h3>Review &amp; delivery</h3><p>Image selection, retouching notes and final files for web, social and print.</p></div>
     <div><h3>Sample half-day budget</h3><p>Photographer 4 h &times; $400 = $1,600<br>Model 4 h &times; $50 = $200<br>Total $1,800, tracked through delivery.</p></div>
   </div>
+  </section>
 
+  <section class="project">
   <!-- Spaces -->
   <div class="sec-head">
   <div class="label" id="spaces"><h2>Retail Design <i>&mdash;</i> Brand Environments</h2><span>05 · Retail stores &amp; installation</span></div>
@@ -393,6 +409,7 @@
     <a class="tile" href="/spaces/#illusory-space"><img src="spaces/img/i_03.jpg" alt="Visitors at Illusory Space, a black and white band installation" loading="lazy" style="object-position:58% center"><span class="mark"><span class="word">Illusory Space</span></span><span class="tag">Installation</span></a>
   </div>
   <div class="cta-row"><a class="btn" href="/spaces/">View all brand environments</a></div>
+  </section>
 
   <!-- About -->
   <section class="about" id="about" style="margin-top:90px">
@@ -443,6 +460,28 @@ b.addEventListener('scroll',function(){if(peeking)return;w.classList.toggle('scr
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
 function anim(from,to,d,cb){var t0=null;function step(t){if(!peeking)return;if(t0===null)t0=t;var k=Math.min(1,(t-t0)/d);var e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;b.scrollTop=from+(to-from)*e;if(k<1)requestAnimationFrame(step);else if(cb)cb();}requestAnimationFrame(step);}
 new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!peeked){peeked=true;o.disconnect();setTimeout(function(){if(b.scrollTop>0)return;peeking=true;anim(0,160,700,function(){setTimeout(function(){anim(160,0,700,function(){peeking=false;});},350);});},500);}});},{threshold:.6}).observe(b);
+})();
+</script>
+<script>
+// Glow the project you're reading and mark it in the menu
+(function(){
+  var projects=[].slice.call(document.querySelectorAll('.project'));
+  if(!('IntersectionObserver' in window)||!projects.length) return;
+  var links={};
+  [].forEach.call(document.querySelectorAll('header nav a[href^="#"]'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+  function setActive(el){
+    projects.forEach(function(p){
+      var on=p===el, id=(p.querySelector('.label[id]')||{}).id;
+      p.classList.toggle('is-active',on);
+      if(links[id]) links[id].classList.toggle('is-current',on);
+    });
+  }
+  var io=new IntersectionObserver(function(entries){
+    var hit=entries.filter(function(e){return e.isIntersecting;});
+    if(hit.length) setActive(hit[0].target);
+    else if(!projects.some(function(p){var r=p.getBoundingClientRect();return r.top<innerHeight*.5&&r.bottom>innerHeight*.5;})) setActive(null);
+  },{rootMargin:'-45% 0px -50% 0px'});
+  projects.forEach(function(p){io.observe(p);});
 })();
 </script>
 </body>
