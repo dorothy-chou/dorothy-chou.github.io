@@ -54,14 +54,15 @@
   .hero-caption a{pointer-events:auto;display:inline-block;margin-top:14px;border-bottom:1px solid #fff;padding-bottom:2px}
 
   .intro{margin:0;padding:110px max(30px,calc((100% - 620px) / 2));text-align:center;font-size:17px;line-height:1.65;background:#2f3a2b;color:#f4f0e7}
-  /* Intro: rack focus, like the hero film's shallow depth of field. The text sharpens and the green deepens on hover */
-  .intro{transition:background-color 1.4s cubic-bezier(.22,.61,.36,1)}
-  .intro-text{display:block;filter:blur(.8px);opacity:.84;transform:scale(1.008);
-    transition:filter 1.2s cubic-bezier(.22,.61,.36,1),opacity 1.2s cubic-bezier(.22,.61,.36,1),transform 1.6s cubic-bezier(.22,.61,.36,1)}
-  .intro.lit{background-color:#263022}
-  .intro.lit .intro-text{filter:none;opacity:1;transform:none}
-  @media (hover:hover){.intro:hover{background-color:#263022}.intro:hover .intro-text{filter:none;opacity:1;transform:none}}
-  @media (prefers-reduced-motion:reduce){.intro-text{filter:none;opacity:1;transform:none;transition:none}}
+  /* Intro: on hover the three brand names warm to gold, one after another, each with a fine gold underline drawing in */
+  .intro-text{display:block}
+  .intro .kw{position:relative;white-space:nowrap;transition:color 1s cubic-bezier(.22,.61,.36,1)}
+  .intro .kw::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:#c9a866;transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.22,.61,.36,1)}
+  .intro .kw:nth-of-type(2),.intro .kw:nth-of-type(2)::after{transition-delay:.3s}
+  .intro .kw:nth-of-type(3),.intro .kw:nth-of-type(3)::after{transition-delay:.6s}
+  .intro.lit .kw{color:#d9bb7c}.intro.lit .kw::after{transform:scaleX(1)}
+  @media (hover:hover){.intro:hover .kw{color:#d9bb7c}.intro:hover .kw::after{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){.intro .kw,.intro .kw::after{transition:none}}
   .intro small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:22px}
 
   .sec-head{display:flow-root}
@@ -247,7 +248,7 @@
   </section>
 
   <section class="intro">
-    <span class="intro-text">I design AI creative systems for brands &mdash; the workflows, quality standards and tools that turn brand direction into stills, film and social content at scale. I founded Preena AI, where I rebuilt a jewelry brand's campaign pipeline around AI and wrote the standard that decides which images are good enough to ship. Before that, I built two product brands, Forme Studio and Doty Chou Objects, where I set the direction, ran the shoots and made the work myself.</span>
+    <span class="intro-text">I design AI creative systems for brands &mdash; the workflows, quality standards and tools that turn brand direction into stills, film and social content at scale. I founded <span class="kw">Preena AI</span>, where I rebuilt a jewelry brand's campaign pipeline around AI and wrote the standard that decides which images are good enough to ship. Before that, I built two product brands, <span class="kw">Forme Studio</span> and <span class="kw">Doty Chou Objects</span>, where I set the direction, ran the shoots and made the work myself.</span>
   </section>
 
   <section class="project">
@@ -496,7 +497,7 @@ new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecti
 })();
 </script>
 <script>
-// Phones: pull the intro into focus once it scrolls into view
+// Phones: light up the intro's brand names once it scrolls into view
 (function(){var b=document.querySelector('.intro');if(!b||matchMedia('(hover:hover)').matches||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){b.classList.add('lit');o.disconnect();}});},{threshold:.6}).observe(b);})();
 </script>
