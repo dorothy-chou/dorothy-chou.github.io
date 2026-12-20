@@ -132,6 +132,11 @@
   .bs-logo{display:flex;align-items:center;gap:22px;margin-top:18px}
   .bs-logo .wm{width:62%;max-width:230px;height:auto}
   .bs-logo .mono{width:72px;height:72px;border-radius:14px}
+  .bs-icons{grid-column:1/-1;min-height:0}
+  .bs-icon-row{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:18px}
+  .bs-icon-row figure{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .bs-icon-row img{width:clamp(56px,7vw,96px);height:auto}
+  .bs-icon-row figcaption{font-size:11px;color:#66665f;letter-spacing:.06em}
   .brandsys .cta-row{padding-left:0;padding-right:0}
   .arch{margin:46px 30px 0;padding-top:30px;border-top:1px solid var(--line)}
   .arch-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:18px}
@@ -159,7 +164,7 @@
   .arch-guard{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:var(--gap)}
   .arch-guard div{background:#e9ece4;padding:16px 16px 18px;font-size:12px;line-height:1.5;color:#555}
   .arch-guard small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:6px}
-  @media (max-width:900px){.brandsys{margin:34px 16px 0}.brandsys-grid{grid-template-columns:1fr}.bs-tile{min-height:0}.bs-swatches{grid-template-columns:repeat(3,1fr)}.bs-swatches i{aspect-ratio:auto;height:52px}}
+  @media (max-width:900px){.brandsys{margin:34px 16px 0}.brandsys-grid{grid-template-columns:1fr}.bs-tile{min-height:0}.bs-swatches{grid-template-columns:repeat(3,1fr)}.bs-swatches i{aspect-ratio:auto;height:52px}.bs-icon-row{grid-template-columns:repeat(3,1fr);row-gap:22px}}
   @media (max-width:900px){.arch{margin:34px 16px 0}.arch-head{flex-direction:column;gap:6px}.arch-flow{grid-template-columns:1fr}.arch-arrow{height:22px}.arch-arrow svg{transform:rotate(90deg)}.arch-guard{grid-template-columns:1fr}}
   .preena-tool{display:grid;gap:var(--gap)}
   .preena-tool figure{margin:0;background:#f4f4f2;padding:18px 18px 12px;display:flex;flex-direction:column;justify-content:center}
@@ -295,6 +300,10 @@
       <a class="bs-tile" href="./preena-brand-guide/" aria-label="Preena logo, open the brand guide">
         <div><small>Logo</small><div class="bs-logo"><img class="wm" src="img/preena-brand/wordmark.svg" alt="preena. wordmark" width="714" height="219" loading="lazy"><img class="mono" src="img/preena-brand/monogram-green.svg" alt="p. monogram on green" width="72" height="72" loading="lazy"></div></div>
         <p class="cap">Lowercase serif wordmark with a gold dot, and the p. monogram.</p>
+      </a>
+      <a class="bs-tile bs-icons" href="./preena-brand-guide/" aria-label="Preena hand-drawn icons, open the brand guide">
+        <div><small>Icons</small><div class="bs-icon-row"><figure><img src="img/preena-brand/icons/earrings.svg" alt="Earrings line icon" width="100" height="100" loading="lazy"><figcaption>Earrings</figcaption></figure><figure><img src="img/preena-brand/icons/necklace.svg" alt="Necklace line icon" width="100" height="100" loading="lazy"><figcaption>Necklace</figcaption></figure><figure><img src="img/preena-brand/icons/bracelet.svg" alt="Bracelet line icon" width="100" height="100" loading="lazy"><figcaption>Bracelet</figcaption></figure><figure><img src="img/preena-brand/icons/ring.svg" alt="Ring line icon" width="100" height="100" loading="lazy"><figcaption>Ring</figcaption></figure><figure><img src="img/preena-brand/icons/anklet.svg" alt="Anklet line icon" width="100" height="100" loading="lazy"><figcaption>Anklet</figcaption></figure></div></div>
+        <p class="cap">One continuous hand-drawn line per piece, in ink, for product types and small UI.</p>
       </a>
     </div>
     <div class="cta-row"><a class="btn" href="./preena-brand-guide/">View the brand guide</a></div>
