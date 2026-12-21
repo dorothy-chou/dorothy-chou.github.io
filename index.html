@@ -130,33 +130,33 @@
   .brandsys{margin:46px 30px 0;padding-top:30px;border-top:1px solid var(--line)}
   /* Brand system: in the Preena guide's own language (paper cards, one hand-drawn loop, one note) */
   .brandsys{--sh:0 1px 2px rgba(26,26,26,.04),0 18px 40px rgba(47,58,43,.10)}
-  .bsx{position:relative;display:grid;grid-template-columns:.9fr 2.1fr;gap:34px;padding:34px;border-radius:24px;background:#fff;box-shadow:var(--sh);color:#1a1a1a}
+  .bsx{position:relative;display:grid;grid-template-columns:.85fr 2.15fr;gap:0;padding:clamp(40px,5vw,64px);border-radius:24px;background:#fff;box-shadow:var(--sh);color:#1a1a1a}
   .bsx-eb{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#66665f}
-  .bsx-side{background:#fcfcfc;border-radius:18px;box-shadow:var(--sh);padding:30px 26px;display:flex;flex-direction:column}
+  .bsx-side{padding-right:clamp(32px,4vw,56px);border-right:1px solid #ebe8e2;display:flex;flex-direction:column}
   .bsx-wm{width:68%;height:auto}
-  .bsx-pal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px;margin:34px 0 0}
+  .bsx-pal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 16px;margin:48px 0 0}
   .bsx-pal div{font-size:10px;line-height:1.4;color:#66665f;letter-spacing:.04em}
   .bsx-pal b{display:block;font-weight:500;font-size:11px;color:#1a1a1a}
   .bsx-pal i{display:block;aspect-ratio:1;border-radius:12px;margin-bottom:8px;box-shadow:inset 0 0 0 1px rgba(26,26,26,.07);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
   @media (hover:hover){.bsx-pal div:hover i{transform:translateY(-4px)}}
   .bsx-cap{font-size:12px;color:#66665f;margin:16px 0 24px}
-  .bsx-spec{display:flex;align-items:center;gap:16px;margin-top:auto;padding-top:22px;border-top:1px solid #ebe8e2;font-size:12px;color:#66665f;line-height:1.6}
+  .bsx-spec{display:flex;align-items:center;gap:16px;margin-top:auto;padding-top:48px;font-size:12px;color:#66665f;line-height:1.6}
   .bsx-spec span:first-child{font:500 64px/1 "Cormorant Garamond",Georgia,serif;color:#1a1a1a}
-  .bsx-main{display:flex;flex-direction:column}.bsx-ic{margin-top:auto!important}
+  .bsx-main{display:flex;flex-direction:column;padding-left:clamp(32px,4vw,56px)}.bsx-ic{margin-top:auto!important}
   .bsx-h{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(34px,3.6vw,52px);line-height:1.02;margin-top:8px}.bsx-h em{color:#55644b}
-  .bsx-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:46px 0 30px}
+  .bsx-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,32px);margin:56px 0 64px}
   .bsx-rec{position:relative}
-  .brandsys figure.bsx-o{display:block;margin:0;background:#fff;border-radius:18px;box-shadow:var(--sh);padding:14px 14px 18px;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
-  .brandsys figure.bsx-o img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:0;background:none;border-radius:10px;margin-bottom:12px}
+  .brandsys figure.bsx-o{display:block;margin:0;background:none;padding:0;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+  .brandsys figure.bsx-o img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:0;background:none;border-radius:14px;margin-bottom:14px}
   @media (min-width:901px){.brandsys figure.bsx-o img{aspect-ratio:4/5}}
   .bsx-o b{display:block;font:500 24px/1.1 "Cormorant Garamond",Georgia,serif}.bsx-o span{font-size:12.5px;color:#66665f}
   @media (hover:hover){.bsx:hover figure.bsx-o{transform:translateY(-2px)}.bsx figure.bsx-o:hover{transform:translateY(-6px)}}
-  .bsx-loop{position:absolute;left:-8%;top:-6%;width:116%;height:112%;pointer-events:none;overflow:visible;z-index:3}
+  .bsx-loop{position:absolute;left:-9%;top:-5%;width:118%;height:112%;pointer-events:none;overflow:visible;z-index:3}
   .bsx-loop path{fill:none;stroke:#55644b;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.4s cubic-bezier(.6,.1,.3,1) .3s}
   .brandsys.in .bsx-loop path{stroke-dashoffset:0}
   .bsx-note{position:absolute;right:-30%;top:-46px;font:500 26px/1 Caveat,"Segoe Print",cursive;color:#55644b;transform:rotate(-4deg);white-space:nowrap;z-index:4}
-  .bsx-ic{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 0;padding-left:6px;padding-right:6px;margin-top:30px;min-height:0;padding-top:22px;border-top:1px solid #ebe8e2}
-  .bsx-ic img{flex:none;width:clamp(60px,8.6vw,112px);height:auto;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+  .bsx-ic{display:flex;justify-content:space-between;align-items:center;padding:0 4px;min-height:0}
+  .bsx-ic img{flex:none;width:clamp(56px,7.2vw,92px);height:auto;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
   @media (hover:hover){.bsx-ic img:hover{transform:translateY(-4px) rotate(-4deg)}}.bsx-ic p{flex-basis:100%;margin:0;font-size:12.5px;color:#66665f}
   @media (prefers-reduced-motion:reduce){.bsx-loop path{transition:none;stroke-dashoffset:0}.brandsys figure.bsx-o,.bsx-pal i{transition:none}}
   .brandsys .cta-row{padding-left:0;padding-right:0}
@@ -186,7 +186,7 @@
   .arch-guard{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:var(--gap)}
   .arch-guard div{background:#e9ece4;padding:16px 16px 18px;font-size:12px;line-height:1.5;color:#555}
   .arch-guard small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:6px}
-  @media (max-width:900px){.brandsys{margin:34px 16px 0}.bsx{grid-template-columns:1fr;padding:16px;gap:24px}.bsx-opts{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:40px}.brandsys figure.bsx-o{padding:6px 6px 10px;border-radius:12px}.brandsys figure.bsx-o img{border-radius:8px;margin-bottom:8px}.bsx-o b{font-size:17px}.bsx-o span{font-size:10px;line-height:1.3;display:block}.bsx-note{right:-6px;font-size:22px}.bsx-ic{padding-left:0;padding-right:0}.bsx-ic p{margin-left:0}}
+  @media (max-width:900px){.brandsys{margin:34px 16px 0}.bsx{grid-template-columns:1fr;padding:28px 22px;gap:36px}.bsx-side{padding:0 0 36px;border-right:0;border-bottom:1px solid #ebe8e2}.bsx-main{padding-left:0}.bsx-opts{grid-template-columns:repeat(3,1fr);gap:10px;margin:44px 0 40px}.brandsys figure.bsx-o{padding:0}.brandsys figure.bsx-o img{border-radius:8px;margin-bottom:8px}.bsx-o b{font-size:17px}.bsx-o span{font-size:10px;line-height:1.3;display:block}.bsx-note{right:-6px;font-size:22px}.bsx-ic{padding-left:0;padding-right:0}.bsx-ic p{margin-left:0}}
   @media (max-width:900px){.arch{margin:34px 16px 0}.arch-head{flex-direction:column;gap:6px}.arch-flow{grid-template-columns:1fr}.arch-arrow{height:22px}.arch-arrow svg{transform:rotate(90deg)}.arch-guard{grid-template-columns:1fr}}
   .preena-tool{display:grid;gap:var(--gap)}
   .preena-tool figure{margin:0;background:#f4f4f2;padding:18px 18px 12px;display:flex;flex-direction:column;justify-content:center}
@@ -310,13 +310,13 @@
   <div class="brandsys">
     <div class="arch-head"><h3>Brand system</h3><span>Preena &middot; Design guideline</span></div>
     <a class="bsx" href="./preena-brand-guide/" aria-label="Open the Preena brand guide">
-      <div class="bsx-side"><img class="bsx-wm" src="img/preena-brand/wordmark.svg" alt="preena." width="714" height="219"><p class="bsx-eb" style="margin-top:10px">Design guideline</p>
+      <div class="bsx-side"><img class="bsx-wm" src="img/preena-brand/wordmark.svg" alt="preena." width="714" height="219">
         <div class="bsx-pal"><div><i style="background:#2f3a2b"></i><b>Green deep</b>#2F3A2B</div><div><i style="background:#55644b"></i><b>Green</b>#55644B</div><div><i style="background:#b38f55"></i><b>Gold</b>#B38F55</div><div><i style="background:#f4f0e7"></i><b>Cream</b>#F4F0E7</div><div><i style="background:#e2d6c0"></i><b>Sand</b>#E2D6C0</div><div><i style="background:#1a1a1a"></i><b>Ink</b>#1A1A1A</div></div>
-        <p class="bsx-cap">Green leads; everything else is near-white, ink and warm neutrals.</p>
+        
         <p class="bsx-spec"><span>Aa</span><span>Cormorant Garamond<br>Inter for interface</span></p></div>
-      <div class="bsx-main"><p class="bsx-eb">The human mark</p><p class="bsx-h">One loop. <em>One note.</em></p>
+      <div class="bsx-main"><p class="bsx-h">One loop. <em>One note.</em></p>
         <div class="bsx-opts"><figure class="bsx-o"><img src="img/preena-brand/product.jpg" alt="Clean: product on white" width="562" height="562" loading="lazy"><b>Clean</b><span>Product on white</span></figure><div class="bsx-rec"><figure class="bsx-o"><img src="img/preena-brand/botanical-fern.jpg" alt="Botanical: fern, soft daylight" width="720" height="720" loading="lazy"><b>Botanical</b><span>Fern, soft daylight</span></figure><svg class="bsx-loop" viewBox="0 0 270 110" preserveAspectRatio="none" aria-hidden="true"><path d="M18 52 C14 20 120 6 196 20 C252 31 262 70 214 86 C160 104 50 102 22 78 C6 64 20 40 58 30 C90 22 130 22 160 26"/></svg><span class="bsx-note">Our recommendation</span></div><figure class="bsx-o"><img src="img/preena-brand/on-model.jpg" alt="On-model: close, warm skin" width="720" height="720" loading="lazy"><b>On-model</b><span>Close, warm skin</span></figure></div>
-        <div class="bsx-ic"><img src="img/preena-brand/icons/earrings.svg" alt="Earrings icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/necklace.svg" alt="Necklace icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/bracelet.svg" alt="Bracelet icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/ring.svg" alt="Ring icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/anklet.svg" alt="Anklet icon" width="112" height="112" loading="lazy"><p>One-line icons for product types and buttons, in ink.</p></div></div>
+        <div class="bsx-ic"><img src="img/preena-brand/icons/earrings.svg" alt="Earrings icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/necklace.svg" alt="Necklace icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/bracelet.svg" alt="Bracelet icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/ring.svg" alt="Ring icon" width="112" height="112" loading="lazy"><img src="img/preena-brand/icons/anklet.svg" alt="Anklet icon" width="112" height="112" loading="lazy"></div></div>
     </a>
     <div class="cta-row"><a class="btn" href="./preena-brand-guide/">View the brand guide</a></div>
   </div>
